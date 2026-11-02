@@ -9,7 +9,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: hourly-news-push
+  group: repo-write
   cancel-in-progress: false
 
 jobs:
@@ -38,7 +38,13 @@ jobs:
           git add state/
           if git diff --staged --quiet; then
             echo "state 无变化"
-          else
-            git commit -m "state: $(date -u +%FT%TZ)"
-            git push
+            exit 0
           fi
+          git commit -m "state: $(date -u +%FT%TZ)"
+          for i in 1 2 3; do
+            git pull --rebase --autostash origin main || { git rebase --abort 2>/dev/null || true; }
+            if git push; then echo "状态已提交"; exit 0; fi
+            sleep 5
+          done
+          echo "::error::状态提交被拒绝，本轮进度未保存"
+          exit 1
