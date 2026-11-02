@@ -162,8 +162,8 @@ def call_llm(channel, items):
     api_key = os.environ.get("LLM_API_KEY", "").strip()
     if not api_key:
         return None
-    base = os.environ.get("LLM_BASE_URL", "https://api.deepseek.com").rstrip("/")
-    model = os.environ.get("LLM_MODEL", "deepseek-chat")
+    base = (os.environ.get("LLM_BASE_URL") or "https://api.deepseek.com").strip().rstrip("/")
+    model = (os.environ.get("LLM_MODEL") or "deepseek-chat").strip()
     listing = "\n".join(f"{i}. [{it['source']}] {it['title']}"
                         for i, it in enumerate(items, 1))
     prompt = f"""下面是「{channel}」栏目今天抓到的候选标题。挑 1 条最值得他看的。
