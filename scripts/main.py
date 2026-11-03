@@ -1,7 +1,15 @@
 #!/usr/bin/env python3
-"""每小时热点推送：抓新闻 -> 模型选 1 条 -> 大白话解读 -> PushPlus 推微信。纯标准库。"""
+"""新闻推送（重建版）：抓候选 -> 模型选 1 条 -> 大白话解读 -> PushPlus 微信。
+
+调度：由外部计时器（cron-job.org）每 30 分钟调用 workflow_dispatch。
+脚本自身有三道防线：
+  1. 时段闸门：北京时间 07:00–23:59 之外不推
+  2. 去重闸门：按内容指纹（标题+来源）永久去重，同一条新闻只推一次
+  3. 频率闸门：25 分钟内已推过则跳过（配合 30 分钟触发，多触发兜底）
+"""
 
 import argparse
+import hashlib
 import json
 import os
 import re
@@ -16,16 +24,17 @@ ROOT = Path(__file__).resolve().parents[1]
 STATE = ROOT / "state" / "state.json"
 SEEN = ROOT / "state" / "seen.json"
 CST = timezone(timedelta(hours=8))
-UA = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) news-push/1.0"}
+UA = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) news-push/2.0"}
 
-HOUR_PLAN = {
-    8: "红头一句话", 9: "钱眼", 10: "AI 信息差", 11: "微博在吵什么",
-    12: "刷屏现场", 13: "隔岸观火", 14: "AI 信息差", 15: "编制观察",
-    16: "钱眼", 17: "微博在吵什么", 18: "吹牛弹药", 19: "隔岸观火",
-    20: "AI 信息差", 21: "吹牛弹药", 22: "红头一句话", 23: "吹牛弹药",
-}
 CHANNELS = ["AI 信息差", "钱眼", "红头一句话", "微博在吵什么",
             "刷屏现场", "隔岸观火", "编制观察", "吹牛弹药"]
+
+# 同一栏目一天最多推几条（34 个时点远大于 8 个栏目，靠这个和 worth 判断控水）
+DAY_CAP = 5
+# 频率闸门：距上次成功推送少于多少分钟则跳过
+GATE_MIN = 25
+# 时段：起止小时，含起不含止
+START_HOUR, END_HOUR = 7, 24
 
 FEEDS = {
     "AI 信息差": [
@@ -86,13 +95,18 @@ STYLE = """写 300 字以内，全大白话，不堆术语。结构：
 每个信息点独立成行，行间空一行。"""
 
 
+def env(name, default=""):
+    """未定义的 Secret 在 Actions 里会注入空字符串，get 的默认值兜不住。"""
+    return (os.environ.get(name) or default).strip()
+
+
 def http_get(url, timeout=15):
     req = urllib.request.Request(url, headers=UA)
     with urllib.request.urlopen(req, timeout=timeout) as r:
         return r.read()
 
 
-def rss_items(url, source, limit=6):
+def rss_items(url, source, limit=8):
     try:
         root = ET.fromstring(http_get(url))
     except Exception as e:
@@ -108,7 +122,7 @@ def rss_items(url, source, limit=6):
     return out
 
 
-def hotlist_items(url, source, limit=6):
+def hotlist_items(url, source, limit=8):
     try:
         data = json.loads(http_get(url))
     except Exception as e:
@@ -131,7 +145,7 @@ def collect(channel):
             if k not in seen:
                 seen.add(k)
                 items.append(r)
-    return items[:20]
+    return items[:25]
 
 
 def load(path, default):
@@ -148,20 +162,23 @@ def save(path, data):
     path.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
 
 
+def stable_key(title, source):
+    """内容指纹：同一新闻无论模型怎么措辞，指纹一致。"""
+    norm = re.sub(r"\W+", "", (title or "")).lower()
+    return hashlib.sha1(f"{source}|{norm}".encode("utf-8")).hexdigest()[:16]
+
+
 def pick_channel(now, state):
-    plan = HOUR_PLAN.get(now.hour, "AI 信息差")
     counts = state.get("counts", {})
-    if counts.get(plan, 0) < 3:
-        return plan
+    last = state.get("last_channel", "")
+    # 优先选没推满、且跟上一小时不同栏目的
     for ch in CHANNELS:
-        if counts.get(ch, 0) < 3:
+        if counts.get(ch, 0) < DAY_CAP and ch != last:
             return ch
-    return plan
-
-
-def env(name, default=""):
-    """未定义的 Secret 在 Actions 里会注入空字符串，get 的默认值兜不住，必须用 or。"""
-    return (os.environ.get(name) or default).strip()
+    for ch in CHANNELS:
+        if counts.get(ch, 0) < DAY_CAP:
+            return ch
+    return CHANNELS[now.hour % len(CHANNELS)]
 
 
 def call_llm(channel, items):
@@ -193,7 +210,7 @@ def call_llm(channel, items):
 {STYLE}
 
 只返回 JSON：
-{{"worth": true, "key": "英文短横线事件标签", "title": "标题", "body": "markdown 正文"}}"""
+{{"worth": true, "pick": 选中候选的序号, "title": "标题", "body": "markdown 正文"}}"""
     body = json.dumps({
         "model": model,
         "messages": [
@@ -213,11 +230,9 @@ def call_llm(channel, items):
     except urllib.error.HTTPError as e:
         detail = e.read().decode(errors="replace")[:300]
         print(f"  ! 模型接口 HTTP {e.code}: {detail}", file=sys.stderr)
-        print(f"  ! 请求地址: {base}/chat/completions  模型: {model}", file=sys.stderr)
         return None
     except Exception as e:
         print(f"  ! 模型调用失败: {e}", file=sys.stderr)
-        print(f"  ! 请求地址: {base}/chat/completions  模型: {model}", file=sys.stderr)
         return None
     raw = re.sub(r"^```(?:json)?|```$", "", raw.strip(), flags=re.M).strip()
     try:
@@ -247,8 +262,9 @@ def main():
 
     now = datetime.now(CST)
     hour = now.hour if args.force_hour is None else args.force_hour
-    if args.force_hour is None and not 8 <= hour <= 23:
-        print(f"SKIP {hour} 点不在推送时段")
+
+    if args.force_hour is None and not (START_HOUR <= hour < END_HOUR):
+        print(f"SKIP {hour} 点不在推送时段（{START_HOUR}:00–{END_HOUR - 1}:59）")
         return
 
     today = now.date().isoformat()
@@ -256,15 +272,15 @@ def main():
     if state.get("date") != today:
         state = {"date": today, "counts": {}, "last_channel": "", "items": []}
 
-    # 冗余触发闸门：脚本挂了两个 cron，同一小时内只允许推一条
+    # 频率闸门
     last = state.get("last_push_at") or ""
     if last and args.force_hour is None:
         try:
             gap = (now - datetime.fromisoformat(last)).total_seconds() / 60
         except ValueError:
             gap = 999
-        if gap < 50:
-            print(f"SKIP {gap:.0f} 分钟前刚推过，冗余触发跳过")
+        if gap < GATE_MIN:
+            print(f"SKIP {gap:.0f} 分钟前刚推过")
             return
 
     channel = pick_channel(now.replace(hour=hour), state)
@@ -284,9 +300,12 @@ def main():
         return
 
     seen = load(SEEN, {})
-    key = result.get("key") or f"{channel}-{hour}"
+    pick = result.get("pick")
+    raw_item = items[pick - 1] if isinstance(pick, int) and 1 <= pick <= len(items) else None
+    key = stable_key((raw_item or {}).get("title") or result.get("title", ""),
+                     (raw_item or {}).get("source") or channel)
     if key in seen:
-        print(f"SKIP 已推过: {seen[key].get('title')}")
+        print(f"SKIP 已推过: {seen[key].get('title', '')[:40]}")
         return
 
     title = f"{channel} {now.strftime('%m/%d %H:%M')}｜{result['title']}"
@@ -299,6 +318,7 @@ def main():
     ok = '"code":200' in resp or '"code": 200' in resp
     print(f"\n推送结果: {resp}")
     if not ok:
+        print("FAIL 推送失败，不落库，下次重试")
         return
 
     seen[key] = {"title": result["title"], "channel": channel,
@@ -310,8 +330,9 @@ def main():
     state["last_push_at"] = now.isoformat(timespec="seconds")
     state["items"] = (state.get("items", []) + [{
         "channel": channel, "title": result["title"], "key": key,
-        "at": now.isoformat(timespec="seconds")}])[-60:]
+        "at": now.isoformat(timespec="seconds")}])[-100:]
     save(STATE, state)
+    print("OK 已推送并落库")
 
 
 if __name__ == "__main__":
