@@ -1,15 +1,13 @@
-name: hourly-news-push
+name: news-push
 
 on:
-  schedule:
-    - cron: "0,20,40 0-15 * * *"
   workflow_dispatch:
 
 permissions:
   contents: write
 
 concurrency:
-  group: repo-write
+  group: news-push
   cancel-in-progress: false
 
 jobs:
@@ -25,6 +23,7 @@ jobs:
 
       - name: Run push
         env:
+          TZ: Asia/Shanghai
           PUSHPLUS_TOKEN: ${{ secrets.PUSHPLUS_TOKEN }}
           LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
           LLM_BASE_URL: ${{ secrets.LLM_BASE_URL }}
@@ -41,10 +40,10 @@ jobs:
             exit 0
           fi
           git commit -m "state: $(date -u +%FT%TZ)"
-          for i in 1 2 3; do
+          for i in 1 2 3 4 5; do
             git pull --rebase --autostash origin main || { git rebase --abort 2>/dev/null || true; }
             if git push; then echo "状态已提交"; exit 0; fi
-            sleep 5
+            sleep 8
           done
-          echo "::error::状态提交被拒绝，本轮进度未保存"
+          echo "::error::状态提交连续 5 次被拒，本轮去重记录未保存"
           exit 1
