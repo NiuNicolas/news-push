@@ -1,5 +1,7 @@
 name: news-push
 
+# 只靠外部计时器（cron-job.org）触发 workflow_dispatch。
+# 不再依赖 GitHub 自带的 schedule，避免被它丢任务。
 on:
   workflow_dispatch:
 
@@ -35,6 +37,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add state/
+          git add archive/ 2>/dev/null || true
           if git diff --staged --quiet; then
             echo "state 无变化"
             exit 0
