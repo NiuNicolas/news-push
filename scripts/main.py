@@ -6,6 +6,7 @@ import json
 import os
 import re
 import sys
+import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
@@ -158,12 +159,21 @@ def pick_channel(now, state):
     return plan
 
 
+def env(name, default=""):
+    """未定义的 Secret 在 Actions 里会注入空字符串，get 的默认值兜不住，必须用 or。"""
+    return (os.environ.get(name) or default).strip()
+
+
 def call_llm(channel, items):
-    api_key = os.environ.get("LLM_API_KEY", "").strip()
+    api_key = env("LLM_API_KEY")
     if not api_key:
+        print("SKIP 未配置 LLM_API_KEY，本轮不发")
         return None
-    base = (os.environ.get("LLM_BASE_URL") or "https://api.deepseek.com").strip().rstrip("/")
-    model = (os.environ.get("LLM_MODEL") or "deepseek-chat").strip()
+    base = env("LLM_BASE_URL", "https://api.deepseek.com").rstrip("/")
+    if not re.match(r"^https?://", base):
+        print(f"  ! LLM_BASE_URL 非法（{base!r}），回退默认 DeepSeek")
+        base = "https://api.deepseek.com"
+    model = env("LLM_MODEL", "deepseek-chat") or "deepseek-chat"
     listing = "\n".join(f"{i}. [{it['source']}] {it['title']}"
                         for i, it in enumerate(items, 1))
     prompt = f"""下面是「{channel}」栏目今天抓到的候选标题。挑 1 条最值得他看的。
@@ -200,8 +210,14 @@ def call_llm(channel, items):
     try:
         with urllib.request.urlopen(req, timeout=90) as r:
             raw = json.loads(r.read().decode())["choices"][0]["message"]["content"]
+    except urllib.error.HTTPError as e:
+        detail = e.read().decode(errors="replace")[:300]
+        print(f"  ! 模型接口 HTTP {e.code}: {detail}", file=sys.stderr)
+        print(f"  ! 请求地址: {base}/chat/completions  模型: {model}", file=sys.stderr)
+        return None
     except Exception as e:
         print(f"  ! 模型调用失败: {e}", file=sys.stderr)
+        print(f"  ! 请求地址: {base}/chat/completions  模型: {model}", file=sys.stderr)
         return None
     raw = re.sub(r"^```(?:json)?|```$", "", raw.strip(), flags=re.M).strip()
     try:
@@ -212,7 +228,7 @@ def call_llm(channel, items):
 
 
 def push(title, content):
-    token = os.environ.get("PUSHPLUS_TOKEN", "").strip()
+    token = env("PUSHPLUS_TOKEN")
     if not token:
         raise SystemExit("缺少 PUSHPLUS_TOKEN")
     body = json.dumps({"token": token, "title": title,
@@ -239,6 +255,17 @@ def main():
     state = load(STATE, {})
     if state.get("date") != today:
         state = {"date": today, "counts": {}, "last_channel": "", "items": []}
+
+    # 冗余触发闸门：脚本挂了两个 cron，同一小时内只允许推一条
+    last = state.get("last_push_at") or ""
+    if last and args.force_hour is None:
+        try:
+            gap = (now - datetime.fromisoformat(last)).total_seconds() / 60
+        except ValueError:
+            gap = 999
+        if gap < 50:
+            print(f"SKIP {gap:.0f} 分钟前刚推过，冗余触发跳过")
+            return
 
     channel = pick_channel(now.replace(hour=hour), state)
     print(f"栏目: {channel}")
@@ -280,6 +307,7 @@ def main():
 
     state["counts"][channel] = state["counts"].get(channel, 0) + 1
     state["last_channel"] = channel
+    state["last_push_at"] = now.isoformat(timespec="seconds")
     state["items"] = (state.get("items", []) + [{
         "channel": channel, "title": result["title"], "key": key,
         "at": now.isoformat(timespec="seconds")}])[-60:]
