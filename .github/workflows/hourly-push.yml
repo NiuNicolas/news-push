@@ -2,7 +2,7 @@ name: hourly-news-push
 
 on:
   schedule:
-    - cron: "0 0-15 * * *"
+    - cron: "0,20,40 0-15 * * *"
   workflow_dispatch:
 
 permissions:
