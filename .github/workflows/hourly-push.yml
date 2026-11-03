@@ -18,6 +18,8 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - uses: actions/setup-python@v5
         with:
@@ -36,6 +38,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B main
           git add state/
           git add archive/ 2>/dev/null || true
           if git diff --staged --quiet; then
@@ -44,8 +47,9 @@ jobs:
           fi
           git commit -m "state: $(date -u +%FT%TZ)"
           for i in 1 2 3 4 5; do
-            git pull --rebase --autostash origin main || { git rebase --abort 2>/dev/null || true; }
-            if git push; then echo "状态已提交"; exit 0; fi
+            git fetch origin main || true
+            git rebase origin/main 2>/dev/null || { git rebase --abort 2>/dev/null || true; }
+            if git push origin main; then echo "状态已提交"; exit 0; fi
             sleep 8
           done
           echo "::error::状态提交连续 5 次被拒，本轮去重记录未保存"
