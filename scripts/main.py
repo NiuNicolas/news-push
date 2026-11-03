@@ -27,7 +27,8 @@ CST = timezone(timedelta(hours=8))
 UA = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) news-push/2.0"}
 
 CHANNELS = ["AI 信息差", "钱眼", "红头一句话", "微博在吵什么",
-            "刷屏现场", "隔岸观火", "编制观察", "吹牛弹药"]
+            "刷屏现场", "隔岸观火", "编制观察", "吹牛弹药",
+            "军事", "学界前沿", "陕西本地"]
 
 # 同一栏目一天最多推几条（34 个时点远大于 8 个栏目，靠这个和 worth 判断控水）
 DAY_CAP = 5
@@ -72,6 +73,17 @@ FEEDS = {
         ("BBC 科技", "https://feeds.bbci.co.uk/news/technology/rss.xml"),
         ("Google News 科学", "https://news.google.com/rss/search?q=%E7%A7%91%E5%AD%A6+OR+%E7%A0%94%E7%A9%B6+%E7%AA%81%E7%A0%B4&hl=zh-CN&gl=CN&ceid=CN:zh-Hans"),
     ],
+    "军事": [
+        ("Google News 军事", "https://news.google.com/rss/search?q=%E5%86%9B%E4%BA%8B+OR+%E5%9B%BD%E9%98%B2+OR+%E8%A3%85%E5%A4%87&hl=zh-CN&gl=CN&ceid=CN:zh-Hans"),
+        ("Google News defense", "https://news.google.com/rss/search?q=military+OR+defense&hl=en-US&gl=US&ceid=US:en"),
+    ],
+    "学界前沿": [
+        ("Google News 学术", "https://news.google.com/rss/search?q=NBER+OR+economics+research+OR+econometrics&hl=en-US&gl=US&ceid=US:en"),
+        ("Google News 中文", "https://news.google.com/rss/search?q=%E7%BB%8F%E6%B5%8E%E5%AD%A6%E7%A0%94%E7%A9%B6+OR+%E8%AE%A1%E9%87%8F%E7%BB%8F%E6%B5%8E+OR+%E5%AE%8F%E8%A7%82%E7%BB%8F%E6%B5%8E&hl=zh-CN&gl=CN&ceid=CN:zh-Hans"),
+    ],
+    "陕西本地": [
+        ("Google News 陕西", "https://news.google.com/rss/search?q=%E9%99%95%E8%A5%BF+%E6%94%BF%E7%AD%96+OR+%E7%BB%8F%E6%B5%8E+OR+%E5%9B%BD%E4%BC%81+OR+%E7%83%9F%E8%8D%89&hl=zh-CN&gl=CN&ceid=CN:zh-Hans"),
+    ],
 }
 
 BACKGROUND = """牛佳豪，湘潭大学经济学硕士（统计学-金融统计方向），2029 届。
@@ -81,18 +93,19 @@ BACKGROUND = """牛佳豪，湘潭大学经济学硕士（统计学-金融统计
 CHANNEL_ROLE = """- AI 信息差：AI 应用层新产品/新能力、大厂模型大迭代
 - 钱眼：金融、股市、汇率、利率、大宗，跟钱包或家里生意有关
 - 红头一句话：政策文件里真正影响普通人的那句
-- 微博在吵什么 / 刷屏现场：热搜里值得知道的那条
+- 微博在吵什么 / 刷屏现场：热搜里值得知道的那条（含娱乐热点）
 - 隔岸观火：国外大事，国内还没细讲
 - 编制观察：考公、事业单位、国企的岗位与考试动向
-- 吹牛弹药：能拿到饭桌上讲的硬事实或冷知识"""
+- 吹牛弹药：能拿到饭桌上讲的硬事实或冷知识
+- 军事：军事动态、装备、国防、国际军情
+- 学界前沿：经济学、统计学新论文、宏观数据、研究方法
+- 陕西本地：陕西政策、经济、国企、烟草、本地民生"""
 
-STYLE = """写 300 字以内，全大白话，不堆术语。结构：
-1) 标题：一句话说清发生了什么
-2) 一段：这事到底是什么
-3) 一段：**跟你有啥关系**（按栏目变形）
-4) 最后一句：值不值得花时间（现在就能用 / 值得排期 / 先别碰）
-5) 来源名称
-每个信息点独立成行，行间空一行。"""
+STYLE = """输出 Markdown 正文，不要重复标题。结构：
+1) 第一段「新闻解读」：基于候选提供的原文摘要，客观提炼 100–200 字纲要，包含核心事实、关键数字、新在哪，不加评论。
+2) 第二段「值得思考」：讲讲普通人或他有什么机会、启发，尽量具体到「能做什么、多久见效」，2–4 句。
+每个信息点独立成行，行间空一行。
+不要写「跟你有啥关系」，不要写「值不值得花时间」，不要写来源名称。"""
 
 
 def env(name, default=""):
@@ -106,6 +119,26 @@ def http_get(url, timeout=15):
         return r.read()
 
 
+def extract_img(item):
+    """从 RSS 条目提取一张新闻配图 URL：优先媒体扩展/enclosure，其次 description 里的 img。"""
+    for el in item.iter():
+        tag = el.tag.split("}")[-1] if "}" in el.tag else el.tag
+        if tag == "content" and (el.get("medium") or "").lower() == "image":
+            u = (el.get("url") or "").strip()
+            if u:
+                return u
+    enc = item.find("enclosure")
+    if enc is not None and (enc.get("type") or "").startswith("image"):
+        u = (enc.get("url") or "").strip()
+        if u:
+            return u
+    d = item.findtext("description") or ""
+    m = re.search(r'<img[^>]+src=["\']([^"\']+)["\']', d, re.I)
+    if m:
+        return m.group(1).strip()
+    return ""
+
+
 def rss_items(url, source, limit=8):
     try:
         root = ET.fromstring(http_get(url))
@@ -115,8 +148,13 @@ def rss_items(url, source, limit=8):
     out = []
     for item in root.iter("item"):
         title = (item.findtext("title") or "").strip()
-        if title:
-            out.append({"title": title, "source": source})
+        if not title:
+            continue
+        link = (item.findtext("link") or "").strip()
+        desc = re.sub(r"<[^>]+>", " ", item.findtext("description") or "")
+        desc = re.sub(r"\s+", " ", desc).strip()
+        out.append({"title": title, "source": source, "link": link,
+                    "desc": desc[:400], "img": extract_img(item)})
         if len(out) >= limit:
             break
     return out
@@ -131,8 +169,11 @@ def hotlist_items(url, source, limit=8):
     out = []
     for r in (data.get("data") or [])[:limit]:
         t = r.get("title") or r.get("name") or ""
-        if t:
-            out.append({"title": t, "source": source})
+        if not t:
+            continue
+        link = r.get("url") or r.get("link") or ""
+        img = r.get("pic") or r.get("img") or r.get("image") or ""
+        out.append({"title": t, "source": source, "link": link, "desc": "", "img": img})
     return out
 
 
@@ -191,8 +232,9 @@ def call_llm(channel, items):
         print(f"  ! LLM_BASE_URL 非法（{base!r}），回退默认 DeepSeek")
         base = "https://api.deepseek.com"
     model = env("LLM_MODEL", "deepseek-chat") or "deepseek-chat"
-    listing = "\n".join(f"{i}. [{it['source']}] {it['title']}"
-                        for i, it in enumerate(items, 1))
+    listing = "\n".join(
+        f"{i}. [{it['source']}] {it['title']}\n   摘要: {it.get('desc') or '（无）'}\n   链接: {it.get('link') or '（无）'}"
+        for i, it in enumerate(items, 1))
     prompt = f"""下面是「{channel}」栏目今天抓到的候选标题。挑 1 条最值得他看的。
 
 {BACKGROUND}
@@ -203,14 +245,16 @@ def call_llm(channel, items):
 候选：
 {listing}
 
-排除：跑分小涨、融资、明星八卦、纯情绪争吵、旧闻、标题党。
+排除：跑分小涨、融资、纯情绪争吵、无意义撕逼、旧闻、标题党。
+娱乐热点可推，但只选有梗、有公共讨论价值、能聊的，不推纯八卦和绯闻。
 政治类只写官方已公开的政策、会议、人事、国际时事，不做评论、不猜内幕。
+军事类只写公开报道，不臆测、不传播未经证实的战况传言。
 一条都不值得推就返回 worth=false。
 
 {STYLE}
 
 只返回 JSON：
-{{"worth": true, "pick": 选中候选的序号, "title": "标题", "body": "markdown 正文"}}"""
+{{"worth": true, "pick": 选中候选的序号, "body": "markdown 正文（不含标题、不含原文链接，脚本会自动拼上）"}}"""
     body = json.dumps({
         "model": model,
         "messages": [
@@ -242,12 +286,18 @@ def call_llm(channel, items):
         return None
 
 
+def md2html(md):
+    md = md.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+    md = re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", md)
+    return md.replace("\n", "<br>")
+
+
 def push(title, content):
     token = env("PUSHPLUS_TOKEN")
     if not token:
         raise SystemExit("缺少 PUSHPLUS_TOKEN")
     body = json.dumps({"token": token, "title": title,
-                       "content": content, "template": "markdown"}).encode()
+                       "content": content, "template": "html"}).encode()
     req = urllib.request.Request("https://www.pushplus.plus/send", data=body,
                                  headers={"Content-Type": "application/json"})
     with urllib.request.urlopen(req, timeout=20) as r:
@@ -283,15 +333,29 @@ def main():
             print(f"SKIP {gap:.0f} 分钟前刚推过")
             return
 
+    seen = load(SEEN, {})
+
     channel = pick_channel(now.replace(hour=hour), state)
-    print(f"栏目: {channel}")
     items = collect(channel)
-    print(f"候选: {len(items)} 条")
-    if not items:
-        print("SKIP 该栏目没抓到候选")
+    fresh = [it for it in items
+             if stable_key(it["title"], it.get("source") or channel) not in seen]
+    if not fresh:
+        # 本栏目候选都推过了，换下一个有未推候选的栏目
+        for ch in CHANNELS:
+            if ch == channel:
+                continue
+            alt = collect(ch)
+            alt_fresh = [it for it in alt
+                         if stable_key(it["title"], it.get("source") or ch) not in seen]
+            if alt_fresh:
+                channel, items, fresh = ch, alt, alt_fresh
+                break
+    print(f"栏目: {channel}，候选 {len(items)} 条，未推 {len(fresh)} 条")
+    if not fresh:
+        print("SKIP 所有栏目的候选都推过了")
         return
 
-    result = call_llm(channel, items)
+    result = call_llm(channel, fresh)
     if result is None:
         print("SKIP 未配置 LLM_API_KEY 或模型调用失败，本轮不发")
         return
@@ -299,29 +363,36 @@ def main():
         print("SKIP 模型判断没有值得推的")
         return
 
-    seen = load(SEEN, {})
     pick = result.get("pick")
-    raw_item = items[pick - 1] if isinstance(pick, int) and 1 <= pick <= len(items) else None
-    key = stable_key((raw_item or {}).get("title") or result.get("title", ""),
-                     (raw_item or {}).get("source") or channel)
-    if key in seen:
-        print(f"SKIP 已推过: {seen[key].get('title', '')[:40]}")
+    raw_item = fresh[pick - 1] if isinstance(pick, int) and 1 <= pick <= len(fresh) else None
+    if raw_item is None:
+        print("SKIP pick 序号无效")
         return
+    key = stable_key(raw_item["title"], raw_item.get("source") or channel)
 
-    title = f"{channel} {now.strftime('%m/%d %H:%M')}｜{result['title']}"
-    print("\n" + title + "\n" + result["body"])
+    body = (result.get("body") or "").strip()
+    html = md2html(body)
+    link = (raw_item.get("link") or "").replace("&", "&amp;").replace('"', "%22")
+    if link:
+        html += f'<br><br>原文链接：<a href="{link}">{link}</a>'
+    img = (raw_item.get("img") or "").replace("&", "&amp;").replace('"', "%22")
+    if img.startswith("https://"):
+        html += f'<br><br><img src="{img}" style="max-width:100%" />'
+
+    title = f"{channel}｜{raw_item['title']}"
+    print("\n" + title + "\n" + body)
     if args.dry_run:
         print("\n[DRY-RUN] 未推送")
         return
 
-    resp = push(title, result["body"])
+    resp = push(title, html)
     ok = '"code":200' in resp or '"code": 200' in resp
     print(f"\n推送结果: {resp}")
     if not ok:
         print("FAIL 推送失败，不落库，下次重试")
         return
 
-    seen[key] = {"title": result["title"], "channel": channel,
+    seen[key] = {"title": raw_item["title"], "channel": channel,
                  "at": now.isoformat(timespec="seconds")}
     save(SEEN, seen)
 
@@ -329,7 +400,7 @@ def main():
     state["last_channel"] = channel
     state["last_push_at"] = now.isoformat(timespec="seconds")
     state["items"] = (state.get("items", []) + [{
-        "channel": channel, "title": result["title"], "key": key,
+        "channel": channel, "title": raw_item["title"], "key": key,
         "at": now.isoformat(timespec="seconds")}])[-100:]
     save(STATE, state)
     print("OK 已推送并落库")
