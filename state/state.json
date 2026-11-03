@@ -3,10 +3,10 @@
   "counts": {
     "AI 信息差": 2,
     "隔岸观火": 1,
-    "吹牛弹药": 1,
+    "吹牛弹药": 2,
     "钱眼": 1
   },
-  "last_channel": "钱眼",
+  "last_channel": "吹牛弹药",
   "items": [
     {
       "channel": "AI 信息差",
@@ -37,7 +37,13 @@
       "title": "人民币升破6.65后 央行时隔近五年上调外汇存款准备金率至6% - 财新",
       "key": "9b439488710f6a01",
       "at": "2026-11-03T22:39:22+08:00"
+    },
+    {
+      "channel": "吹牛弹药",
+      "title": "The 'Astra can read and write weights to improve Qwen' post is misleading",
+      "key": "evt:astra-qwen-weight-claim-misleading",
+      "at": "2026-11-03T23:20:28+08:00"
     }
   ],
-  "last_push_at": "2026-11-03T22:39:22+08:00"
+  "last_push_at": "2026-11-03T23:20:28+08:00"
 }
