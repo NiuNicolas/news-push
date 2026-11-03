@@ -5,7 +5,7 @@
 脚本自带多道防线：
   1. 时段闸门：北京时间 07:00–23:59 之外不推
   2. 事件级去重：模型输出稳定 event 标识，跨源同事件只推一次；无 event 时回退标题指纹
-  3. 频率闸门：25 分钟内已推过新闻则跳过
+  3. 每次触发都推新料：模型选到已推过的事件就剔除重试，绝不跳过
   4. 每日心跳：每天 7 点档推「昨日链路报告」，收不到即说明链路断了
   5. 失败告警：模型调用失败时直接告警到微信，不再静默
   6. 内容沉淀：每条推送同时写进 archive/YYYY-MM.md，攒成可检索的信息差笔记
@@ -37,8 +37,6 @@ CHANNELS = ["AI 信息差", "财经新闻", "红头一句话", "微博在吵什�
 
 # 同一栏目一天最多推几条（34 个时点远大于 11 个栏目，靠这个和 worth 判断控水）
 DAY_CAP = 5
-# 频率闸门：距上次成功推送新闻少于多少分钟则跳过
-GATE_MIN = 25
 # 时段：起止小时，含起不含止
 START_HOUR, END_HOUR = 7, 24
 # 每日心跳的触发小时；周日复盘的小时与星期
@@ -505,18 +503,7 @@ def main():
     # 2) 周日复盘（周日 20 点档，独立于新闻）
     maybe_weekly_review(clock, state, seen, args.dry_run)
 
-    # 3) 频率闸门
-    last = state.get("last_push_at") or ""
-    if last and args.force_hour is None:
-        try:
-            gap = (now - datetime.fromisoformat(last)).total_seconds() / 60
-        except ValueError:
-            gap = 999
-        if gap < GATE_MIN:
-            print(f"SKIP {gap:.0f} 分钟前刚推过")
-            return
-
-    # 4) 新闻推送主流程
+    # 3) 新闻推送主流程（无频率闸门：每次触发都推一条没推过的新料）
     if not env("LLM_API_KEY"):
         print("SKIP 未配置 LLM_API_KEY，本轮不发")
         return
@@ -542,28 +529,38 @@ def main():
 
     seen_titles = "\n".join(f"- {v.get('title', '')}"
                             for v in list(seen.values())[-150:])
-    result = call_llm(channel, fresh, seen_titles)
-    if result is None:
-        maybe_alert("模型调用失败，请检查 LLM_API_KEY 是否还有余额、是否有效。",
-                    "llm-fail", now, state, args.dry_run)
-        return
-    if not result.get("worth"):
-        print("SKIP 模型判断没有值得推的")
+    # 选一条「没推过的」新料：模型选中已推过的事件，就剔除该候选、换一条重试
+    raw_item, event, key, body = None, "", "", ""
+    for _attempt in range(3):
+        result = call_llm(channel, fresh, seen_titles)
+        if result is None:
+            maybe_alert("模型调用失败，请检查 LLM_API_KEY 是否还有余额、是否有效。",
+                        "llm-fail", now, state, args.dry_run)
+            return
+        if not result.get("worth"):
+            print("SKIP 模型判断没有值得推的")
+            return
+        pick = result.get("pick")
+        cand = fresh[pick - 1] if isinstance(pick, int) and 1 <= pick <= len(fresh) else None
+        if cand is None:
+            print("SKIP pick 序号无效")
+            return
+        event = normalize_event(result.get("event") or "")
+        key = f"evt:{event}" if event else stable_key(cand["title"], cand.get("source") or channel)
+        if key in seen:
+            print(f"  这条已推过，剔除换一条: {cand['title'][:40]}")
+            fresh = [it for it in fresh if it is not cand]
+            seen_titles += f"\n- {cand['title']}"
+            if not fresh:
+                print("SKIP 候选都推过了")
+                return
+            continue
+        raw_item, body = cand, (result.get("body") or "").strip()
+        break
+    else:
+        print("SKIP 连续 3 次都选到已推过的，本轮放弃")
         return
 
-    pick = result.get("pick")
-    raw_item = fresh[pick - 1] if isinstance(pick, int) and 1 <= pick <= len(fresh) else None
-    if raw_item is None:
-        print("SKIP pick 序号无效")
-        return
-
-    event = normalize_event(result.get("event") or "")
-    key = f"evt:{event}" if event else stable_key(raw_item["title"], raw_item.get("source") or channel)
-    if key in seen:
-        print(f"SKIP 事件已推过: {event or raw_item['title'][:40]}")
-        return
-
-    body = (result.get("body") or "").strip()
     html = md2html(body)
     link = (raw_item.get("link") or "").replace("&", "&amp;").replace('"', "%22")
     if link:
