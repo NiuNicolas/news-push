@@ -56,5 +56,11 @@
     "channel": "AI 信息差",
     "event": "us-tech-ai-hidden-debt-3-2t",
     "at": "2026-11-04T07:00:40+08:00"
+  },
+  "evt:causal-explainability-inference": {
+    "title": "[2512.20219] Estimation and Inference for Causal Explainability - arXiv",
+    "channel": "学界前沿",
+    "event": "causal-explainability-inference",
+    "at": "2026-11-04T07:30:29+08:00"
   }
 }

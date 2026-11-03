@@ -1,19 +1,26 @@
 {
   "date": "2026-11-04",
   "counts": {
-    "AI 信息差": 1
+    "AI 信息差": 1,
+    "学界前沿": 1
   },
-  "last_channel": "AI 信息差",
+  "last_channel": "学界前沿",
   "items": [
     {
       "channel": "AI 信息差",
       "title": "US tech giants' hidden AI debt swells 90% to $3.2T in 6 months",
       "key": "evt:us-tech-ai-hidden-debt-3-2t",
       "at": "2026-11-04T07:00:40+08:00"
+    },
+    {
+      "channel": "学界前沿",
+      "title": "[2512.20219] Estimation and Inference for Causal Explainability - arXiv",
+      "key": "evt:causal-explainability-inference",
+      "at": "2026-11-04T07:30:29+08:00"
     }
   ],
   "alerts": {},
   "heartbeat_date": "2026-11-04",
   "review_date": "",
-  "last_push_at": "2026-11-04T07:00:40+08:00"
+  "last_push_at": "2026-11-04T07:30:29+08:00"
 }
