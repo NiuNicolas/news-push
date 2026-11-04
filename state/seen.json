@@ -98,5 +98,11 @@
     "channel": "学界前沿",
     "event": "china-statistics-conference-xian-2026",
     "at": "2026-11-04T09:30:29+08:00"
+  },
+  "evt:data-centers-jet-engines-power": {
+    "title": "Data centers are turning to old jet engines as the wait for power grows",
+    "channel": "AI 信息差",
+    "event": "data-centers-jet-engines-power",
+    "at": "2026-11-04T09:41:54+08:00"
   }
 }
