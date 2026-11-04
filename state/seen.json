@@ -248,5 +248,11 @@
     "channel": "军事",
     "event": "naval-group-navy-production-up-50pct",
     "at": "2026-11-04T22:00:41+08:00"
+  },
+  "evt:ai-technical-debt-php2shell": {
+    "title": "AI is forcing us to pay off 40 years of technical debt",
+    "channel": "吹牛弹药",
+    "event": "ai-technical-debt-php2shell",
+    "at": "2026-11-04T22:30:33+08:00"
   }
 }
