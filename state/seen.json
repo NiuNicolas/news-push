@@ -128,5 +128,11 @@
     "channel": "财经新闻",
     "event": "pboc-fx-rrr-hike-2026",
     "at": "2026-11-04T11:00:40+08:00"
+  },
+  "evt:ai-plus-conference-central-enterprise-scenarios": {
+    "title": "2026人工智能+大会启动央企场景共创，发布国产算力与物理AI新成果 - 国际科技创新中心",
+    "channel": "红头一句话",
+    "event": "ai-plus-conference-central-enterprise-scenarios",
+    "at": "2026-11-04T11:30:31+08:00"
   }
 }
