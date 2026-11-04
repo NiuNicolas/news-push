@@ -176,5 +176,11 @@
     "channel": "编制观察",
     "event": "state-owned-enterprise-referral-scam",
     "at": "2026-11-04T15:00:38+08:00"
+  },
+  "evt:pboc-buyback-relending-facility": {
+    "title": "央行：加力实施股票回购增持再贷款政策 - 财联社",
+    "channel": "财经新闻",
+    "event": "pboc-buyback-relending-facility",
+    "at": "2026-11-04T15:30:31+08:00"
   }
 }
