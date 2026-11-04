@@ -272,5 +272,11 @@
     "channel": "AI 信息差",
     "event": "uber-ai-agent-booking",
     "at": "2026-11-05T07:00:39+08:00"
+  },
+  "evt:causal-explainability-inference-arxiv": {
+    "title": "[2512.20219] Estimation and Inference for Causal Explainability - arXiv",
+    "channel": "学界前沿",
+    "event": "causal-explainability-inference-arxiv",
+    "at": "2026-11-05T07:30:30+08:00"
   }
 }
