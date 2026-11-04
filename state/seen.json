@@ -164,5 +164,11 @@
     "channel": "编制观察",
     "event": "fake-state-owned-enterprise-referral-scam",
     "at": "2026-11-04T14:00:38+08:00"
+  },
+  "evt:sunshine-conscription-policy": {
+    "title": "国务院办公厅、中央军委办公厅印发《关于推进全链路阳光征兵的实施意见》 - 中华人民共和国国防部",
+    "channel": "红头一句话",
+    "event": "sunshine-conscription-policy",
+    "at": "2026-11-04T14:30:30+08:00"
   }
 }
