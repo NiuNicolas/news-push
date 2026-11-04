@@ -5,9 +5,9 @@
     "学界前沿": 5,
     "财经新闻": 4,
     "红头一句话": 5,
-    "编制观察": 1
+    "编制观察": 2
   },
-  "last_channel": "红头一句话",
+  "last_channel": "编制观察",
   "items": [
     {
       "channel": "AI 信息差",
@@ -128,10 +128,16 @@
       "title": "国务院办公厅、中央军委办公厅印发《关于推进全链路阳光征兵的实施意见》 - 中华人民共和国国防部",
       "key": "evt:sunshine-conscription-policy",
       "at": "2026-11-04T14:30:30+08:00"
+    },
+    {
+      "channel": "编制观察",
+      "title": "警惕“央国企内推”等求职骗局 - 温州新闻",
+      "key": "evt:state-owned-enterprise-referral-scam",
+      "at": "2026-11-04T15:00:38+08:00"
     }
   ],
   "alerts": {},
   "heartbeat_date": "2026-11-04",
   "review_date": "",
-  "last_push_at": "2026-11-04T14:30:30+08:00"
+  "last_push_at": "2026-11-04T15:00:38+08:00"
 }

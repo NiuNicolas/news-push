@@ -170,5 +170,11 @@
     "channel": "红头一句话",
     "event": "sunshine-conscription-policy",
     "at": "2026-11-04T14:30:30+08:00"
+  },
+  "evt:state-owned-enterprise-referral-scam": {
+    "title": "警惕“央国企内推”等求职骗局 - 温州新闻",
+    "channel": "编制观察",
+    "event": "state-owned-enterprise-referral-scam",
+    "at": "2026-11-04T15:00:38+08:00"
   }
 }
