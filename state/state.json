@@ -4,9 +4,9 @@
     "AI 信息差": 5,
     "学界前沿": 5,
     "财经新闻": 3,
-    "红头一句话": 2
+    "红头一句话": 3
   },
-  "last_channel": "财经新闻",
+  "last_channel": "红头一句话",
   "items": [
     {
       "channel": "AI 信息差",
@@ -97,10 +97,16 @@
       "title": "如何理解央行上调外汇存款准备金率？ - 华尔街见闻",
       "key": "evt:pboc-fx-reserve-requirement-hike",
       "at": "2026-11-04T12:00:37+08:00"
+    },
+    {
+      "channel": "红头一句话",
+      "title": "国家数据局政策和规划司负责人在国家发展改革委奋进“十五五”系列新闻发布会上答记者问 - 国家数据局",
+      "key": "evt:nds-15th-five-year-plan-presser",
+      "at": "2026-11-04T12:30:30+08:00"
     }
   ],
   "alerts": {},
   "heartbeat_date": "2026-11-04",
   "review_date": "",
-  "last_push_at": "2026-11-04T12:00:37+08:00"
+  "last_push_at": "2026-11-04T12:30:30+08:00"
 }
