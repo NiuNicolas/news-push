@@ -62,5 +62,11 @@
     "channel": "学界前沿",
     "event": "causal-explainability-inference",
     "at": "2026-11-04T07:30:29+08:00"
+  },
+  "evt:shopify-agent-traffic-surge": {
+    "title": "Shopify: Personal AI agent traffic starting to surge - Constellation Research",
+    "channel": "AI 信息差",
+    "event": "shopify-agent-traffic-surge",
+    "at": "2026-11-04T08:00:40+08:00"
   }
 }
