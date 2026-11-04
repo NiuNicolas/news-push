@@ -2,9 +2,10 @@
   "date": "2026-11-04",
   "counts": {
     "AI 信息差": 5,
-    "学界前沿": 5
+    "学界前沿": 5,
+    "财经新闻": 1
   },
-  "last_channel": "学界前沿",
+  "last_channel": "财经新闻",
   "items": [
     {
       "channel": "AI 信息差",
@@ -65,10 +66,16 @@
       "title": "对话经济思想史学家Warren Young：新结构经济学能更好地应对AI - DoNews",
       "key": "evt:warren-young-new-structural-economics-ai",
       "at": "2026-11-04T09:44:40+08:00"
+    },
+    {
+      "channel": "财经新闻",
+      "title": "央行上调外汇存款准备金率2个百分点 - 北京商报",
+      "key": "evt:pboc-fx-rrr-hike",
+      "at": "2026-11-04T10:00:38+08:00"
     }
   ],
   "alerts": {},
   "heartbeat_date": "2026-11-04",
   "review_date": "",
-  "last_push_at": "2026-11-04T09:44:40+08:00"
+  "last_push_at": "2026-11-04T10:00:38+08:00"
 }
