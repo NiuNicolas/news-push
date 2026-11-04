@@ -2,9 +2,9 @@
   "date": "2026-11-04",
   "counts": {
     "AI 信息差": 5,
-    "学界前沿": 4
+    "学界前沿": 5
   },
-  "last_channel": "AI 信息差",
+  "last_channel": "学界前沿",
   "items": [
     {
       "channel": "AI 信息差",
@@ -59,10 +59,16 @@
       "title": "Data centers are turning to old jet engines as the wait for power grows",
       "key": "evt:data-centers-jet-engines-power",
       "at": "2026-11-04T09:41:54+08:00"
+    },
+    {
+      "channel": "学界前沿",
+      "title": "对话经济思想史学家Warren Young：新结构经济学能更好地应对AI - DoNews",
+      "key": "evt:warren-young-new-structural-economics-ai",
+      "at": "2026-11-04T09:44:40+08:00"
     }
   ],
   "alerts": {},
   "heartbeat_date": "2026-11-04",
   "review_date": "",
-  "last_push_at": "2026-11-04T09:41:54+08:00"
+  "last_push_at": "2026-11-04T09:44:40+08:00"
 }
