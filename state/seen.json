@@ -134,5 +134,11 @@
     "channel": "红头一句话",
     "event": "ai-plus-conference-central-enterprise-scenarios",
     "at": "2026-11-04T11:30:31+08:00"
+  },
+  "evt:pboc-fx-reserve-requirement-hike": {
+    "title": "如何理解央行上调外汇存款准备金率？ - 华尔街见闻",
+    "channel": "财经新闻",
+    "event": "pboc-fx-reserve-requirement-hike",
+    "at": "2026-11-04T12:00:37+08:00"
   }
 }

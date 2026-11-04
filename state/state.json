@@ -3,10 +3,10 @@
   "counts": {
     "AI 信息差": 5,
     "学界前沿": 5,
-    "财经新闻": 2,
+    "财经新闻": 3,
     "红头一句话": 2
   },
-  "last_channel": "红头一句话",
+  "last_channel": "财经新闻",
   "items": [
     {
       "channel": "AI 信息差",
@@ -91,10 +91,16 @@
       "title": "2026人工智能+大会启动央企场景共创，发布国产算力与物理AI新成果 - 国际科技创新中心",
       "key": "evt:ai-plus-conference-central-enterprise-scenarios",
       "at": "2026-11-04T11:30:31+08:00"
+    },
+    {
+      "channel": "财经新闻",
+      "title": "如何理解央行上调外汇存款准备金率？ - 华尔街见闻",
+      "key": "evt:pboc-fx-reserve-requirement-hike",
+      "at": "2026-11-04T12:00:37+08:00"
     }
   ],
   "alerts": {},
   "heartbeat_date": "2026-11-04",
   "review_date": "",
-  "last_push_at": "2026-11-04T11:30:31+08:00"
+  "last_push_at": "2026-11-04T12:00:37+08:00"
 }
