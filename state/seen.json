@@ -80,5 +80,11 @@
     "channel": "AI 信息差",
     "event": "generative-ai-foundations-math-primer",
     "at": "2026-11-04T08:40:14+08:00"
+  },
+  "evt:refusal-single-direction": {
+    "title": "Refusal in Language Models Is Mediated by a Single Direction - arXiv",
+    "channel": "学界前沿",
+    "event": "refusal-single-direction",
+    "at": "2026-11-04T09:00:37+08:00"
   }
 }
