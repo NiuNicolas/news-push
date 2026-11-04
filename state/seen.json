@@ -218,5 +218,11 @@
     "channel": "吹牛弹药",
     "event": "gemini-trains-on-chat-history",
     "at": "2026-11-04T19:30:30+08:00"
+  },
+  "evt:uk-germany-ai-military-cooperation": {
+    "title": "英德两国拟将人工智能纳入军事合作 - 新华网",
+    "channel": "军事",
+    "event": "uk-germany-ai-military-cooperation",
+    "at": "2026-11-04T20:00:39+08:00"
   }
 }
