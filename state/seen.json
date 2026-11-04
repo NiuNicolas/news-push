@@ -236,5 +236,11 @@
     "channel": "军事",
     "event": "zhang-shengmin-meets-russian-defense-minister",
     "at": "2026-11-04T21:00:42+08:00"
+  },
+  "evt:ai-cybersecurity-technical-debt": {
+    "title": "AI is forcing us to pay off 40 years of technical debt",
+    "channel": "吹牛弹药",
+    "event": "ai-cybersecurity-technical-debt",
+    "at": "2026-11-04T21:30:32+08:00"
   }
 }
