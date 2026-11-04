@@ -230,5 +230,11 @@
     "channel": "吹牛弹药",
     "event": "graduates-managing-ai",
     "at": "2026-11-04T20:30:33+08:00"
+  },
+  "evt:zhang-shengmin-meets-russian-defense-minister": {
+    "title": "中共中央军委副主席张升民在北京会晤俄罗斯国防部长，声称要加强双方战略沟通 - 美国之音",
+    "channel": "军事",
+    "event": "zhang-shengmin-meets-russian-defense-minister",
+    "at": "2026-11-04T21:00:42+08:00"
   }
 }
