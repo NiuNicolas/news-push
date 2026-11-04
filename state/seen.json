@@ -116,5 +116,11 @@
     "channel": "财经新闻",
     "event": "pboc-fx-rrr-hike",
     "at": "2026-11-04T10:00:38+08:00"
+  },
+  "evt:huairou-ai-opc-policy": {
+    "title": "关于对《怀柔区关于支持人工智能OPC创新发展的若干措施（征求意见稿）》公开征求意见的公告 - 北京市人民政府门户网站",
+    "channel": "红头一句话",
+    "event": "huairou-ai-opc-policy",
+    "at": "2026-11-04T10:30:29+08:00"
   }
 }
