@@ -188,5 +188,11 @@
     "channel": "编制观察",
     "event": "fake-central-soe-referral-scam",
     "at": "2026-11-04T16:00:41+08:00"
+  },
+  "evt:wechat-transfer-action-hot-search": {
+    "title": "热搜第一！“微信转账加个动作” - https://www.hzsc.com.cn/",
+    "channel": "微博在吵什么",
+    "event": "wechat-transfer-action-hot-search",
+    "at": "2026-11-04T16:30:29+08:00"
   }
 }
