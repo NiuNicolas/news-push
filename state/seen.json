@@ -242,5 +242,11 @@
     "channel": "吹牛弹药",
     "event": "ai-cybersecurity-technical-debt",
     "at": "2026-11-04T21:30:32+08:00"
+  },
+  "evt:naval-group-navy-production-up-50pct": {
+    "title": "Military production for navies up 50% in past two years, Naval Group says - Reuters",
+    "channel": "军事",
+    "event": "naval-group-navy-production-up-50pct",
+    "at": "2026-11-04T22:00:41+08:00"
   }
 }
