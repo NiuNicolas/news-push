@@ -86,5 +86,11 @@
     "channel": "学界前沿",
     "event": "refusal-single-direction",
     "at": "2026-11-04T09:00:37+08:00"
+  },
+  "evt:us-tech-ai-hidden-debt-3-2-trillion": {
+    "title": "US tech giants' hidden AI debt swells 90% to $3.2T in 6 months",
+    "channel": "AI 信息差",
+    "event": "us-tech-ai-hidden-debt-3-2-trillion",
+    "at": "2026-11-04T09:09:52+08:00"
   }
 }
