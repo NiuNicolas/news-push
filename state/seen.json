@@ -206,5 +206,11 @@
     "channel": "吹牛弹药",
     "event": "ai-stocks-texas-data-center-risks",
     "at": "2026-11-04T18:30:32+08:00"
+  },
+  "evt:pentagon-base-freezer-cyberattack": {
+    "title": "EXCLUSIVE: Pentagon treating military base freezer malfunctions as suspected cyberattack, officials say - Reuters",
+    "channel": "军事",
+    "event": "pentagon-base-freezer-cyberattack",
+    "at": "2026-11-04T19:00:55+08:00"
   }
 }
