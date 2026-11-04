@@ -146,5 +146,11 @@
     "channel": "红头一句话",
     "event": "nds-15th-five-year-plan-presser",
     "at": "2026-11-04T12:30:30+08:00"
+  },
+  "evt:us-midterms-market-ai-debt-ceiling": {
+    "title": "What the US midterms could mean for markets, AI and the debt ceiling - Reuters",
+    "channel": "财经新闻",
+    "event": "us-midterms-market-ai-debt-ceiling",
+    "at": "2026-11-04T13:00:38+08:00"
   }
 }
