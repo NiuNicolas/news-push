@@ -260,5 +260,11 @@
     "channel": "军事",
     "event": "naval-group-warship-production-50pct",
     "at": "2026-11-04T23:00:41+08:00"
+  },
+  "evt:binance-fake-job-interview-hack": {
+    "title": "Binance hackers used fake job interview in $6.3 billion attack - Reuters",
+    "channel": "隔岸观火",
+    "event": "binance-fake-job-interview-hack",
+    "at": "2026-11-04T23:30:34+08:00"
   }
 }
