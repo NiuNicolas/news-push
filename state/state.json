@@ -4,9 +4,9 @@
     "AI 信息差": 5,
     "学界前沿": 5,
     "财经新闻": 4,
-    "红头一句话": 3
+    "红头一句话": 4
   },
-  "last_channel": "财经新闻",
+  "last_channel": "红头一句话",
   "items": [
     {
       "channel": "AI 信息差",
@@ -109,10 +109,16 @@
       "title": "What the US midterms could mean for markets, AI and the debt ceiling - Reuters",
       "key": "evt:us-midterms-market-ai-debt-ceiling",
       "at": "2026-11-04T13:00:38+08:00"
+    },
+    {
+      "channel": "红头一句话",
+      "title": "国家数据局政策和规划司负责人在国家发展改革委奋进“十五五”系列新闻发布会上答记者问 - 国家数据局",
+      "key": "evt:nds-data-policy-15th-five-year",
+      "at": "2026-11-04T13:30:30+08:00"
     }
   ],
   "alerts": {},
   "heartbeat_date": "2026-11-04",
   "review_date": "",
-  "last_push_at": "2026-11-04T13:00:38+08:00"
+  "last_push_at": "2026-11-04T13:30:30+08:00"
 }
