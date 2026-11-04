@@ -68,5 +68,11 @@
     "channel": "AI 信息差",
     "event": "shopify-agent-traffic-surge",
     "at": "2026-11-04T08:00:40+08:00"
+  },
+  "evt:surrogate-causal-inference-censored-outcomes": {
+    "title": "[2610.05486] Surrogate-powered Causal Inference with Censored Outcomes - arXiv",
+    "channel": "学界前沿",
+    "event": "surrogate-causal-inference-censored-outcomes",
+    "at": "2026-11-04T08:30:32+08:00"
   }
 }
