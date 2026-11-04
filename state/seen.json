@@ -266,5 +266,11 @@
     "channel": "隔岸观火",
     "event": "binance-fake-job-interview-hack",
     "at": "2026-11-04T23:30:34+08:00"
+  },
+  "evt:uber-ai-agent-booking": {
+    "title": "Almost no one uses AI agents to book their Uber, company says",
+    "channel": "AI 信息差",
+    "event": "uber-ai-agent-booking",
+    "at": "2026-11-05T07:00:39+08:00"
   }
 }
