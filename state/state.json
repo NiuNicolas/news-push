@@ -1,10 +1,10 @@
 {
   "date": "2026-11-04",
   "counts": {
-    "AI 信息差": 2,
+    "AI 信息差": 3,
     "学界前沿": 2
   },
-  "last_channel": "学界前沿",
+  "last_channel": "AI 信息差",
   "items": [
     {
       "channel": "AI 信息差",
@@ -29,10 +29,16 @@
       "title": "[2610.05486] Surrogate-powered Causal Inference with Censored Outcomes - arXiv",
       "key": "evt:surrogate-causal-inference-censored-outcomes",
       "at": "2026-11-04T08:30:32+08:00"
+    },
+    {
+      "channel": "AI 信息差",
+      "title": "The Little Book of Generative AI Foundations: An Intuitive Mathematical Primer",
+      "key": "evt:generative-ai-foundations-math-primer",
+      "at": "2026-11-04T08:40:14+08:00"
     }
   ],
   "alerts": {},
   "heartbeat_date": "2026-11-04",
   "review_date": "",
-  "last_push_at": "2026-11-04T08:30:32+08:00"
+  "last_push_at": "2026-11-04T08:40:14+08:00"
 }

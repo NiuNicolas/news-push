@@ -74,5 +74,11 @@
     "channel": "学界前沿",
     "event": "surrogate-causal-inference-censored-outcomes",
     "at": "2026-11-04T08:30:32+08:00"
+  },
+  "evt:generative-ai-foundations-math-primer": {
+    "title": "The Little Book of Generative AI Foundations: An Intuitive Mathematical Primer",
+    "channel": "AI 信息差",
+    "event": "generative-ai-foundations-math-primer",
+    "at": "2026-11-04T08:40:14+08:00"
   }
 }
