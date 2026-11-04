@@ -194,5 +194,11 @@
     "channel": "微博在吵什么",
     "event": "wechat-transfer-action-hot-search",
     "at": "2026-11-04T16:30:29+08:00"
+  },
+  "evt:fake-central-soe-referral-scams": {
+    "title": "警惕“央国企内推”等求职骗局 - 温州新闻",
+    "channel": "编制观察",
+    "event": "fake-central-soe-referral-scams",
+    "at": "2026-11-04T17:30:30+08:00"
   }
 }
