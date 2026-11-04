@@ -182,5 +182,11 @@
     "channel": "财经新闻",
     "event": "pboc-buyback-relending-facility",
     "at": "2026-11-04T15:30:31+08:00"
+  },
+  "evt:fake-central-soe-referral-scam": {
+    "title": "警惕“央国企内推”等求职骗局 - 温州新闻",
+    "channel": "编制观察",
+    "event": "fake-central-soe-referral-scam",
+    "at": "2026-11-04T16:00:41+08:00"
   }
 }

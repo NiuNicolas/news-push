@@ -5,9 +5,9 @@
     "学界前沿": 5,
     "财经新闻": 5,
     "红头一句话": 5,
-    "编制观察": 2
+    "编制观察": 3
   },
-  "last_channel": "财经新闻",
+  "last_channel": "编制观察",
   "items": [
     {
       "channel": "AI 信息差",
@@ -140,10 +140,16 @@
       "title": "央行：加力实施股票回购增持再贷款政策 - 财联社",
       "key": "evt:pboc-buyback-relending-facility",
       "at": "2026-11-04T15:30:31+08:00"
+    },
+    {
+      "channel": "编制观察",
+      "title": "警惕“央国企内推”等求职骗局 - 温州新闻",
+      "key": "evt:fake-central-soe-referral-scam",
+      "at": "2026-11-04T16:00:41+08:00"
     }
   ],
   "alerts": {},
   "heartbeat_date": "2026-11-04",
   "review_date": "",
-  "last_push_at": "2026-11-04T15:30:31+08:00"
+  "last_push_at": "2026-11-04T16:00:41+08:00"
 }
