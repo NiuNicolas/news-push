@@ -6,9 +6,10 @@
     "财经新闻": 5,
     "红头一句话": 5,
     "编制观察": 4,
-    "微博在吵什么": 1
+    "微博在吵什么": 1,
+    "吹牛弹药": 1
   },
-  "last_channel": "编制观察",
+  "last_channel": "吹牛弹药",
   "items": [
     {
       "channel": "AI 信息差",
@@ -159,10 +160,16 @@
       "title": "警惕“央国企内推”等求职骗局 - 温州新闻",
       "key": "evt:fake-central-soe-referral-scams",
       "at": "2026-11-04T17:30:30+08:00"
+    },
+    {
+      "channel": "吹牛弹药",
+      "title": "AI stocks slide as Texas governor result raises data center risks",
+      "key": "evt:ai-stocks-texas-data-center-risks",
+      "at": "2026-11-04T18:30:32+08:00"
     }
   ],
   "alerts": {},
   "heartbeat_date": "2026-11-04",
   "review_date": "",
-  "last_push_at": "2026-11-04T17:30:30+08:00"
+  "last_push_at": "2026-11-04T18:30:32+08:00"
 }
