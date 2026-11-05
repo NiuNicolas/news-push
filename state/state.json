@@ -3,9 +3,10 @@
   "counts": {
     "AI 信息差": 4,
     "学界前沿": 4,
-    "财经新闻": 1
+    "财经新闻": 1,
+    "红头一句话": 1
   },
-  "last_channel": "财经新闻",
+  "last_channel": "红头一句话",
   "items": [
     {
       "channel": "AI 信息差",
@@ -60,10 +61,16 @@
       "title": "中国央行下调股票回购增持再贷款利率至1% - 湖南红网",
       "key": "evt:pboc-repo-rate-cut-1pct",
       "at": "2026-11-05T11:00:41+08:00"
+    },
+    {
+      "channel": "红头一句话",
+      "title": "登岛试炼六大场景！2026复兴岛具身智能秋训营招募中→ - 杨浦区人民政府",
+      "key": "evt:fuxing-island-embodied-ai-camp",
+      "at": "2026-11-05T11:30:30+08:00"
     }
   ],
   "alerts": {},
   "heartbeat_date": "2026-11-05",
   "review_date": "",
-  "last_push_at": "2026-11-05T11:00:41+08:00"
+  "last_push_at": "2026-11-05T11:30:30+08:00"
 }

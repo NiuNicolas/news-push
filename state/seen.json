@@ -320,5 +320,11 @@
     "channel": "财经新闻",
     "event": "pboc-repo-rate-cut-1pct",
     "at": "2026-11-05T11:00:41+08:00"
+  },
+  "evt:fuxing-island-embodied-ai-camp": {
+    "title": "登岛试炼六大场景！2026复兴岛具身智能秋训营招募中→ - 杨浦区人民政府",
+    "channel": "红头一句话",
+    "event": "fuxing-island-embodied-ai-camp",
+    "at": "2026-11-05T11:30:30+08:00"
   }
 }
