@@ -290,5 +290,11 @@
     "channel": "学界前沿",
     "event": "llm-refusal-single-direction",
     "at": "2026-11-05T08:30:31+08:00"
+  },
+  "evt:white-house-residential-proxies": {
+    "title": "Residential proxies detected on White House network",
+    "channel": "AI 信息差",
+    "event": "white-house-residential-proxies",
+    "at": "2026-11-05T09:00:38+08:00"
   }
 }
