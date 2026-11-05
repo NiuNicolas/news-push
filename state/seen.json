@@ -380,5 +380,11 @@
     "channel": "编制观察",
     "event": "beijing-2027-targeted-recruitment",
     "at": "2026-11-05T16:00:36+08:00"
+  },
+  "evt:refusal-single-direction-llm": {
+    "title": "Refusal in Language Models Is Mediated by a Single Direction - arXiv",
+    "channel": "学界前沿",
+    "event": "refusal-single-direction-llm",
+    "at": "2026-11-05T16:30:30+08:00"
   }
 }
