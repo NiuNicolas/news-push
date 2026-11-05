@@ -470,5 +470,11 @@
     "channel": "微博在吵什么",
     "event": "ai-commerce-global-trade",
     "at": "2026-11-05T23:30:32+08:00"
+  },
+  "evt:ai-agent-real-world-benchmark-semi-analysis": {
+    "title": "No AI agent scores above 12 percent on SemiAnalysis' new real-world work benchmark - The Decoder",
+    "channel": "AI 信息差",
+    "event": "ai-agent-real-world-benchmark-semi-analysis",
+    "at": "2026-11-06T07:00:38+08:00"
   }
 }
