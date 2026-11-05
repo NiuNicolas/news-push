@@ -1,10 +1,10 @@
 {
   "date": "2026-11-05",
   "counts": {
-    "AI 信息差": 3,
+    "AI 信息差": 4,
     "学界前沿": 3
   },
-  "last_channel": "学界前沿",
+  "last_channel": "AI 信息差",
   "items": [
     {
       "channel": "AI 信息差",
@@ -41,10 +41,16 @@
       "title": "[2512.20219] Estimation and Inference for Causal Explainability - arXiv",
       "key": "evt:causal-explainability-arxiv",
       "at": "2026-11-05T09:30:31+08:00"
+    },
+    {
+      "channel": "AI 信息差",
+      "title": "You'll need nerves of steel to work with AI agents",
+      "key": "evt:ai-agents-nerves-of-steel",
+      "at": "2026-11-05T10:00:37+08:00"
     }
   ],
   "alerts": {},
   "heartbeat_date": "2026-11-05",
   "review_date": "",
-  "last_push_at": "2026-11-05T09:30:31+08:00"
+  "last_push_at": "2026-11-05T10:00:37+08:00"
 }

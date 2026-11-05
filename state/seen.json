@@ -302,5 +302,11 @@
     "channel": "学界前沿",
     "event": "causal-explainability-arxiv",
     "at": "2026-11-05T09:30:31+08:00"
+  },
+  "evt:ai-agents-nerves-of-steel": {
+    "title": "You'll need nerves of steel to work with AI agents",
+    "channel": "AI 信息差",
+    "event": "ai-agents-nerves-of-steel",
+    "at": "2026-11-05T10:00:37+08:00"
   }
 }
