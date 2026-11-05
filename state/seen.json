@@ -392,5 +392,11 @@
     "channel": "编制观察",
     "event": "shanghai-sasac-2027-campus-recruit",
     "at": "2026-11-05T17:00:38+08:00"
+  },
+  "evt:openai-images-2-6": {
+    "title": "Images 2.6",
+    "channel": "AI 信息差",
+    "event": "openai-images-2-6",
+    "at": "2026-11-05T17:30:30+08:00"
   }
 }

@@ -1,13 +1,13 @@
 {
   "date": "2026-11-05",
   "counts": {
-    "AI 信息差": 4,
+    "AI 信息差": 5,
     "学界前沿": 5,
     "财经新闻": 3,
     "红头一句话": 5,
     "编制观察": 4
   },
-  "last_channel": "编制观察",
+  "last_channel": "AI 信息差",
   "items": [
     {
       "channel": "AI 信息差",
@@ -134,10 +134,16 @@
       "title": "“骐骥秋实”上海国资国企2027届高校毕业生校园招聘正式启动！_国企招聘 - 上海市国有资产监督管理委员会",
       "key": "evt:shanghai-sasac-2027-campus-recruit",
       "at": "2026-11-05T17:00:38+08:00"
+    },
+    {
+      "channel": "AI 信息差",
+      "title": "Images 2.6",
+      "key": "evt:openai-images-2-6",
+      "at": "2026-11-05T17:30:30+08:00"
     }
   ],
   "alerts": {},
   "heartbeat_date": "2026-11-05",
   "review_date": "",
-  "last_push_at": "2026-11-05T17:00:38+08:00"
+  "last_push_at": "2026-11-05T17:30:30+08:00"
 }
