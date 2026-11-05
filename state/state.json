@@ -5,9 +5,9 @@
     "学界前沿": 4,
     "财经新闻": 3,
     "红头一句话": 4,
-    "编制观察": 1
+    "编制观察": 2
   },
-  "last_channel": "红头一句话",
+  "last_channel": "编制观察",
   "items": [
     {
       "channel": "AI 信息差",
@@ -104,10 +104,16 @@
       "title": "国务院关于金融工作情况的报告：支持中央汇金公司发挥类平准基金作用巩固完善资本市场稳市机制 - 财联社",
       "key": "evt:pboc-csfm-stabilization-fund",
       "at": "2026-11-05T14:30:30+08:00"
+    },
+    {
+      "channel": "编制观察",
+      "title": "不法分子冒充海关实施招聘诈骗 海关总署发布严正声明 - 中国新闻网",
+      "key": "evt:customs-recruitment-scam-warning",
+      "at": "2026-11-05T15:00:38+08:00"
     }
   ],
   "alerts": {},
   "heartbeat_date": "2026-11-05",
   "review_date": "",
-  "last_push_at": "2026-11-05T14:30:30+08:00"
+  "last_push_at": "2026-11-05T15:00:38+08:00"
 }

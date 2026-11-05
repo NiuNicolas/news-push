@@ -362,5 +362,11 @@
     "channel": "红头一句话",
     "event": "pboc-csfm-stabilization-fund",
     "at": "2026-11-05T14:30:30+08:00"
+  },
+  "evt:customs-recruitment-scam-warning": {
+    "title": "不法分子冒充海关实施招聘诈骗 海关总署发布严正声明 - 中国新闻网",
+    "channel": "编制观察",
+    "event": "customs-recruitment-scam-warning",
+    "at": "2026-11-05T15:00:38+08:00"
   }
 }
