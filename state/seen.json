@@ -284,5 +284,11 @@
     "channel": "AI 信息差",
     "event": "uber-ai-agent-booking-usage",
     "at": "2026-11-05T08:00:39+08:00"
+  },
+  "evt:llm-refusal-single-direction": {
+    "title": "Refusal in Language Models Is Mediated by a Single Direction - arXiv",
+    "channel": "学界前沿",
+    "event": "llm-refusal-single-direction",
+    "at": "2026-11-05T08:30:31+08:00"
   }
 }
