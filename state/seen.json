@@ -434,5 +434,11 @@
     "channel": "军事",
     "event": "pentagon-drone-warfare-readiness",
     "at": "2026-11-05T20:30:36+08:00"
+  },
+  "evt:graduates-managing-ai-skills-erosion": {
+    "title": "Graduates are managing AI - but are they learning much else?",
+    "channel": "吹牛弹药",
+    "event": "graduates-managing-ai-skills-erosion",
+    "at": "2026-11-05T21:00:49+08:00"
   }
 }
