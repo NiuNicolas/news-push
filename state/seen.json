@@ -416,5 +416,11 @@
     "channel": "吹牛弹药",
     "event": "baidu-ernie-5-5-flash-base",
     "at": "2026-11-05T19:00:41+08:00"
+  },
+  "evt:russia-satellite-attack-rehearsal": {
+    "title": "Russia may have rehearsed attack on satellite, specialist says, flagging another approach - Reuters",
+    "channel": "军事",
+    "event": "russia-satellite-attack-rehearsal",
+    "at": "2026-11-05T19:30:31+08:00"
   }
 }
