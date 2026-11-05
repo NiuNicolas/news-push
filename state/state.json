@@ -2,9 +2,9 @@
   "date": "2026-11-05",
   "counts": {
     "AI 信息差": 4,
-    "学界前沿": 3
+    "学界前沿": 4
   },
-  "last_channel": "AI 信息差",
+  "last_channel": "学界前沿",
   "items": [
     {
       "channel": "AI 信息差",
@@ -47,10 +47,16 @@
       "title": "You'll need nerves of steel to work with AI agents",
       "key": "evt:ai-agents-nerves-of-steel",
       "at": "2026-11-05T10:00:37+08:00"
+    },
+    {
+      "channel": "学界前沿",
+      "title": "[2504.01702] A Causal Inference Framework for Data Rich Environments - arXiv",
+      "key": "evt:causal-inference-data-rich-environments",
+      "at": "2026-11-05T10:30:29+08:00"
     }
   ],
   "alerts": {},
   "heartbeat_date": "2026-11-05",
   "review_date": "",
-  "last_push_at": "2026-11-05T10:00:37+08:00"
+  "last_push_at": "2026-11-05T10:30:29+08:00"
 }

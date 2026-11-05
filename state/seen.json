@@ -308,5 +308,11 @@
     "channel": "AI 信息差",
     "event": "ai-agents-nerves-of-steel",
     "at": "2026-11-05T10:00:37+08:00"
+  },
+  "evt:causal-inference-data-rich-environments": {
+    "title": "[2504.01702] A Causal Inference Framework for Data Rich Environments - arXiv",
+    "channel": "学界前沿",
+    "event": "causal-inference-data-rich-environments",
+    "at": "2026-11-05T10:30:29+08:00"
   }
 }
