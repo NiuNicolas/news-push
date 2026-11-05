@@ -314,5 +314,11 @@
     "channel": "学界前沿",
     "event": "causal-inference-data-rich-environments",
     "at": "2026-11-05T10:30:29+08:00"
+  },
+  "evt:pboc-repo-rate-cut-1pct": {
+    "title": "中国央行下调股票回购增持再贷款利率至1% - 湖南红网",
+    "channel": "财经新闻",
+    "event": "pboc-repo-rate-cut-1pct",
+    "at": "2026-11-05T11:00:41+08:00"
   }
 }

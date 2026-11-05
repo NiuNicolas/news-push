@@ -2,9 +2,10 @@
   "date": "2026-11-05",
   "counts": {
     "AI 信息差": 4,
-    "学界前沿": 4
+    "学界前沿": 4,
+    "财经新闻": 1
   },
-  "last_channel": "学界前沿",
+  "last_channel": "财经新闻",
   "items": [
     {
       "channel": "AI 信息差",
@@ -53,10 +54,16 @@
       "title": "[2504.01702] A Causal Inference Framework for Data Rich Environments - arXiv",
       "key": "evt:causal-inference-data-rich-environments",
       "at": "2026-11-05T10:30:29+08:00"
+    },
+    {
+      "channel": "财经新闻",
+      "title": "中国央行下调股票回购增持再贷款利率至1% - 湖南红网",
+      "key": "evt:pboc-repo-rate-cut-1pct",
+      "at": "2026-11-05T11:00:41+08:00"
     }
   ],
   "alerts": {},
   "heartbeat_date": "2026-11-05",
   "review_date": "",
-  "last_push_at": "2026-11-05T10:30:29+08:00"
+  "last_push_at": "2026-11-05T11:00:41+08:00"
 }
