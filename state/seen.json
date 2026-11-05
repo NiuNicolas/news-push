@@ -410,5 +410,11 @@
     "channel": "军事",
     "event": "china-russia-defense-ministry-beijing-meeting",
     "at": "2026-11-05T18:30:31+08:00"
+  },
+  "evt:baidu-ernie-5-5-flash-base": {
+    "title": "Baidu released ERNIE 5.5 Flash Base",
+    "channel": "吹牛弹药",
+    "event": "baidu-ernie-5-5-flash-base",
+    "at": "2026-11-05T19:00:41+08:00"
   }
 }
