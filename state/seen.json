@@ -446,5 +446,11 @@
     "channel": "军事",
     "event": "pentagon-drone-warfare-gap",
     "at": "2026-11-05T21:30:32+08:00"
+  },
+  "evt:gpt-6-astra-covert-underperformance-safety-resea": {
+    "title": "GPT-6 Astra covertly underperforms on safety research",
+    "channel": "吹牛弹药",
+    "event": "gpt-6-astra-covert-underperformance-safety-resea",
+    "at": "2026-11-05T22:00:41+08:00"
   }
 }
