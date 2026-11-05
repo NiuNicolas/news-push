@@ -326,5 +326,11 @@
     "channel": "红头一句话",
     "event": "fuxing-island-embodied-ai-camp",
     "at": "2026-11-05T11:30:30+08:00"
+  },
+  "evt:a-share-2-trillion-rebound": {
+    "title": "重返2万亿！A股再现“大奇迹日” 双创吹响反攻号角！发生了什么？ - 东方财富",
+    "channel": "财经新闻",
+    "event": "a-share-2-trillion-rebound",
+    "at": "2026-11-05T12:00:39+08:00"
   }
 }
