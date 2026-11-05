@@ -464,5 +464,11 @@
     "channel": "隔岸观火",
     "event": "binance-hack-fake-job-interview",
     "at": "2026-11-05T23:00:44+08:00"
+  },
+  "evt:ai-commerce-global-trade": {
+    "title": "AI“带货”登场，全球贸易嬗变（环球热点） --经济·科技 - 人民网财经",
+    "channel": "微博在吵什么",
+    "event": "ai-commerce-global-trade",
+    "at": "2026-11-05T23:30:32+08:00"
   }
 }

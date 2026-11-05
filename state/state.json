@@ -8,9 +8,10 @@
     "编制观察": 4,
     "吹牛弹药": 5,
     "军事": 5,
-    "隔岸观火": 1
+    "隔岸观火": 1,
+    "微博在吵什么": 1
   },
-  "last_channel": "隔岸观火",
+  "last_channel": "微博在吵什么",
   "items": [
     {
       "channel": "AI 信息差",
@@ -209,10 +210,16 @@
       "title": "Binance hackers used fake job interview in $6.3 billion attack - Reuters",
       "key": "evt:binance-hack-fake-job-interview",
       "at": "2026-11-05T23:00:44+08:00"
+    },
+    {
+      "channel": "微博在吵什么",
+      "title": "AI“带货”登场，全球贸易嬗变（环球热点） --经济·科技 - 人民网财经",
+      "key": "evt:ai-commerce-global-trade",
+      "at": "2026-11-05T23:30:32+08:00"
     }
   ],
   "alerts": {},
   "heartbeat_date": "2026-11-05",
   "review_date": "",
-  "last_push_at": "2026-11-05T23:00:44+08:00"
+  "last_push_at": "2026-11-05T23:30:32+08:00"
 }
