@@ -278,5 +278,11 @@
     "channel": "学界前沿",
     "event": "causal-explainability-inference-arxiv",
     "at": "2026-11-05T07:30:30+08:00"
+  },
+  "evt:uber-ai-agent-booking-usage": {
+    "title": "Almost no one uses AI agents to book their Uber, company says",
+    "channel": "AI 信息差",
+    "event": "uber-ai-agent-booking-usage",
+    "at": "2026-11-05T08:00:39+08:00"
   }
 }

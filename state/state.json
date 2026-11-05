@@ -1,10 +1,10 @@
 {
   "date": "2026-11-05",
   "counts": {
-    "AI 信息差": 1,
+    "AI 信息差": 2,
     "学界前沿": 1
   },
-  "last_channel": "学界前沿",
+  "last_channel": "AI 信息差",
   "items": [
     {
       "channel": "AI 信息差",
@@ -17,10 +17,16 @@
       "title": "[2512.20219] Estimation and Inference for Causal Explainability - arXiv",
       "key": "evt:causal-explainability-inference-arxiv",
       "at": "2026-11-05T07:30:30+08:00"
+    },
+    {
+      "channel": "AI 信息差",
+      "title": "Almost no one uses AI agents to book their Uber, company says",
+      "key": "evt:uber-ai-agent-booking-usage",
+      "at": "2026-11-05T08:00:39+08:00"
     }
   ],
   "alerts": {},
   "heartbeat_date": "2026-11-05",
   "review_date": "",
-  "last_push_at": "2026-11-05T07:30:30+08:00"
+  "last_push_at": "2026-11-05T08:00:39+08:00"
 }
