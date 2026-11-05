@@ -344,5 +344,11 @@
     "channel": "财经新闻",
     "event": "pboc-buyback-reloan-rate-cut",
     "at": "2026-11-05T13:00:37+08:00"
+  },
+  "evt:central-huijin-stabilization-fund": {
+    "title": "国务院关于金融工作情况的报告：支持中央汇金公司发挥类平准基金作用巩固完善资本市场稳市机制 - 财联社",
+    "channel": "红头一句话",
+    "event": "central-huijin-stabilization-fund",
+    "at": "2026-11-05T13:30:29+08:00"
   }
 }
