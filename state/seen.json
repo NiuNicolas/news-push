@@ -368,5 +368,11 @@
     "channel": "编制观察",
     "event": "customs-recruitment-scam-warning",
     "at": "2026-11-05T15:00:38+08:00"
+  },
+  "evt:pboc-csf-classic-fund-market-stabilizer": {
+    "title": "国务院关于金融工作情况的报告：支持中央汇金公司发挥类平准基金作用巩固完善资本市场稳市机制 - 财联社",
+    "channel": "红头一句话",
+    "event": "pboc-csf-classic-fund-market-stabilizer",
+    "at": "2026-11-05T15:30:30+08:00"
   }
 }
