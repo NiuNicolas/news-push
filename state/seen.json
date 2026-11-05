@@ -338,5 +338,11 @@
     "channel": "红头一句话",
     "event": "us-midterms-market-ai-policy",
     "at": "2026-11-05T12:30:30+08:00"
+  },
+  "evt:pboc-buyback-reloan-rate-cut": {
+    "title": "中国央行下调股票回购增持再贷款利率至1% - 湖南红网",
+    "channel": "财经新闻",
+    "event": "pboc-buyback-reloan-rate-cut",
+    "at": "2026-11-05T13:00:37+08:00"
   }
 }
