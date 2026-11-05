@@ -398,5 +398,11 @@
     "channel": "AI 信息差",
     "event": "openai-images-2-6",
     "at": "2026-11-05T17:30:30+08:00"
+  },
+  "evt:graduates-managing-ai-not-learning": {
+    "title": "Graduates are managing AI - but are they learning much else?",
+    "channel": "吹牛弹药",
+    "event": "graduates-managing-ai-not-learning",
+    "at": "2026-11-05T18:00:39+08:00"
   }
 }
