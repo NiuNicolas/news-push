@@ -404,5 +404,11 @@
     "channel": "吹牛弹药",
     "event": "graduates-managing-ai-not-learning",
     "at": "2026-11-05T18:00:39+08:00"
+  },
+  "evt:china-russia-defense-ministry-beijing-meeting": {
+    "title": "China military vice chair meets Russian defence minister in Beijing - Reuters",
+    "channel": "军事",
+    "event": "china-russia-defense-ministry-beijing-meeting",
+    "at": "2026-11-05T18:30:31+08:00"
   }
 }
