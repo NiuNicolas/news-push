@@ -332,5 +332,11 @@
     "channel": "财经新闻",
     "event": "a-share-2-trillion-rebound",
     "at": "2026-11-05T12:00:39+08:00"
+  },
+  "evt:us-midterms-market-ai-policy": {
+    "title": "民主党横扫美国会两院！光伏板块迎政策暖风 产业链修复可期(名单) - 东方财富",
+    "channel": "红头一句话",
+    "event": "us-midterms-market-ai-policy",
+    "at": "2026-11-05T12:30:30+08:00"
   }
 }
