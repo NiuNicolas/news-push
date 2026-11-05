@@ -356,5 +356,11 @@
     "channel": "编制观察",
     "event": "beijing-2027-targeted-selection",
     "at": "2026-11-05T14:00:37+08:00"
+  },
+  "evt:pboc-csfm-stabilization-fund": {
+    "title": "国务院关于金融工作情况的报告：支持中央汇金公司发挥类平准基金作用巩固完善资本市场稳市机制 - 财联社",
+    "channel": "红头一句话",
+    "event": "pboc-csfm-stabilization-fund",
+    "at": "2026-11-05T14:30:30+08:00"
   }
 }
