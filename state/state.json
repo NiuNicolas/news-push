@@ -1,19 +1,26 @@
 {
   "date": "2026-11-06",
   "counts": {
-    "AI 信息差": 1
+    "AI 信息差": 1,
+    "学界前沿": 1
   },
-  "last_channel": "AI 信息差",
+  "last_channel": "学界前沿",
   "items": [
     {
       "channel": "AI 信息差",
       "title": "No AI agent scores above 12 percent on SemiAnalysis' new real-world work benchmark - The Decoder",
       "key": "evt:ai-agent-real-world-benchmark-semi-analysis",
       "at": "2026-11-06T07:00:38+08:00"
+    },
+    {
+      "channel": "学界前沿",
+      "title": "《计量经济学杂志》与《经济研究评论》副主编弗朗切斯科・德卡罗利斯教授主讲经济学院“国际顶刊主编讲坛”，聚焦成瘾化平台设计 - 北京大学新闻网",
+      "key": "evt:decarolis-platform-addiction-econometrics",
+      "at": "2026-11-06T07:30:31+08:00"
     }
   ],
   "alerts": {},
   "heartbeat_date": "2026-11-06",
   "review_date": "",
-  "last_push_at": "2026-11-06T07:00:38+08:00"
+  "last_push_at": "2026-11-06T07:30:31+08:00"
 }
