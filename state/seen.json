@@ -458,5 +458,11 @@
     "channel": "军事",
     "event": "novogene-sues-pentagon-1260h",
     "at": "2026-11-05T22:30:33+08:00"
+  },
+  "evt:binance-hack-fake-job-interview": {
+    "title": "Binance hackers used fake job interview in $6.3 billion attack - Reuters",
+    "channel": "隔岸观火",
+    "event": "binance-hack-fake-job-interview",
+    "at": "2026-11-05T23:00:44+08:00"
   }
 }
