@@ -656,5 +656,11 @@
     "channel": "吹牛弹药",
     "event": "tesla-cybertruck-production-halt",
     "at": "2026-11-06T22:00:40+08:00"
+  },
+  "evt:mod-japan-war-machine": {
+    "title": "国防部：国际社会应高度警惕日本重启“战争机器” - 新华网",
+    "channel": "军事",
+    "event": "mod-japan-war-machine",
+    "at": "2026-11-06T22:30:31+08:00"
   }
 }
