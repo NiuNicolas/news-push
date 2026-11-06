@@ -674,5 +674,11 @@
     "channel": "微博在吵什么",
     "event": "office-led-light-weight-gain",
     "at": "2026-11-06T23:30:31+08:00"
+  },
+  "evt:ai-spending-stalling-ramp": {
+    "title": "Ramp data shows AI spending stalling just as Anthropic nears its IPO",
+    "channel": "AI 信息差",
+    "event": "ai-spending-stalling-ramp",
+    "at": "2026-11-07T07:00:40+08:00"
   }
 }
