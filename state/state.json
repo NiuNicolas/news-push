@@ -3,10 +3,10 @@
   "counts": {
     "AI 信息差": 4,
     "学界前沿": 4,
-    "财经新闻": 2,
+    "财经新闻": 3,
     "红头一句话": 2
   },
-  "last_channel": "红头一句话",
+  "last_channel": "财经新闻",
   "items": [
     {
       "channel": "AI 信息差",
@@ -79,10 +79,16 @@
       "title": "国家能源局综合司关于公示“人工智能+” 能源试点项目清单的通知 - 国家能源局",
       "key": "evt:nea-ai-energy-pilot-list",
       "at": "2026-11-06T12:30:30+08:00"
+    },
+    {
+      "channel": "财经新闻",
+      "title": "Asia stocks crumble after AI rout rocks US markets - Reuters",
+      "key": "evt:asia-tech-stocks-ai-rout",
+      "at": "2026-11-06T13:00:38+08:00"
     }
   ],
   "alerts": {},
   "heartbeat_date": "2026-11-06",
   "review_date": "",
-  "last_push_at": "2026-11-06T12:30:30+08:00"
+  "last_push_at": "2026-11-06T13:00:38+08:00"
 }

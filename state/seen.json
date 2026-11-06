@@ -542,5 +542,11 @@
     "channel": "红头一句话",
     "event": "nea-ai-energy-pilot-list",
     "at": "2026-11-06T12:30:30+08:00"
+  },
+  "evt:asia-tech-stocks-ai-rout": {
+    "title": "Asia stocks crumble after AI rout rocks US markets - Reuters",
+    "channel": "财经新闻",
+    "event": "asia-tech-stocks-ai-rout",
+    "at": "2026-11-06T13:00:38+08:00"
   }
 }
