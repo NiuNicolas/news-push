@@ -506,5 +506,11 @@
     "channel": "学界前沿",
     "event": "decarolis-addictive-platform-design",
     "at": "2026-11-06T09:30:32+08:00"
+  },
+  "evt:thinking-machines-inkling-2-small": {
+    "title": "Inkling 2 Small",
+    "channel": "AI 信息差",
+    "event": "thinking-machines-inkling-2-small",
+    "at": "2026-11-06T10:00:39+08:00"
   }
 }
