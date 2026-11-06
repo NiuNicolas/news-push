@@ -5,9 +5,9 @@
     "学界前沿": 4,
     "财经新闻": 3,
     "红头一句话": 4,
-    "编制观察": 1
+    "编制观察": 2
   },
-  "last_channel": "红头一句话",
+  "last_channel": "编制观察",
   "items": [
     {
       "channel": "AI 信息差",
@@ -104,10 +104,16 @@
       "title": "沈阳飞机设计研究所2026年社会招聘启动 - 国有资产监督管理委员会",
       "key": "evt:shenyang-aircraft-design-institute-recruitment",
       "at": "2026-11-06T14:30:39+08:00"
+    },
+    {
+      "channel": "编制观察",
+      "title": "江苏省监狱戒毒系统招录公务员237人 - 凤凰网",
+      "key": "evt:jiangsu-prison-drug-rehab-civil-servant-recruit-",
+      "at": "2026-11-06T15:00:39+08:00"
     }
   ],
   "alerts": {},
   "heartbeat_date": "2026-11-06",
   "review_date": "",
-  "last_push_at": "2026-11-06T14:30:39+08:00"
+  "last_push_at": "2026-11-06T15:00:39+08:00"
 }
