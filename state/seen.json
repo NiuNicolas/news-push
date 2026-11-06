@@ -584,5 +584,11 @@
     "channel": "编制观察",
     "event": "beijing-2027-targeted-selection-yupei",
     "at": "2026-11-06T16:00:43+08:00"
+  },
+  "evt:china-basic-research-funding-2025": {
+    "title": "国家统计局：2025年基础研究经费2778亿元，比上年增长11.1% - 中国教育在线",
+    "channel": "学界前沿",
+    "event": "china-basic-research-funding-2025",
+    "at": "2026-11-06T16:30:32+08:00"
   }
 }
