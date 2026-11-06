@@ -662,5 +662,11 @@
     "channel": "军事",
     "event": "mod-japan-war-machine",
     "at": "2026-11-06T22:30:31+08:00"
+  },
+  "evt:binance-hackers-fake-job-interview": {
+    "title": "Binance hackers used fake job interview in $6.3 billion attack - Reuters",
+    "channel": "隔岸观火",
+    "event": "binance-hackers-fake-job-interview",
+    "at": "2026-11-06T23:00:42+08:00"
   }
 }
