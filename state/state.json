@@ -2,9 +2,9 @@
   "date": "2026-11-06",
   "counts": {
     "AI 信息差": 3,
-    "学界前沿": 2
+    "学界前沿": 3
   },
-  "last_channel": "AI 信息差",
+  "last_channel": "学界前沿",
   "items": [
     {
       "channel": "AI 信息差",
@@ -35,10 +35,16 @@
       "title": "Claude Code sends your email address to websites",
       "key": "evt:claude-code-email-leak",
       "at": "2026-11-06T09:00:38+08:00"
+    },
+    {
+      "channel": "学界前沿",
+      "title": "《计量经济学杂志》与《经济研究评论》副主编弗朗切斯科・德卡罗利斯教授主讲经济学院“国际顶刊主编讲坛”，聚焦成瘾化平台设计 - 北京大学新闻网",
+      "key": "evt:decarolis-addictive-platform-design",
+      "at": "2026-11-06T09:30:32+08:00"
     }
   ],
   "alerts": {},
   "heartbeat_date": "2026-11-06",
   "review_date": "",
-  "last_push_at": "2026-11-06T09:00:38+08:00"
+  "last_push_at": "2026-11-06T09:30:32+08:00"
 }

@@ -500,5 +500,11 @@
     "channel": "AI 信息差",
     "event": "claude-code-email-leak",
     "at": "2026-11-06T09:00:38+08:00"
+  },
+  "evt:decarolis-addictive-platform-design": {
+    "title": "《计量经济学杂志》与《经济研究评论》副主编弗朗切斯科・德卡罗利斯教授主讲经济学院“国际顶刊主编讲坛”，聚焦成瘾化平台设计 - 北京大学新闻网",
+    "channel": "学界前沿",
+    "event": "decarolis-addictive-platform-design",
+    "at": "2026-11-06T09:30:32+08:00"
   }
 }
