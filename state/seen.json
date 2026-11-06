@@ -548,5 +548,11 @@
     "channel": "财经新闻",
     "event": "asia-tech-stocks-ai-rout",
     "at": "2026-11-06T13:00:38+08:00"
+  },
+  "evt:sac-shenyang-recruitment-2026": {
+    "title": "沈阳飞机设计研究所2026年社会招聘启动 - 国有资产监督管理委员会",
+    "channel": "红头一句话",
+    "event": "sac-shenyang-recruitment-2026",
+    "at": "2026-11-06T13:30:29+08:00"
   }
 }
