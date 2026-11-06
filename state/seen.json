@@ -650,5 +650,11 @@
     "channel": "军事",
     "event": "mod-shipborne-stealth-uav-japan-remilitarization",
     "at": "2026-11-06T21:30:33+08:00"
+  },
+  "evt:tesla-cybertruck-production-halt": {
+    "title": "Tesla winds down Cybertruck production after years of poor sales in few markets",
+    "channel": "吹牛弹药",
+    "event": "tesla-cybertruck-production-halt",
+    "at": "2026-11-06T22:00:40+08:00"
   }
 }
