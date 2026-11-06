@@ -2,9 +2,9 @@
   "date": "2026-11-06",
   "counts": {
     "AI 信息差": 4,
-    "学界前沿": 3
+    "学界前沿": 4
   },
-  "last_channel": "AI 信息差",
+  "last_channel": "学界前沿",
   "items": [
     {
       "channel": "AI 信息差",
@@ -47,10 +47,16 @@
       "title": "Inkling 2 Small",
       "key": "evt:thinking-machines-inkling-2-small",
       "at": "2026-11-06T10:00:39+08:00"
+    },
+    {
+      "channel": "学界前沿",
+      "title": "Balance-Guided Forest for Causal Effect Estimation - arXiv",
+      "key": "evt:balance-guided-forest-causal-effect",
+      "at": "2026-11-06T10:30:29+08:00"
     }
   ],
   "alerts": {},
   "heartbeat_date": "2026-11-06",
   "review_date": "",
-  "last_push_at": "2026-11-06T10:00:39+08:00"
+  "last_push_at": "2026-11-06T10:30:29+08:00"
 }

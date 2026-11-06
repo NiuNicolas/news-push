@@ -512,5 +512,11 @@
     "channel": "AI 信息差",
     "event": "thinking-machines-inkling-2-small",
     "at": "2026-11-06T10:00:39+08:00"
+  },
+  "evt:balance-guided-forest-causal-effect": {
+    "title": "Balance-Guided Forest for Causal Effect Estimation - arXiv",
+    "channel": "学界前沿",
+    "event": "balance-guided-forest-causal-effect",
+    "at": "2026-11-06T10:30:29+08:00"
   }
 }
