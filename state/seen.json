@@ -602,5 +602,11 @@
     "channel": "AI 信息差",
     "event": "airbnb-ai-travel-agent",
     "at": "2026-11-06T17:30:30+08:00"
+  },
+  "evt:uk-salary-disclosure-mandatory": {
+    "title": "Britain to make salary disclosure in job ads mandatory",
+    "channel": "吹牛弹药",
+    "event": "uk-salary-disclosure-mandatory",
+    "at": "2026-11-06T18:00:39+08:00"
   }
 }

@@ -5,9 +5,10 @@
     "学界前沿": 5,
     "财经新闻": 3,
     "红头一句话": 5,
-    "编制观察": 4
+    "编制观察": 4,
+    "吹牛弹药": 1
   },
-  "last_channel": "AI 信息差",
+  "last_channel": "吹牛弹药",
   "items": [
     {
       "channel": "AI 信息差",
@@ -140,10 +141,16 @@
       "title": "Airbnb says it’s launching an AI travel agent in the first half of 2027",
       "key": "evt:airbnb-ai-travel-agent",
       "at": "2026-11-06T17:30:30+08:00"
+    },
+    {
+      "channel": "吹牛弹药",
+      "title": "Britain to make salary disclosure in job ads mandatory",
+      "key": "evt:uk-salary-disclosure-mandatory",
+      "at": "2026-11-06T18:00:39+08:00"
     }
   ],
   "alerts": {},
   "heartbeat_date": "2026-11-06",
   "review_date": "",
-  "last_push_at": "2026-11-06T17:30:30+08:00"
+  "last_push_at": "2026-11-06T18:00:39+08:00"
 }
