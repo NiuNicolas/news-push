@@ -3,9 +3,10 @@
   "counts": {
     "AI 信息差": 4,
     "学界前沿": 4,
-    "财经新闻": 1
+    "财经新闻": 1,
+    "红头一句话": 1
   },
-  "last_channel": "财经新闻",
+  "last_channel": "红头一句话",
   "items": [
     {
       "channel": "AI 信息差",
@@ -60,10 +61,16 @@
       "title": "Why Gen Z is turning to prediction markets for a financial edge - Reuters",
       "key": "evt:gen-z-prediction-markets",
       "at": "2026-11-06T11:00:41+08:00"
+    },
+    {
+      "channel": "红头一句话",
+      "title": "受权发布丨国务院办公厅关于2027年部分节假日安排的通知 - 新华网",
+      "key": "evt:state-council-2027-holiday-schedule",
+      "at": "2026-11-06T11:30:29+08:00"
     }
   ],
   "alerts": {},
   "heartbeat_date": "2026-11-06",
   "review_date": "",
-  "last_push_at": "2026-11-06T11:00:41+08:00"
+  "last_push_at": "2026-11-06T11:30:29+08:00"
 }

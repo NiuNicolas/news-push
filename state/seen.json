@@ -524,5 +524,11 @@
     "channel": "财经新闻",
     "event": "gen-z-prediction-markets",
     "at": "2026-11-06T11:00:41+08:00"
+  },
+  "evt:state-council-2027-holiday-schedule": {
+    "title": "受权发布丨国务院办公厅关于2027年部分节假日安排的通知 - 新华网",
+    "channel": "红头一句话",
+    "event": "state-council-2027-holiday-schedule",
+    "at": "2026-11-06T11:30:29+08:00"
   }
 }
