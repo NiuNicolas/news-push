@@ -608,5 +608,11 @@
     "channel": "吹牛弹药",
     "event": "uk-salary-disclosure-mandatory",
     "at": "2026-11-06T18:00:39+08:00"
+  },
+  "evt:attack-21-sichuan-ship-drone-carrier": {
+    "title": "“攻击-21”首次在四川舰成功起降，国防部回应 - 凤凰网",
+    "channel": "军事",
+    "event": "attack-21-sichuan-ship-drone-carrier",
+    "at": "2026-11-06T18:30:32+08:00"
   }
 }
