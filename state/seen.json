@@ -572,5 +572,11 @@
     "channel": "编制观察",
     "event": "jiangsu-prison-drug-rehab-civil-servant-recruit-",
     "at": "2026-11-06T15:00:39+08:00"
+  },
+  "evt:pboc-cicf-stabilization-fund": {
+    "title": "国务院关于金融工作情况的报告提出 支持中央汇金发挥类平准基金作用 巩固完善稳市机制 - 东方财富",
+    "channel": "红头一句话",
+    "event": "pboc-cicf-stabilization-fund",
+    "at": "2026-11-06T15:30:29+08:00"
   }
 }
