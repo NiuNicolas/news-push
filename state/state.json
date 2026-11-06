@@ -4,9 +4,9 @@
     "AI 信息差": 4,
     "学界前沿": 4,
     "财经新闻": 2,
-    "红头一句话": 1
+    "红头一句话": 2
   },
-  "last_channel": "财经新闻",
+  "last_channel": "红头一句话",
   "items": [
     {
       "channel": "AI 信息差",
@@ -73,10 +73,16 @@
       "title": "China's yuan dilemma: too weak abroad and too strong at home - Reuters",
       "key": "evt:yuan-weak-abroad-strong-home",
       "at": "2026-11-06T12:00:36+08:00"
+    },
+    {
+      "channel": "红头一句话",
+      "title": "国家能源局综合司关于公示“人工智能+” 能源试点项目清单的通知 - 国家能源局",
+      "key": "evt:nea-ai-energy-pilot-list",
+      "at": "2026-11-06T12:30:30+08:00"
     }
   ],
   "alerts": {},
   "heartbeat_date": "2026-11-06",
   "review_date": "",
-  "last_push_at": "2026-11-06T12:00:36+08:00"
+  "last_push_at": "2026-11-06T12:30:30+08:00"
 }
