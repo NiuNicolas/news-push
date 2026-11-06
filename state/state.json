@@ -1,10 +1,10 @@
 {
   "date": "2026-11-06",
   "counts": {
-    "AI 信息差": 2,
+    "AI 信息差": 3,
     "学界前沿": 2
   },
-  "last_channel": "学界前沿",
+  "last_channel": "AI 信息差",
   "items": [
     {
       "channel": "AI 信息差",
@@ -29,10 +29,16 @@
       "title": "Balance-Guided Forest for Causal Effect Estimation - arXiv",
       "key": "evt:balance-guided-forest-causal-effect-estimation",
       "at": "2026-11-06T08:30:31+08:00"
+    },
+    {
+      "channel": "AI 信息差",
+      "title": "Claude Code sends your email address to websites",
+      "key": "evt:claude-code-email-leak",
+      "at": "2026-11-06T09:00:38+08:00"
     }
   ],
   "alerts": {},
   "heartbeat_date": "2026-11-06",
   "review_date": "",
-  "last_push_at": "2026-11-06T08:30:31+08:00"
+  "last_push_at": "2026-11-06T09:00:38+08:00"
 }

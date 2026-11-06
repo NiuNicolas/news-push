@@ -494,5 +494,11 @@
     "channel": "学界前沿",
     "event": "balance-guided-forest-causal-effect-estimation",
     "at": "2026-11-06T08:30:31+08:00"
+  },
+  "evt:claude-code-email-leak": {
+    "title": "Claude Code sends your email address to websites",
+    "channel": "AI 信息差",
+    "event": "claude-code-email-leak",
+    "at": "2026-11-06T09:00:38+08:00"
   }
 }
