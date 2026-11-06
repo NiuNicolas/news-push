@@ -2,9 +2,10 @@
   "date": "2026-11-06",
   "counts": {
     "AI 信息差": 4,
-    "学界前沿": 4
+    "学界前沿": 4,
+    "财经新闻": 1
   },
-  "last_channel": "学界前沿",
+  "last_channel": "财经新闻",
   "items": [
     {
       "channel": "AI 信息差",
@@ -53,10 +54,16 @@
       "title": "Balance-Guided Forest for Causal Effect Estimation - arXiv",
       "key": "evt:balance-guided-forest-causal-effect",
       "at": "2026-11-06T10:30:29+08:00"
+    },
+    {
+      "channel": "财经新闻",
+      "title": "Why Gen Z is turning to prediction markets for a financial edge - Reuters",
+      "key": "evt:gen-z-prediction-markets",
+      "at": "2026-11-06T11:00:41+08:00"
     }
   ],
   "alerts": {},
   "heartbeat_date": "2026-11-06",
   "review_date": "",
-  "last_push_at": "2026-11-06T10:30:29+08:00"
+  "last_push_at": "2026-11-06T11:00:41+08:00"
 }

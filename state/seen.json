@@ -518,5 +518,11 @@
     "channel": "学界前沿",
     "event": "balance-guided-forest-causal-effect",
     "at": "2026-11-06T10:30:29+08:00"
+  },
+  "evt:gen-z-prediction-markets": {
+    "title": "Why Gen Z is turning to prediction markets for a financial edge - Reuters",
+    "channel": "财经新闻",
+    "event": "gen-z-prediction-markets",
+    "at": "2026-11-06T11:00:41+08:00"
   }
 }
