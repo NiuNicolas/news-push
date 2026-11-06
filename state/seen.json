@@ -560,5 +560,11 @@
     "channel": "编制观察",
     "event": "jiangsu-prison-drug-rehab-civil-service-recruit-",
     "at": "2026-11-06T14:00:38+08:00"
+  },
+  "evt:shenyang-aircraft-design-institute-recruitment": {
+    "title": "沈阳飞机设计研究所2026年社会招聘启动 - 国有资产监督管理委员会",
+    "channel": "红头一句话",
+    "event": "shenyang-aircraft-design-institute-recruitment",
+    "at": "2026-11-06T14:30:39+08:00"
   }
 }
