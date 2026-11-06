@@ -596,5 +596,11 @@
     "channel": "编制观察",
     "event": "jiangsu-prison-drug-rehab-civil-servant-recruitm",
     "at": "2026-11-06T17:00:40+08:00"
+  },
+  "evt:airbnb-ai-travel-agent": {
+    "title": "Airbnb says it’s launching an AI travel agent in the first half of 2027",
+    "channel": "AI 信息差",
+    "event": "airbnb-ai-travel-agent",
+    "at": "2026-11-06T17:30:30+08:00"
   }
 }
