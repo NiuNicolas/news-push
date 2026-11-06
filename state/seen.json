@@ -530,5 +530,11 @@
     "channel": "红头一句话",
     "event": "state-council-2027-holiday-schedule",
     "at": "2026-11-06T11:30:29+08:00"
+  },
+  "evt:yuan-weak-abroad-strong-home": {
+    "title": "China's yuan dilemma: too weak abroad and too strong at home - Reuters",
+    "channel": "财经新闻",
+    "event": "yuan-weak-abroad-strong-home",
+    "at": "2026-11-06T12:00:36+08:00"
   }
 }
