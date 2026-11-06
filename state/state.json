@@ -5,9 +5,9 @@
     "学界前沿": 5,
     "财经新闻": 3,
     "红头一句话": 5,
-    "编制观察": 3
+    "编制观察": 4
   },
-  "last_channel": "学界前沿",
+  "last_channel": "编制观察",
   "items": [
     {
       "channel": "AI 信息差",
@@ -128,10 +128,16 @@
       "title": "国家统计局：2025年基础研究经费2778亿元，比上年增长11.1% - 中国教育在线",
       "key": "evt:china-basic-research-funding-2025",
       "at": "2026-11-06T16:30:32+08:00"
+    },
+    {
+      "channel": "编制观察",
+      "title": "江苏省监狱戒毒系统招录公务员237人 - 凤凰网",
+      "key": "evt:jiangsu-prison-drug-rehab-civil-servant-recruitm",
+      "at": "2026-11-06T17:00:40+08:00"
     }
   ],
   "alerts": {},
   "heartbeat_date": "2026-11-06",
   "review_date": "",
-  "last_push_at": "2026-11-06T16:30:32+08:00"
+  "last_push_at": "2026-11-06T17:00:40+08:00"
 }
