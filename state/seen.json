@@ -752,5 +752,11 @@
     "channel": "红头一句话",
     "event": "beijing-haidian-public-welfare-employment-subsid",
     "at": "2026-11-07T13:30:30+08:00"
+  },
+  "evt:jiangsu-prison-drug-rehab-civil-servant-recruit": {
+    "title": "江苏省监狱戒毒系统招录公务员237人 - 凤凰网",
+    "channel": "编制观察",
+    "event": "jiangsu-prison-drug-rehab-civil-servant-recruit",
+    "at": "2026-11-07T14:00:38+08:00"
   }
 }
