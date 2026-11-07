@@ -860,5 +860,11 @@
     "channel": "微博在吵什么",
     "event": "phone-dementia-hot-search",
     "at": "2026-11-07T23:30:30+08:00"
+  },
+  "evt:microsoft-research-ai-frontiers-shutdown": {
+    "title": "The end of Microsoft Research's AI Frontiers group",
+    "channel": "AI 信息差",
+    "event": "microsoft-research-ai-frontiers-shutdown",
+    "at": "2026-11-08T07:00:38+08:00"
   }
 }
