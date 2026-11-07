@@ -800,5 +800,11 @@
     "channel": "军事",
     "event": "russia-starlink-military-comms",
     "at": "2026-11-07T18:30:31+08:00"
+  },
+  "evt:anthropic-agent-memory-components": {
+    "title": "The Components of Agent Memory",
+    "channel": "吹牛弹药",
+    "event": "anthropic-agent-memory-components",
+    "at": "2026-11-07T19:00:40+08:00"
   }
 }
