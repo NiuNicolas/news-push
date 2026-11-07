@@ -836,5 +836,11 @@
     "channel": "军事",
     "event": "antarctic-43-domestic-equipment-polar-test",
     "at": "2026-11-07T21:30:30+08:00"
+  },
+  "evt:apple-intelligence-personal-knowledge-graph": {
+    "title": "Every Mac comes with an (undocumented) family member classifier",
+    "channel": "吹牛弹药",
+    "event": "apple-intelligence-personal-knowledge-graph",
+    "at": "2026-11-07T22:00:37+08:00"
   }
 }
