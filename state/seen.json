@@ -716,5 +716,11 @@
     "channel": "AI 信息差",
     "event": "openai-voice-sip-outbound",
     "at": "2026-11-07T10:30:33+08:00"
+  },
+  "evt:china-central-bank-gold-reserves-24-months": {
+    "title": "中国央行连续24个月扩大黄金储备 - 华尔街见闻",
+    "channel": "财经新闻",
+    "event": "china-central-bank-gold-reserves-24-months",
+    "at": "2026-11-07T11:00:39+08:00"
   }
 }
