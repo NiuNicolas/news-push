@@ -866,5 +866,11 @@
     "channel": "AI 信息差",
     "event": "microsoft-research-ai-frontiers-shutdown",
     "at": "2026-11-08T07:00:38+08:00"
+  },
+  "evt:jpm-ai-capex-mid-cycle-2027": {
+    "title": "摩根大通中国首席经济学家、大中华区经济研究主管朱锋：AI投资仍处扩张中期，2027年相关投资有望保持高位 - 手机网易网",
+    "channel": "学界前沿",
+    "event": "jpm-ai-capex-mid-cycle-2027",
+    "at": "2026-11-08T07:30:30+08:00"
   }
 }
