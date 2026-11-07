@@ -794,5 +794,11 @@
     "channel": "吹牛弹药",
     "event": "realpage-rent-pricing-settlement",
     "at": "2026-11-07T18:00:36+08:00"
+  },
+  "evt:russia-starlink-military-comms": {
+    "title": "Russia using own version of Starlink for military comms over Ukraine, Kyiv says - Reuters",
+    "channel": "军事",
+    "event": "russia-starlink-military-comms",
+    "at": "2026-11-07T18:30:31+08:00"
   }
 }
