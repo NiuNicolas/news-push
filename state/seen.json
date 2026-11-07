@@ -746,5 +746,11 @@
     "channel": "财经新闻",
     "event": "china-10y-bond-yield-low",
     "at": "2026-11-07T13:00:37+08:00"
+  },
+  "evt:beijing-haidian-public-welfare-employment-subsid": {
+    "title": "关于对《海淀区社会公益性就业组织岗位补贴实施细则（征求意见稿）》公开征求意见的公告 - 北京市人民政府门户网站",
+    "channel": "红头一句话",
+    "event": "beijing-haidian-public-welfare-employment-subsid",
+    "at": "2026-11-07T13:30:30+08:00"
   }
 }
