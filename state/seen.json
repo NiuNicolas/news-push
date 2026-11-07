@@ -734,5 +734,11 @@
     "channel": "财经新闻",
     "event": "pboc-gold-reserves-24-months",
     "at": "2026-11-07T12:00:43+08:00"
+  },
+  "evt:us-midterms-republicans-lose-congress": {
+    "title": "美国中期选举：共和党失去两院，对华政策与对台军售会转向吗？ - BBC",
+    "channel": "红头一句话",
+    "event": "us-midterms-republicans-lose-congress",
+    "at": "2026-11-07T12:30:30+08:00"
   }
 }

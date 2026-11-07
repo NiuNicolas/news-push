@@ -4,9 +4,9 @@
     "AI 信息差": 4,
     "学界前沿": 3,
     "财经新闻": 2,
-    "红头一句话": 1
+    "红头一句话": 2
   },
-  "last_channel": "财经新闻",
+  "last_channel": "红头一句话",
   "items": [
     {
       "channel": "AI 信息差",
@@ -67,10 +67,16 @@
       "title": "央行连续24个月增持黄金，最新解读→ - 证券之星",
       "key": "evt:pboc-gold-reserves-24-months",
       "at": "2026-11-07T12:00:43+08:00"
+    },
+    {
+      "channel": "红头一句话",
+      "title": "美国中期选举：共和党失去两院，对华政策与对台军售会转向吗？ - BBC",
+      "key": "evt:us-midterms-republicans-lose-congress",
+      "at": "2026-11-07T12:30:30+08:00"
     }
   ],
   "alerts": {},
   "heartbeat_date": "2026-11-07",
   "review_date": "",
-  "last_push_at": "2026-11-07T12:00:43+08:00"
+  "last_push_at": "2026-11-07T12:30:30+08:00"
 }
