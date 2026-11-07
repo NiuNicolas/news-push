@@ -3,9 +3,10 @@
   "counts": {
     "AI 信息差": 4,
     "学界前沿": 3,
-    "财经新闻": 1
+    "财经新闻": 1,
+    "红头一句话": 1
   },
-  "last_channel": "财经新闻",
+  "last_channel": "红头一句话",
   "items": [
     {
       "channel": "AI 信息差",
@@ -54,10 +55,16 @@
       "title": "中国央行连续24个月扩大黄金储备 - 华尔街见闻",
       "key": "evt:china-central-bank-gold-reserves-24-months",
       "at": "2026-11-07T11:00:39+08:00"
+    },
+    {
+      "channel": "红头一句话",
+      "title": "国务院关于金融工作情况的报告：支持中央汇金公司发挥类平准基金作用巩固完善资本市场稳市机制 - 东方财富",
+      "key": "evt:pboc-central-huijin-stabilization-fund",
+      "at": "2026-11-07T11:30:31+08:00"
     }
   ],
   "alerts": {},
   "heartbeat_date": "2026-11-07",
   "review_date": "",
-  "last_push_at": "2026-11-07T11:00:39+08:00"
+  "last_push_at": "2026-11-07T11:30:31+08:00"
 }

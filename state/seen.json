@@ -722,5 +722,11 @@
     "channel": "财经新闻",
     "event": "china-central-bank-gold-reserves-24-months",
     "at": "2026-11-07T11:00:39+08:00"
+  },
+  "evt:pboc-central-huijin-stabilization-fund": {
+    "title": "国务院关于金融工作情况的报告：支持中央汇金公司发挥类平准基金作用巩固完善资本市场稳市机制 - 东方财富",
+    "channel": "红头一句话",
+    "event": "pboc-central-huijin-stabilization-fund",
+    "at": "2026-11-07T11:30:31+08:00"
   }
 }
