@@ -812,5 +812,11 @@
     "channel": "军事",
     "event": "attack-21-sichuan-carrier-drone",
     "at": "2026-11-07T19:30:30+08:00"
+  },
+  "evt:jet-engine-turbine-blade-investment": {
+    "title": "The engine parts that 'fight the laws of the universe'",
+    "channel": "吹牛弹药",
+    "event": "jet-engine-turbine-blade-investment",
+    "at": "2026-11-07T20:00:39+08:00"
   }
 }
