@@ -740,5 +740,11 @@
     "channel": "红头一句话",
     "event": "us-midterms-republicans-lose-congress",
     "at": "2026-11-07T12:30:30+08:00"
+  },
+  "evt:china-10y-bond-yield-low": {
+    "title": "股债跷跷板叠加政策利率“换锚” 10年期国债收益率探新低 - Caixin Global",
+    "channel": "财经新闻",
+    "event": "china-10y-bond-yield-low",
+    "at": "2026-11-07T13:00:37+08:00"
   }
 }
