@@ -5,9 +5,9 @@
     "学界前沿": 3,
     "财经新闻": 3,
     "红头一句话": 5,
-    "编制观察": 2
+    "编制观察": 3
   },
-  "last_channel": "红头一句话",
+  "last_channel": "编制观察",
   "items": [
     {
       "channel": "AI 信息差",
@@ -110,6 +110,12 @@
       "title": "北京：“十五五”时期新开工改造城镇老旧小区不少于1000个 - 北京市人民政府门户网站",
       "key": "evt:beijing-old-community-renovation-15th-five-year",
       "at": "2026-11-07T16:00:36+08:00"
+    },
+    {
+      "channel": "编制观察",
+      "title": "北京市2027年度定向选调和“优培计划”招聘应届优秀大学毕业生公告 - 北京市人民政府门户网站",
+      "key": "evt:beijing-2027-targeted-recruitment-youpei",
+      "at": "2026-11-07T16:30:31+08:00"
     }
   ],
   "alerts": {
@@ -117,5 +123,5 @@
   },
   "heartbeat_date": "2026-11-07",
   "review_date": "",
-  "last_push_at": "2026-11-07T16:00:36+08:00"
+  "last_push_at": "2026-11-07T16:30:31+08:00"
 }
