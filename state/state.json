@@ -8,9 +8,10 @@
     "编制观察": 3,
     "吹牛弹药": 5,
     "军事": 5,
-    "隔岸观火": 1
+    "隔岸观火": 1,
+    "微博在吵什么": 1
   },
-  "last_channel": "隔岸观火",
+  "last_channel": "微博在吵什么",
   "items": [
     {
       "channel": "AI 信息差",
@@ -191,6 +192,12 @@
       "title": "North Korea's army of world-class hackers is secret weapon that took down Binance - Reuters",
       "key": "evt:north-korea-hackers-binance",
       "at": "2026-11-07T23:00:40+08:00"
+    },
+    {
+      "channel": "微博在吵什么",
+      "title": "“手机痴呆症”上热搜，专家拆解：刷得多≠会痴呆，但这三类信号要警惕 - 上观新闻",
+      "key": "evt:phone-dementia-hot-search",
+      "at": "2026-11-07T23:30:30+08:00"
     }
   ],
   "alerts": {
@@ -198,5 +205,5 @@
   },
   "heartbeat_date": "2026-11-07",
   "review_date": "",
-  "last_push_at": "2026-11-07T23:00:40+08:00"
+  "last_push_at": "2026-11-07T23:30:30+08:00"
 }
