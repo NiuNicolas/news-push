@@ -698,5 +698,11 @@
     "channel": "学界前沿",
     "event": "causal-explainability-estimation-inference",
     "at": "2026-11-07T09:00:37+08:00"
+  },
+  "evt:chatgpt-connector-tool-call-misrouting": {
+    "title": "ChatGPT silently passes data between connectors and the bounty wants an ID card",
+    "channel": "AI 信息差",
+    "event": "chatgpt-connector-tool-call-misrouting",
+    "at": "2026-11-07T09:30:29+08:00"
   }
 }

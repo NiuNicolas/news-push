@@ -1,10 +1,10 @@
 {
   "date": "2026-11-07",
   "counts": {
-    "AI 信息差": 2,
+    "AI 信息差": 3,
     "学界前沿": 2
   },
-  "last_channel": "学界前沿",
+  "last_channel": "AI 信息差",
   "items": [
     {
       "channel": "AI 信息差",
@@ -29,10 +29,16 @@
       "title": "[2512.20219] Estimation and Inference for Causal Explainability - arXiv",
       "key": "evt:causal-explainability-estimation-inference",
       "at": "2026-11-07T09:00:37+08:00"
+    },
+    {
+      "channel": "AI 信息差",
+      "title": "ChatGPT silently passes data between connectors and the bounty wants an ID card",
+      "key": "evt:chatgpt-connector-tool-call-misrouting",
+      "at": "2026-11-07T09:30:29+08:00"
     }
   ],
   "alerts": {},
   "heartbeat_date": "2026-11-07",
   "review_date": "",
-  "last_push_at": "2026-11-07T09:00:37+08:00"
+  "last_push_at": "2026-11-07T09:30:29+08:00"
 }
