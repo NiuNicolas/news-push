@@ -6,10 +6,10 @@
     "财经新闻": 3,
     "红头一句话": 5,
     "编制观察": 3,
-    "吹牛弹药": 3,
+    "吹牛弹药": 4,
     "军事": 3
   },
-  "last_channel": "军事",
+  "last_channel": "吹牛弹药",
   "items": [
     {
       "channel": "AI 信息差",
@@ -160,6 +160,12 @@
       "title": "“攻击-21”无人机在四川舰成功起降是我军新域新质作战力量建设重要阶段性成果 - 中华人民共和国国防部",
       "key": "evt:attack-21-sichuan-ship-drone",
       "at": "2026-11-07T20:30:30+08:00"
+    },
+    {
+      "channel": "吹牛弹药",
+      "title": "Every Mac comes with an (undocumented) family member classifier",
+      "key": "evt:apple-intelligence-family-classifier",
+      "at": "2026-11-07T21:00:39+08:00"
     }
   ],
   "alerts": {
@@ -167,5 +173,5 @@
   },
   "heartbeat_date": "2026-11-07",
   "review_date": "",
-  "last_push_at": "2026-11-07T20:30:30+08:00"
+  "last_push_at": "2026-11-07T21:00:39+08:00"
 }
