@@ -1,10 +1,10 @@
 {
   "date": "2026-11-07",
   "counts": {
-    "AI 信息差": 3,
+    "AI 信息差": 4,
     "学界前沿": 3
   },
-  "last_channel": "学界前沿",
+  "last_channel": "AI 信息差",
   "items": [
     {
       "channel": "AI 信息差",
@@ -41,10 +41,16 @@
       "title": "中国现场统计研究会第十二届全国会员代表大会暨2026统计前沿研讨会在西安财经大学召开 - 新华网",
       "key": "evt:china-statistical-society-xian-2026",
       "at": "2026-11-07T10:00:36+08:00"
+    },
+    {
+      "channel": "AI 信息差",
+      "title": "Outbound SIP calling is now available to all organizations",
+      "key": "evt:openai-voice-sip-outbound",
+      "at": "2026-11-07T10:30:33+08:00"
     }
   ],
   "alerts": {},
   "heartbeat_date": "2026-11-07",
   "review_date": "",
-  "last_push_at": "2026-11-07T10:00:36+08:00"
+  "last_push_at": "2026-11-07T10:30:33+08:00"
 }

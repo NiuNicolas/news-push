@@ -710,5 +710,11 @@
     "channel": "学界前沿",
     "event": "china-statistical-society-xian-2026",
     "at": "2026-11-07T10:00:36+08:00"
+  },
+  "evt:openai-voice-sip-outbound": {
+    "title": "Outbound SIP calling is now available to all organizations",
+    "channel": "AI 信息差",
+    "event": "openai-voice-sip-outbound",
+    "at": "2026-11-07T10:30:33+08:00"
   }
 }
