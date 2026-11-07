@@ -806,5 +806,11 @@
     "channel": "吹牛弹药",
     "event": "anthropic-agent-memory-components",
     "at": "2026-11-07T19:00:40+08:00"
+  },
+  "evt:attack-21-sichuan-carrier-drone": {
+    "title": "“攻击-21”无人机在四川舰成功起降是我军新域新质作战力量建设重要阶段性成果 - 中华人民共和国国防部",
+    "channel": "军事",
+    "event": "attack-21-sichuan-carrier-drone",
+    "at": "2026-11-07T19:30:30+08:00"
   }
 }
