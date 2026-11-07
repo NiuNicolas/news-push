@@ -686,5 +686,11 @@
     "channel": "学界前沿",
     "event": "china-statistics-society-congress-xian-2026",
     "at": "2026-11-07T07:30:33+08:00"
+  },
+  "evt:ai-agent-unauthorized-business-decisions": {
+    "title": "Your AI Agent May Create a Business Decision Nobody Actually Ordered - Inc.com",
+    "channel": "AI 信息差",
+    "event": "ai-agent-unauthorized-business-decisions",
+    "at": "2026-11-07T08:00:39+08:00"
   }
 }
