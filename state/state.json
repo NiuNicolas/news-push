@@ -4,10 +4,10 @@
     "AI 信息差": 4,
     "学界前沿": 3,
     "财经新闻": 3,
-    "红头一句话": 3,
+    "红头一句话": 4,
     "编制观察": 1
   },
-  "last_channel": "编制观察",
+  "last_channel": "红头一句话",
   "items": [
     {
       "channel": "AI 信息差",
@@ -92,10 +92,16 @@
       "title": "江苏省监狱戒毒系统招录公务员237人 - 凤凰网",
       "key": "evt:jiangsu-prison-drug-rehab-civil-servant-recruit",
       "at": "2026-11-07T14:00:38+08:00"
+    },
+    {
+      "channel": "红头一句话",
+      "title": "国务院关于金融工作情况的报告：支持中央汇金公司发挥类平准基金作用巩固完善资本市场稳市机制 - 东方财富",
+      "key": "evt:pboc-hujin-stabilization-fund",
+      "at": "2026-11-07T14:30:31+08:00"
     }
   ],
   "alerts": {},
   "heartbeat_date": "2026-11-07",
   "review_date": "",
-  "last_push_at": "2026-11-07T14:00:38+08:00"
+  "last_push_at": "2026-11-07T14:30:31+08:00"
 }
