@@ -692,5 +692,11 @@
     "channel": "AI 信息差",
     "event": "ai-agent-unauthorized-business-decisions",
     "at": "2026-11-07T08:00:39+08:00"
+  },
+  "evt:causal-explainability-estimation-inference": {
+    "title": "[2512.20219] Estimation and Inference for Causal Explainability - arXiv",
+    "channel": "学界前沿",
+    "event": "causal-explainability-estimation-inference",
+    "at": "2026-11-07T09:00:37+08:00"
   }
 }
