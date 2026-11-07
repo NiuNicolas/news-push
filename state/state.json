@@ -3,10 +3,10 @@
   "counts": {
     "AI 信息差": 4,
     "学界前沿": 3,
-    "财经新闻": 1,
+    "财经新闻": 2,
     "红头一句话": 1
   },
-  "last_channel": "红头一句话",
+  "last_channel": "财经新闻",
   "items": [
     {
       "channel": "AI 信息差",
@@ -61,10 +61,16 @@
       "title": "国务院关于金融工作情况的报告：支持中央汇金公司发挥类平准基金作用巩固完善资本市场稳市机制 - 东方财富",
       "key": "evt:pboc-central-huijin-stabilization-fund",
       "at": "2026-11-07T11:30:31+08:00"
+    },
+    {
+      "channel": "财经新闻",
+      "title": "央行连续24个月增持黄金，最新解读→ - 证券之星",
+      "key": "evt:pboc-gold-reserves-24-months",
+      "at": "2026-11-07T12:00:43+08:00"
     }
   ],
   "alerts": {},
   "heartbeat_date": "2026-11-07",
   "review_date": "",
-  "last_push_at": "2026-11-07T11:30:31+08:00"
+  "last_push_at": "2026-11-07T12:00:43+08:00"
 }

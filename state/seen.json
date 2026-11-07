@@ -728,5 +728,11 @@
     "channel": "红头一句话",
     "event": "pboc-central-huijin-stabilization-fund",
     "at": "2026-11-07T11:30:31+08:00"
+  },
+  "evt:pboc-gold-reserves-24-months": {
+    "title": "央行连续24个月增持黄金，最新解读→ - 证券之星",
+    "channel": "财经新闻",
+    "event": "pboc-gold-reserves-24-months",
+    "at": "2026-11-07T12:00:43+08:00"
   }
 }
