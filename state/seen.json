@@ -884,5 +884,11 @@
     "channel": "学界前沿",
     "event": "jpmorgan-ai-capex-mid-cycle-2027",
     "at": "2026-11-08T08:30:34+08:00"
+  },
+  "evt:openai-11b-raise-1-25t-valuation": {
+    "title": "OpenAI reportedly raises an additional $11 billion at a $1.25 trillion valuation",
+    "channel": "AI 信息差",
+    "event": "openai-11b-raise-1-25t-valuation",
+    "at": "2026-11-08T09:00:37+08:00"
   }
 }
