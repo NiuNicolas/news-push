@@ -6,10 +6,10 @@
     "财经新闻": 3,
     "红头一句话": 5,
     "编制观察": 3,
-    "吹牛弹药": 4,
+    "吹牛弹药": 5,
     "军事": 4
   },
-  "last_channel": "军事",
+  "last_channel": "吹牛弹药",
   "items": [
     {
       "channel": "AI 信息差",
@@ -172,10 +172,16 @@
       "title": "吉林省9家国防教育基地摘牌：开放程度不高、参观群众不多、基础设施陈旧 - ThePaper.cn",
       "key": "evt:jilin-defense-education-bases-delisted",
       "at": "2026-11-08T22:30:31+08:00"
+    },
+    {
+      "channel": "吹牛弹药",
+      "title": "Llama-modchip: 284B DeepSeek on 64GB RAM, no GPU",
+      "key": "evt:llama-modchip-deepseek-64gb",
+      "at": "2026-11-08T23:00:40+08:00"
     }
   ],
   "alerts": {},
   "heartbeat_date": "2026-11-08",
   "review_date": "2026-11-08",
-  "last_push_at": "2026-11-08T22:30:31+08:00"
+  "last_push_at": "2026-11-08T23:00:40+08:00"
 }
