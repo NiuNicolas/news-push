@@ -2,9 +2,9 @@
   "date": "2026-11-08",
   "counts": {
     "AI 信息差": 4,
-    "学界前沿": 3
+    "学界前沿": 4
   },
-  "last_channel": "AI 信息差",
+  "last_channel": "学界前沿",
   "items": [
     {
       "channel": "AI 信息差",
@@ -47,10 +47,16 @@
       "title": "Making any integer with four 2s (2025)",
       "key": "evt:four-2s-any-integer",
       "at": "2026-11-08T10:00:37+08:00"
+    },
+    {
+      "channel": "学界前沿",
+      "title": "AI生成影像难辨真假？研究指统计拟合可能让审美趋同 - 茉莉花新闻网",
+      "key": "evt:ai-image-statistical-fitting-aesthetic-convergen",
+      "at": "2026-11-08T10:30:30+08:00"
     }
   ],
   "alerts": {},
   "heartbeat_date": "2026-11-08",
   "review_date": "",
-  "last_push_at": "2026-11-08T10:00:37+08:00"
+  "last_push_at": "2026-11-08T10:30:30+08:00"
 }

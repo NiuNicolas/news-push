@@ -902,5 +902,11 @@
     "channel": "AI 信息差",
     "event": "four-2s-any-integer",
     "at": "2026-11-08T10:00:37+08:00"
+  },
+  "evt:ai-image-statistical-fitting-aesthetic-convergen": {
+    "title": "AI生成影像难辨真假？研究指统计拟合可能让审美趋同 - 茉莉花新闻网",
+    "channel": "学界前沿",
+    "event": "ai-image-statistical-fitting-aesthetic-convergen",
+    "at": "2026-11-08T10:30:30+08:00"
   }
 }
