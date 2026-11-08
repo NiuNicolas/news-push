@@ -980,5 +980,11 @@
     "channel": "吹牛弹药",
     "event": "claude-to-pi-switch",
     "at": "2026-11-08T18:00:37+08:00"
+  },
+  "evt:us-iran-land-supply-chain-blockade": {
+    "title": "美军扩大对伊朗封锁范围 从海上石油出口转向陆上军事供应链 - 财联社",
+    "channel": "军事",
+    "event": "us-iran-land-supply-chain-blockade",
+    "at": "2026-11-08T18:30:29+08:00"
   }
 }
