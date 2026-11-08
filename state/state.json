@@ -1,187 +1,19 @@
 {
-  "date": "2026-11-08",
+  "date": "2026-11-09",
   "counts": {
-    "AI 信息差": 4,
-    "学界前沿": 4,
-    "财经新闻": 3,
-    "红头一句话": 5,
-    "编制观察": 3,
-    "吹牛弹药": 5,
-    "军事": 4
+    "AI 信息差": 1
   },
-  "last_channel": "吹牛弹药",
+  "last_channel": "AI 信息差",
   "items": [
     {
       "channel": "AI 信息差",
-      "title": "The end of Microsoft Research's AI Frontiers group",
-      "key": "evt:microsoft-research-ai-frontiers-shutdown",
-      "at": "2026-11-08T07:00:38+08:00"
-    },
-    {
-      "channel": "学界前沿",
-      "title": "摩根大通中国首席经济学家、大中华区经济研究主管朱锋：AI投资仍处扩张中期，2027年相关投资有望保持高位 - 手机网易网",
-      "key": "evt:jpm-ai-capex-mid-cycle-2027",
-      "at": "2026-11-08T07:30:30+08:00"
-    },
-    {
-      "channel": "AI 信息差",
-      "title": "Claude Code's \"Don't Ask Again\" exposes passwords in 1,122 public GitHub files",
-      "key": "evt:claude-code-dont-ask-again-secret-leak",
-      "at": "2026-11-08T08:00:41+08:00"
-    },
-    {
-      "channel": "学界前沿",
-      "title": "摩根大通中国首席经济学家、大中华区经济研究主管朱锋：AI投资仍处扩张中期，2027年相关投资有望保持高位 - 手机网易网",
-      "key": "evt:jpmorgan-ai-capex-mid-cycle-2027",
-      "at": "2026-11-08T08:30:34+08:00"
-    },
-    {
-      "channel": "AI 信息差",
-      "title": "OpenAI reportedly raises an additional $11 billion at a $1.25 trillion valuation",
-      "key": "evt:openai-11b-raise-1-25t-valuation",
-      "at": "2026-11-08T09:00:37+08:00"
-    },
-    {
-      "channel": "学界前沿",
-      "title": "摩根大通中国首席经济学家、大中华区经济研究主管朱锋：AI投资仍处扩张中期，2027年相关投资有望保持高位 - 手机网易网",
-      "key": "evt:jpm-ai-capex-mid-expansion-2027",
-      "at": "2026-11-08T09:30:31+08:00"
-    },
-    {
-      "channel": "AI 信息差",
-      "title": "Making any integer with four 2s (2025)",
-      "key": "evt:four-2s-any-integer",
-      "at": "2026-11-08T10:00:37+08:00"
-    },
-    {
-      "channel": "学界前沿",
-      "title": "AI生成影像难辨真假？研究指统计拟合可能让审美趋同 - 茉莉花新闻网",
-      "key": "evt:ai-image-statistical-fitting-aesthetic-convergen",
-      "at": "2026-11-08T10:30:30+08:00"
-    },
-    {
-      "channel": "财经新闻",
-      "title": "China's yuan dilemma: too weak abroad and too strong at home - Reuters",
-      "key": "evt:yuan-dilemma-strong-at-home-weak-abroad",
-      "at": "2026-11-08T11:00:40+08:00"
-    },
-    {
-      "channel": "红头一句话",
-      "title": "北京市智慧城市基础设施与智能网联汽车协同发展工作办公室关于延长经开区2026年数据券补贴申报时间的通知 - 北京市人民政府门户网站",
-      "key": "evt:beijing-data-voucher-subsidy-extension",
-      "at": "2026-11-08T11:30:31+08:00"
-    },
-    {
-      "channel": "财经新闻",
-      "title": "央行利率“换锚”：从7天到隔夜 货币政策传导新变化 - 经济观察网",
-      "key": "evt:pboc-interest-rate-anchor-switch",
-      "at": "2026-11-08T12:00:36+08:00"
-    },
-    {
-      "channel": "红头一句话",
-      "title": "国家能源局综合司关于公示“人工智能+” 能源试点项目清单的通知 - 国家能源局",
-      "key": "evt:ai-plus-energy-pilot-list",
-      "at": "2026-11-08T12:30:29+08:00"
-    },
-    {
-      "channel": "财经新闻",
-      "title": "China's yuan dilemma: too weak abroad and too strong at home - Reuters",
-      "key": "evt:yuan-dilemma-weak-abroad-strong-home",
-      "at": "2026-11-08T13:00:36+08:00"
-    },
-    {
-      "channel": "红头一句话",
-      "title": "中共中央发出通知 部署党的二十一大代表选举工作 - 北京市人民政府门户网站",
-      "key": "evt:21st-party-congress-delegate-election",
-      "at": "2026-11-08T13:30:28+08:00"
-    },
-    {
-      "channel": "编制观察",
-      "title": "五部门：这些“央国企招聘”全是骗局 - 人民日报-有品质的新闻",
-      "key": "evt:fake-soe-recruitment-scam-warning",
-      "at": "2026-11-08T14:00:39+08:00"
-    },
-    {
-      "channel": "红头一句话",
-      "title": "中共中央发出通知 部署党的二十一大代表选举工作 - 北京市人民政府门户网站",
-      "key": "evt:ccp-21st-congress-delegate-election",
-      "at": "2026-11-08T15:00:37+08:00"
-    },
-    {
-      "channel": "编制观察",
-      "title": "“骐骥秋实”上海国资国企2027届高校毕业生校园招聘正式启动！_国企招聘 - 上海市国有资产监督管理委员会",
-      "key": "evt:shanghai-soe-campus-recruitment-2027",
-      "at": "2026-11-08T15:30:29+08:00"
-    },
-    {
-      "channel": "红头一句话",
-      "title": "中共中央发出通知 部署党的二十一大代表选举工作 - 北京市人民政府门户网站",
-      "key": "evt:party-21st-congress-delegate-election-notice",
-      "at": "2026-11-08T16:00:36+08:00"
-    },
-    {
-      "channel": "编制观察",
-      "title": "北京市各级机关2026年度考试录用公务员公告 - 北京市人民政府门户网站",
-      "key": "evt:beijing-2026-civil-servant-exam-announcement",
-      "at": "2026-11-08T16:30:32+08:00"
-    },
-    {
-      "channel": "吹牛弹药",
-      "title": "Goodbye Claude, Hello Pi",
-      "key": "evt:claude-to-pi-switch",
-      "at": "2026-11-08T18:00:37+08:00"
-    },
-    {
-      "channel": "军事",
-      "title": "美军扩大对伊朗封锁范围 从海上石油出口转向陆上军事供应链 - 财联社",
-      "key": "evt:us-iran-land-supply-chain-blockade",
-      "at": "2026-11-08T18:30:29+08:00"
-    },
-    {
-      "channel": "吹牛弹药",
-      "title": "I'm Rewriting IBM SPSS Statistics in 100% Safe Rust, Alone",
-      "key": "evt:statcraft-rust-spss-rewrite",
-      "at": "2026-11-08T19:00:36+08:00"
-    },
-    {
-      "channel": "军事",
-      "title": "EXCLUSIVE: Expanding on naval blockade, US military looks to restrict Iranian land commerce - Reuters",
-      "key": "evt:us-iran-land-commerce-blockade",
-      "at": "2026-11-08T19:30:28+08:00"
-    },
-    {
-      "channel": "吹牛弹药",
-      "title": "I'm Rewriting IBM SPSS Statistics in 100% Safe Rust, Alone",
-      "key": "evt:statcraft-spss-rust-rewrite",
-      "at": "2026-11-08T20:00:37+08:00"
-    },
-    {
-      "channel": "军事",
-      "title": "央视公开：东风-61洲际战略导弹正式装备部队，与美最强导弹差距明显？ - 风闻",
-      "key": "evt:df-61-icbm-inducted",
-      "at": "2026-11-08T20:30:31+08:00"
-    },
-    {
-      "channel": "吹牛弹药",
-      "title": "Agent memory needs its OpenTelemetry moment",
-      "key": "evt:agent-memory-format",
-      "at": "2026-11-08T21:00:36+08:00"
-    },
-    {
-      "channel": "军事",
-      "title": "吉林省9家国防教育基地摘牌：开放程度不高、参观群众不多、基础设施陈旧 - ThePaper.cn",
-      "key": "evt:jilin-defense-education-bases-delisted",
-      "at": "2026-11-08T22:30:31+08:00"
-    },
-    {
-      "channel": "吹牛弹药",
-      "title": "Llama-modchip: 284B DeepSeek on 64GB RAM, no GPU",
-      "key": "evt:llama-modchip-deepseek-64gb",
-      "at": "2026-11-08T23:00:40+08:00"
+      "title": "Nvidia Board of Directors Is Investigating Jensen Huang",
+      "key": "evt:nvidia-board-investigates-jensen-huang",
+      "at": "2026-11-09T07:00:38+08:00"
     }
   ],
   "alerts": {},
-  "heartbeat_date": "2026-11-08",
-  "review_date": "2026-11-08",
-  "last_push_at": "2026-11-08T23:00:40+08:00"
+  "heartbeat_date": "2026-11-09",
+  "review_date": "",
+  "last_push_at": "2026-11-09T07:00:38+08:00"
 }
