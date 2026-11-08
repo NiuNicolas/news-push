@@ -890,5 +890,11 @@
     "channel": "AI 信息差",
     "event": "openai-11b-raise-1-25t-valuation",
     "at": "2026-11-08T09:00:37+08:00"
+  },
+  "evt:jpm-ai-capex-mid-expansion-2027": {
+    "title": "摩根大通中国首席经济学家、大中华区经济研究主管朱锋：AI投资仍处扩张中期，2027年相关投资有望保持高位 - 手机网易网",
+    "channel": "学界前沿",
+    "event": "jpm-ai-capex-mid-expansion-2027",
+    "at": "2026-11-08T09:30:31+08:00"
   }
 }
