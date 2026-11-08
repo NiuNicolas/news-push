@@ -968,5 +968,11 @@
     "channel": "红头一句话",
     "event": "party-21st-congress-delegate-election-notice",
     "at": "2026-11-08T16:00:36+08:00"
+  },
+  "evt:beijing-2026-civil-servant-exam-announcement": {
+    "title": "北京市各级机关2026年度考试录用公务员公告 - 北京市人民政府门户网站",
+    "channel": "编制观察",
+    "event": "beijing-2026-civil-servant-exam-announcement",
+    "at": "2026-11-08T16:30:32+08:00"
   }
 }
