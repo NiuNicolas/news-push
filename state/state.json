@@ -4,10 +4,10 @@
     "AI 信息差": 4,
     "学界前沿": 4,
     "财经新闻": 3,
-    "红头一句话": 3,
+    "红头一句话": 4,
     "编制观察": 1
   },
-  "last_channel": "编制观察",
+  "last_channel": "红头一句话",
   "items": [
     {
       "channel": "AI 信息差",
@@ -98,10 +98,16 @@
       "title": "五部门：这些“央国企招聘”全是骗局 - 人民日报-有品质的新闻",
       "key": "evt:fake-soe-recruitment-scam-warning",
       "at": "2026-11-08T14:00:39+08:00"
+    },
+    {
+      "channel": "红头一句话",
+      "title": "中共中央发出通知 部署党的二十一大代表选举工作 - 北京市人民政府门户网站",
+      "key": "evt:ccp-21st-congress-delegate-election",
+      "at": "2026-11-08T15:00:37+08:00"
     }
   ],
   "alerts": {},
   "heartbeat_date": "2026-11-08",
   "review_date": "",
-  "last_push_at": "2026-11-08T14:00:39+08:00"
+  "last_push_at": "2026-11-08T15:00:37+08:00"
 }

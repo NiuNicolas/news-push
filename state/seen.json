@@ -950,5 +950,11 @@
     "channel": "编制观察",
     "event": "fake-soe-recruitment-scam-warning",
     "at": "2026-11-08T14:00:39+08:00"
+  },
+  "evt:ccp-21st-congress-delegate-election": {
+    "title": "中共中央发出通知 部署党的二十一大代表选举工作 - 北京市人民政府门户网站",
+    "channel": "红头一句话",
+    "event": "ccp-21st-congress-delegate-election",
+    "at": "2026-11-08T15:00:37+08:00"
   }
 }
