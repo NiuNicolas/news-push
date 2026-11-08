@@ -932,5 +932,11 @@
     "channel": "红头一句话",
     "event": "ai-plus-energy-pilot-list",
     "at": "2026-11-08T12:30:29+08:00"
+  },
+  "evt:yuan-dilemma-weak-abroad-strong-home": {
+    "title": "China's yuan dilemma: too weak abroad and too strong at home - Reuters",
+    "channel": "财经新闻",
+    "event": "yuan-dilemma-weak-abroad-strong-home",
+    "at": "2026-11-08T13:00:36+08:00"
   }
 }
