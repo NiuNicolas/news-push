@@ -962,5 +962,11 @@
     "channel": "编制观察",
     "event": "shanghai-soe-campus-recruitment-2027",
     "at": "2026-11-08T15:30:29+08:00"
+  },
+  "evt:party-21st-congress-delegate-election-notice": {
+    "title": "中共中央发出通知 部署党的二十一大代表选举工作 - 北京市人民政府门户网站",
+    "channel": "红头一句话",
+    "event": "party-21st-congress-delegate-election-notice",
+    "at": "2026-11-08T16:00:36+08:00"
   }
 }
