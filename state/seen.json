@@ -986,5 +986,11 @@
     "channel": "军事",
     "event": "us-iran-land-supply-chain-blockade",
     "at": "2026-11-08T18:30:29+08:00"
+  },
+  "evt:statcraft-rust-spss-rewrite": {
+    "title": "I'm Rewriting IBM SPSS Statistics in 100% Safe Rust, Alone",
+    "channel": "吹牛弹药",
+    "event": "statcraft-rust-spss-rewrite",
+    "at": "2026-11-08T19:00:36+08:00"
   }
 }
