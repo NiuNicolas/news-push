@@ -944,5 +944,11 @@
     "channel": "红头一句话",
     "event": "21st-party-congress-delegate-election",
     "at": "2026-11-08T13:30:28+08:00"
+  },
+  "evt:fake-soe-recruitment-scam-warning": {
+    "title": "五部门：这些“央国企招聘”全是骗局 - 人民日报-有品质的新闻",
+    "channel": "编制观察",
+    "event": "fake-soe-recruitment-scam-warning",
+    "at": "2026-11-08T14:00:39+08:00"
   }
 }
