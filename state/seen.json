@@ -872,5 +872,11 @@
     "channel": "学界前沿",
     "event": "jpm-ai-capex-mid-cycle-2027",
     "at": "2026-11-08T07:30:30+08:00"
+  },
+  "evt:claude-code-dont-ask-again-secret-leak": {
+    "title": "Claude Code's \"Don't Ask Again\" exposes passwords in 1,122 public GitHub files",
+    "channel": "AI 信息差",
+    "event": "claude-code-dont-ask-again-secret-leak",
+    "at": "2026-11-08T08:00:41+08:00"
   }
 }
