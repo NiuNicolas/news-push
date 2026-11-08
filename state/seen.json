@@ -974,5 +974,11 @@
     "channel": "编制观察",
     "event": "beijing-2026-civil-servant-exam-announcement",
     "at": "2026-11-08T16:30:32+08:00"
+  },
+  "evt:claude-to-pi-switch": {
+    "title": "Goodbye Claude, Hello Pi",
+    "channel": "吹牛弹药",
+    "event": "claude-to-pi-switch",
+    "at": "2026-11-08T18:00:37+08:00"
   }
 }
