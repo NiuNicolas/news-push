@@ -896,5 +896,11 @@
     "channel": "学界前沿",
     "event": "jpm-ai-capex-mid-expansion-2027",
     "at": "2026-11-08T09:30:31+08:00"
+  },
+  "evt:four-2s-any-integer": {
+    "title": "Making any integer with four 2s (2025)",
+    "channel": "AI 信息差",
+    "event": "four-2s-any-integer",
+    "at": "2026-11-08T10:00:37+08:00"
   }
 }
