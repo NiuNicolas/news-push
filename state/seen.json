@@ -926,5 +926,11 @@
     "channel": "财经新闻",
     "event": "pboc-interest-rate-anchor-switch",
     "at": "2026-11-08T12:00:36+08:00"
+  },
+  "evt:ai-plus-energy-pilot-list": {
+    "title": "国家能源局综合司关于公示“人工智能+” 能源试点项目清单的通知 - 国家能源局",
+    "channel": "红头一句话",
+    "event": "ai-plus-energy-pilot-list",
+    "at": "2026-11-08T12:30:29+08:00"
   }
 }
