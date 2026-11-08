@@ -920,5 +920,11 @@
     "channel": "红头一句话",
     "event": "beijing-data-voucher-subsidy-extension",
     "at": "2026-11-08T11:30:31+08:00"
+  },
+  "evt:pboc-interest-rate-anchor-switch": {
+    "title": "央行利率“换锚”：从7天到隔夜 货币政策传导新变化 - 经济观察网",
+    "channel": "财经新闻",
+    "event": "pboc-interest-rate-anchor-switch",
+    "at": "2026-11-08T12:00:36+08:00"
   }
 }
