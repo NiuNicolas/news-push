@@ -1016,5 +1016,11 @@
     "channel": "吹牛弹药",
     "event": "agent-memory-format",
     "at": "2026-11-08T21:00:36+08:00"
+  },
+  "evt:jilin-defense-education-bases-delisted": {
+    "title": "吉林省9家国防教育基地摘牌：开放程度不高、参观群众不多、基础设施陈旧 - ThePaper.cn",
+    "channel": "军事",
+    "event": "jilin-defense-education-bases-delisted",
+    "at": "2026-11-08T22:30:31+08:00"
   }
 }
