@@ -1034,5 +1034,11 @@
     "channel": "AI 信息差",
     "event": "nvidia-board-investigates-jensen-huang",
     "at": "2026-11-09T07:00:38+08:00"
+  },
+  "evt:china-site-statistics-conference-xian-2026": {
+    "title": "中国现场统计研究会第十二届全国会员代表大会 暨2026统计前沿研讨会在西安财经大学召开 - 凤凰网",
+    "channel": "学界前沿",
+    "event": "china-site-statistics-conference-xian-2026",
+    "at": "2026-11-09T07:30:30+08:00"
   }
 }
