@@ -1010,5 +1010,11 @@
     "channel": "军事",
     "event": "df-61-icbm-inducted",
     "at": "2026-11-08T20:30:31+08:00"
+  },
+  "evt:agent-memory-format": {
+    "title": "Agent memory needs its OpenTelemetry moment",
+    "channel": "吹牛弹药",
+    "event": "agent-memory-format",
+    "at": "2026-11-08T21:00:36+08:00"
   }
 }
