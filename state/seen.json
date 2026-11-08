@@ -1004,5 +1004,11 @@
     "channel": "吹牛弹药",
     "event": "statcraft-spss-rust-rewrite",
     "at": "2026-11-08T20:00:37+08:00"
+  },
+  "evt:df-61-icbm-inducted": {
+    "title": "央视公开：东风-61洲际战略导弹正式装备部队，与美最强导弹差距明显？ - 风闻",
+    "channel": "军事",
+    "event": "df-61-icbm-inducted",
+    "at": "2026-11-08T20:30:31+08:00"
   }
 }
