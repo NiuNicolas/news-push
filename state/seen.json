@@ -908,5 +908,11 @@
     "channel": "学界前沿",
     "event": "ai-image-statistical-fitting-aesthetic-convergen",
     "at": "2026-11-08T10:30:30+08:00"
+  },
+  "evt:yuan-dilemma-strong-at-home-weak-abroad": {
+    "title": "China's yuan dilemma: too weak abroad and too strong at home - Reuters",
+    "channel": "财经新闻",
+    "event": "yuan-dilemma-strong-at-home-weak-abroad",
+    "at": "2026-11-08T11:00:40+08:00"
   }
 }
