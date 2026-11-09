@@ -1052,5 +1052,11 @@
     "channel": "学界前沿",
     "event": "causal-embeddings-for-recommendation",
     "at": "2026-11-09T08:30:30+08:00"
+  },
+  "evt:meta-muse-spaces-agent": {
+    "title": "Meta introduces Spaces, a new way to collaborate with your Muse agent",
+    "channel": "AI 信息差",
+    "event": "meta-muse-spaces-agent",
+    "at": "2026-11-09T09:00:38+08:00"
   }
 }
