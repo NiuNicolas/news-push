@@ -1130,5 +1130,11 @@
     "channel": "红头一句话",
     "event": "china-us-tariff-adjustment",
     "at": "2026-11-09T15:30:29+08:00"
+  },
+  "evt:fake-soe-recruitment-scams-warning": {
+    "title": "五部门：这些“央国企招聘”全是骗局 - 人民日报-有品质的新闻",
+    "channel": "编制观察",
+    "event": "fake-soe-recruitment-scams-warning",
+    "at": "2026-11-09T16:00:43+08:00"
   }
 }

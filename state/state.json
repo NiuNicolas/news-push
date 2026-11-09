@@ -5,9 +5,9 @@
     "学界前沿": 3,
     "财经新闻": 3,
     "红头一句话": 5,
-    "编制观察": 2
+    "编制观察": 3
   },
-  "last_channel": "红头一句话",
+  "last_channel": "编制观察",
   "items": [
     {
       "channel": "AI 信息差",
@@ -110,10 +110,16 @@
       "title": "新华社消息丨国务院关税税则委员会：调整对原产于美国的进口商品加征关税措施 - 新华网",
       "key": "evt:china-us-tariff-adjustment",
       "at": "2026-11-09T15:30:29+08:00"
+    },
+    {
+      "channel": "编制观察",
+      "title": "五部门：这些“央国企招聘”全是骗局 - 人民日报-有品质的新闻",
+      "key": "evt:fake-soe-recruitment-scams-warning",
+      "at": "2026-11-09T16:00:43+08:00"
     }
   ],
   "alerts": {},
   "heartbeat_date": "2026-11-09",
   "review_date": "",
-  "last_push_at": "2026-11-09T15:30:29+08:00"
+  "last_push_at": "2026-11-09T16:00:43+08:00"
 }
