@@ -1088,5 +1088,11 @@
     "channel": "财经新闻",
     "event": "china-yuan-dilemma",
     "at": "2026-11-09T12:00:36+08:00"
+  },
+  "evt:china-tariff-adjustment-us-goods": {
+    "title": "国务院关税税则委员会发布公告调整对原产于美国的进口商品加征关税措施 - 京报网",
+    "channel": "红头一句话",
+    "event": "china-tariff-adjustment-us-goods",
+    "at": "2026-11-09T12:30:32+08:00"
   }
 }

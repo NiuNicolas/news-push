@@ -4,9 +4,9 @@
     "AI 信息差": 4,
     "学界前沿": 3,
     "财经新闻": 2,
-    "红头一句话": 1
+    "红头一句话": 2
   },
-  "last_channel": "财经新闻",
+  "last_channel": "红头一句话",
   "items": [
     {
       "channel": "AI 信息差",
@@ -67,10 +67,16 @@
       "title": "China's yuan dilemma: too weak abroad and too strong at home - Reuters",
       "key": "evt:china-yuan-dilemma",
       "at": "2026-11-09T12:00:36+08:00"
+    },
+    {
+      "channel": "红头一句话",
+      "title": "国务院关税税则委员会发布公告调整对原产于美国的进口商品加征关税措施 - 京报网",
+      "key": "evt:china-tariff-adjustment-us-goods",
+      "at": "2026-11-09T12:30:32+08:00"
     }
   ],
   "alerts": {},
   "heartbeat_date": "2026-11-09",
   "review_date": "",
-  "last_push_at": "2026-11-09T12:00:36+08:00"
+  "last_push_at": "2026-11-09T12:30:32+08:00"
 }
