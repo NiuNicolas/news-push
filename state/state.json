@@ -5,9 +5,10 @@
     "学界前沿": 4,
     "财经新闻": 3,
     "红头一句话": 5,
-    "编制观察": 4
+    "编制观察": 4,
+    "吹牛弹药": 1
   },
-  "last_channel": "编制观察",
+  "last_channel": "吹牛弹药",
   "items": [
     {
       "channel": "AI 信息差",
@@ -128,10 +129,16 @@
       "title": "五部门：这些“央国企招聘”全是骗局 - 人民日报-有品质的新闻",
       "key": "evt:fake-state-owned-recruitment-scams-warning",
       "at": "2026-11-09T17:00:40+08:00"
+    },
+    {
+      "channel": "吹牛弹药",
+      "title": "ChatGPT Desktop forwards your SSH agent to remote machines",
+      "key": "evt:chatgpt-desktop-ssh-agent-forwarding",
+      "at": "2026-11-09T18:01:03+08:00"
     }
   ],
   "alerts": {},
   "heartbeat_date": "2026-11-09",
   "review_date": "",
-  "last_push_at": "2026-11-09T17:00:40+08:00"
+  "last_push_at": "2026-11-09T18:01:03+08:00"
 }
