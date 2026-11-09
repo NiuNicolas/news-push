@@ -1136,5 +1136,11 @@
     "channel": "编制观察",
     "event": "fake-soe-recruitment-scams-warning",
     "at": "2026-11-09T16:00:43+08:00"
+  },
+  "evt:causal-inference-social-network-formation": {
+    "title": "[2604.17952] Causal inference for social network formation - arXiv",
+    "channel": "学界前沿",
+    "event": "causal-inference-social-network-formation",
+    "at": "2026-11-09T16:30:30+08:00"
   }
 }

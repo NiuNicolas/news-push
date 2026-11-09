@@ -2,12 +2,12 @@
   "date": "2026-11-09",
   "counts": {
     "AI 信息差": 4,
-    "学界前沿": 3,
+    "学界前沿": 4,
     "财经新闻": 3,
     "红头一句话": 5,
     "编制观察": 3
   },
-  "last_channel": "编制观察",
+  "last_channel": "学界前沿",
   "items": [
     {
       "channel": "AI 信息差",
@@ -116,10 +116,16 @@
       "title": "五部门：这些“央国企招聘”全是骗局 - 人民日报-有品质的新闻",
       "key": "evt:fake-soe-recruitment-scams-warning",
       "at": "2026-11-09T16:00:43+08:00"
+    },
+    {
+      "channel": "学界前沿",
+      "title": "[2604.17952] Causal inference for social network formation - arXiv",
+      "key": "evt:causal-inference-social-network-formation",
+      "at": "2026-11-09T16:30:30+08:00"
     }
   ],
   "alerts": {},
   "heartbeat_date": "2026-11-09",
   "review_date": "",
-  "last_push_at": "2026-11-09T16:00:43+08:00"
+  "last_push_at": "2026-11-09T16:30:30+08:00"
 }
