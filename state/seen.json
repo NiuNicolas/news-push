@@ -1046,5 +1046,11 @@
     "channel": "AI 信息差",
     "event": "fighting-ai-brain-fry",
     "at": "2026-11-09T08:00:40+08:00"
+  },
+  "evt:causal-embeddings-for-recommendation": {
+    "title": "[1706.07639] Causal Embeddings for Recommendation - arXiv",
+    "channel": "学界前沿",
+    "event": "causal-embeddings-for-recommendation",
+    "at": "2026-11-09T08:30:30+08:00"
   }
 }
