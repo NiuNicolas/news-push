@@ -1142,5 +1142,11 @@
     "channel": "学界前沿",
     "event": "causal-inference-social-network-formation",
     "at": "2026-11-09T16:30:30+08:00"
+  },
+  "evt:fake-state-owned-recruitment-scams-warning": {
+    "title": "五部门：这些“央国企招聘”全是骗局 - 人民日报-有品质的新闻",
+    "channel": "编制观察",
+    "event": "fake-state-owned-recruitment-scams-warning",
+    "at": "2026-11-09T17:00:40+08:00"
   }
 }
