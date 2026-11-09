@@ -1154,5 +1154,11 @@
     "channel": "吹牛弹药",
     "event": "chatgpt-desktop-ssh-agent-forwarding",
     "at": "2026-11-09T18:01:03+08:00"
+  },
+  "evt:us-military-disabled-cargo-vessel-gulf-of-oman": {
+    "title": "US military says it disabled cargo vessel in Gulf of Oman - Reuters",
+    "channel": "军事",
+    "event": "us-military-disabled-cargo-vessel-gulf-of-oman",
+    "at": "2026-11-09T18:30:33+08:00"
   }
 }
