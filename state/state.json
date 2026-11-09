@@ -2,9 +2,10 @@
   "date": "2026-11-09",
   "counts": {
     "AI 信息差": 4,
-    "学界前沿": 3
+    "学界前沿": 3,
+    "财经新闻": 1
   },
-  "last_channel": "AI 信息差",
+  "last_channel": "财经新闻",
   "items": [
     {
       "channel": "AI 信息差",
@@ -47,10 +48,16 @@
       "title": "I'm Not Convinced the AI Bubble Exists",
       "key": "evt:ai-bubble-debate",
       "at": "2026-11-09T10:00:38+08:00"
+    },
+    {
+      "channel": "财经新闻",
+      "title": "Nasdaq posts biggest daily drop in 19 months on fears of AI regulations - Reuters",
+      "key": "evt:nasdaq-ai-regulation-drop",
+      "at": "2026-11-09T11:00:48+08:00"
     }
   ],
   "alerts": {},
   "heartbeat_date": "2026-11-09",
   "review_date": "",
-  "last_push_at": "2026-11-09T10:00:38+08:00"
+  "last_push_at": "2026-11-09T11:00:48+08:00"
 }
