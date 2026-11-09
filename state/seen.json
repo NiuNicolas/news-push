@@ -1064,5 +1064,11 @@
     "channel": "学界前沿",
     "event": "jpmorgan-china-ai-capex-mid-cycle",
     "at": "2026-11-09T09:30:34+08:00"
+  },
+  "evt:ai-bubble-debate": {
+    "title": "I'm Not Convinced the AI Bubble Exists",
+    "channel": "AI 信息差",
+    "event": "ai-bubble-debate",
+    "at": "2026-11-09T10:00:38+08:00"
   }
 }
