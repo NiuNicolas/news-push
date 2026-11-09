@@ -1124,5 +1124,11 @@
     "channel": "编制观察",
     "event": "fake-soe-recruitment-scams",
     "at": "2026-11-09T15:00:39+08:00"
+  },
+  "evt:china-us-tariff-adjustment": {
+    "title": "新华社消息丨国务院关税税则委员会：调整对原产于美国的进口商品加征关税措施 - 新华网",
+    "channel": "红头一句话",
+    "event": "china-us-tariff-adjustment",
+    "at": "2026-11-09T15:30:29+08:00"
   }
 }
