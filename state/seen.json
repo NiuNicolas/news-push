@@ -1196,5 +1196,11 @@
     "channel": "军事",
     "event": "syria-saudi-military-ties-houthi",
     "at": "2026-11-09T22:00:41+08:00"
+  },
+  "evt:tesla-cybertruck-end": {
+    "title": "Elon Musk appears to signal the end of the road for Cybertruck",
+    "channel": "吹牛弹药",
+    "event": "tesla-cybertruck-end",
+    "at": "2026-11-09T22:30:32+08:00"
   }
 }
