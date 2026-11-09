@@ -1184,5 +1184,11 @@
     "channel": "军事",
     "event": "syria-saudi-military-training-houthi",
     "at": "2026-11-09T20:30:36+08:00"
+  },
+  "evt:next-concept-modeling-parallel-text-generation": {
+    "title": "Next-Concept Modeling: Fast, Parallel Coarse-to-Fine Text Generation",
+    "channel": "吹牛弹药",
+    "event": "next-concept-modeling-parallel-text-generation",
+    "at": "2026-11-09T21:00:40+08:00"
   }
 }
