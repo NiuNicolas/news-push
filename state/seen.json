@@ -1076,5 +1076,11 @@
     "channel": "财经新闻",
     "event": "nasdaq-ai-regulation-drop",
     "at": "2026-11-09T11:00:48+08:00"
+  },
+  "evt:beijing-2027-civil-service-exam": {
+    "title": "北京市各级机关2027年度考试录用公务员公告 - 北京市人民政府门户网站",
+    "channel": "红头一句话",
+    "event": "beijing-2027-civil-service-exam",
+    "at": "2026-11-09T11:30:30+08:00"
   }
 }
