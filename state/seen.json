@@ -1220,5 +1220,11 @@
     "channel": "AI 信息差",
     "event": "meta-muse-ember-agent-model",
     "at": "2026-11-10T07:00:41+08:00"
+  },
+  "evt:slopshape-ai-generated-web-content": {
+    "title": "SlopShape: Identifying AI-Generated Commercial Web Content - arXiv",
+    "channel": "学界前沿",
+    "event": "slopshape-ai-generated-web-content",
+    "at": "2026-11-10T07:30:30+08:00"
   }
 }
