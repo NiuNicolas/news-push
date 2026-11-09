@@ -1208,5 +1208,11 @@
     "channel": "军事",
     "event": "syria-saudi-military-training",
     "at": "2026-11-09T23:00:43+08:00"
+  },
+  "evt:faa-floppy-disks-retire-2028": {
+    "title": "US FAA says it will phase out floppy disks from air traffic control by 2028 - Reuters",
+    "channel": "隔岸观火",
+    "event": "faa-floppy-disks-retire-2028",
+    "at": "2026-11-09T23:30:33+08:00"
   }
 }
