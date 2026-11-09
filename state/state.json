@@ -4,10 +4,10 @@
     "AI 信息差": 4,
     "学界前沿": 3,
     "财经新闻": 3,
-    "红头一句话": 3,
+    "红头一句话": 4,
     "编制观察": 1
   },
-  "last_channel": "编制观察",
+  "last_channel": "红头一句话",
   "items": [
     {
       "channel": "AI 信息差",
@@ -92,10 +92,16 @@
       "title": "不法分子冒充海关实施招聘诈骗 海关总署发布严正声明 - 中国新闻网",
       "key": "evt:china-customs-recruitment-scam-warning",
       "at": "2026-11-09T14:00:37+08:00"
+    },
+    {
+      "channel": "红头一句话",
+      "title": "关于对《大兴区关于促进劳动者高质量充分就业的指导意见及若干实施细则（征求意见稿）》公开征集意见的公告 - 北京市人民政府门户网站",
+      "key": "evt:daxing-employment-subsidy-policy",
+      "at": "2026-11-09T14:30:30+08:00"
     }
   ],
   "alerts": {},
   "heartbeat_date": "2026-11-09",
   "review_date": "",
-  "last_push_at": "2026-11-09T14:00:37+08:00"
+  "last_push_at": "2026-11-09T14:30:30+08:00"
 }
