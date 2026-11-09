@@ -1040,5 +1040,11 @@
     "channel": "学界前沿",
     "event": "china-site-statistics-conference-xian-2026",
     "at": "2026-11-09T07:30:30+08:00"
+  },
+  "evt:fighting-ai-brain-fry": {
+    "title": "How I Fight AI Brain Fry",
+    "channel": "AI 信息差",
+    "event": "fighting-ai-brain-fry",
+    "at": "2026-11-09T08:00:40+08:00"
   }
 }
