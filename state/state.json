@@ -2,9 +2,9 @@
   "date": "2026-11-09",
   "counts": {
     "AI 信息差": 3,
-    "学界前沿": 2
+    "学界前沿": 3
   },
-  "last_channel": "AI 信息差",
+  "last_channel": "学界前沿",
   "items": [
     {
       "channel": "AI 信息差",
@@ -35,10 +35,16 @@
       "title": "Meta introduces Spaces, a new way to collaborate with your Muse agent",
       "key": "evt:meta-muse-spaces-agent",
       "at": "2026-11-09T09:00:38+08:00"
+    },
+    {
+      "channel": "学界前沿",
+      "title": "摩根大通中国首席经济学家、大中华区经济研究主管朱锋：AI投资仍处扩张中期，2027年相关投资有望保持高位 - 手机网易网",
+      "key": "evt:jpmorgan-china-ai-capex-mid-cycle",
+      "at": "2026-11-09T09:30:34+08:00"
     }
   ],
   "alerts": {},
   "heartbeat_date": "2026-11-09",
   "review_date": "",
-  "last_push_at": "2026-11-09T09:00:38+08:00"
+  "last_push_at": "2026-11-09T09:30:34+08:00"
 }
