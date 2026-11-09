@@ -1202,5 +1202,11 @@
     "channel": "吹牛弹药",
     "event": "tesla-cybertruck-end",
     "at": "2026-11-09T22:30:32+08:00"
+  },
+  "evt:syria-saudi-military-training": {
+    "title": "Syria aids Saudi Arabia with military advice and training amid Houthi attacks, sources say - Reuters",
+    "channel": "军事",
+    "event": "syria-saudi-military-training",
+    "at": "2026-11-09T23:00:43+08:00"
   }
 }
