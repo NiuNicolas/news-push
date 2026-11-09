@@ -1160,5 +1160,11 @@
     "channel": "军事",
     "event": "us-military-disabled-cargo-vessel-gulf-of-oman",
     "at": "2026-11-09T18:30:33+08:00"
+  },
+  "evt:jensen-huang-affair-spy-scandal": {
+    "title": "Jensen Huang: Why a personal scandal for the face of the AI boom has provoked a national security scare",
+    "channel": "吹牛弹药",
+    "event": "jensen-huang-affair-spy-scandal",
+    "at": "2026-11-09T19:00:39+08:00"
   }
 }
