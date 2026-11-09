@@ -1094,5 +1094,11 @@
     "channel": "红头一句话",
     "event": "china-tariff-adjustment-us-goods",
     "at": "2026-11-09T12:30:32+08:00"
+  },
+  "evt:csc-2027-a-share-profit-rate-handover": {
+    "title": "中信建投：2027年A股将迎来“盈利下行+贴现率下行”的交接年_券商最新研判 - 证券之星",
+    "channel": "财经新闻",
+    "event": "csc-2027-a-share-profit-rate-handover",
+    "at": "2026-11-09T13:00:39+08:00"
   }
 }
