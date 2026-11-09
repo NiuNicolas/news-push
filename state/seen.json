@@ -1214,5 +1214,11 @@
     "channel": "隔岸观火",
     "event": "faa-floppy-disks-retire-2028",
     "at": "2026-11-09T23:30:33+08:00"
+  },
+  "evt:meta-muse-ember-agent-model": {
+    "title": "Meta releases Muse Ember, a new lightweight model for agent execution",
+    "channel": "AI 信息差",
+    "event": "meta-muse-ember-agent-model",
+    "at": "2026-11-10T07:00:41+08:00"
   }
 }
