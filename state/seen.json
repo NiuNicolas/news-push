@@ -1172,5 +1172,11 @@
     "channel": "军事",
     "event": "syria-saudi-military-advice-houthi",
     "at": "2026-11-09T19:30:31+08:00"
+  },
+  "evt:jensen-huang-scandal-national-security": {
+    "title": "Jensen Huang: Why a personal scandal for the face of the AI boom has provoked a national security scare",
+    "channel": "吹牛弹药",
+    "event": "jensen-huang-scandal-national-security",
+    "at": "2026-11-09T20:00:40+08:00"
   }
 }
