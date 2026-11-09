@@ -1082,5 +1082,11 @@
     "channel": "红头一句话",
     "event": "beijing-2027-civil-service-exam",
     "at": "2026-11-09T11:30:30+08:00"
+  },
+  "evt:china-yuan-dilemma": {
+    "title": "China's yuan dilemma: too weak abroad and too strong at home - Reuters",
+    "channel": "财经新闻",
+    "event": "china-yuan-dilemma",
+    "at": "2026-11-09T12:00:36+08:00"
   }
 }
