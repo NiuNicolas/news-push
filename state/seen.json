@@ -1118,5 +1118,11 @@
     "channel": "红头一句话",
     "event": "daxing-employment-subsidy-policy",
     "at": "2026-11-09T14:30:30+08:00"
+  },
+  "evt:fake-soe-recruitment-scams": {
+    "title": "五部门：这些“央国企招聘”全是骗局 - 人民日报-有品质的新闻",
+    "channel": "编制观察",
+    "event": "fake-soe-recruitment-scams",
+    "at": "2026-11-09T15:00:39+08:00"
   }
 }
