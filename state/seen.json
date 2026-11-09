@@ -1178,5 +1178,11 @@
     "channel": "吹牛弹药",
     "event": "jensen-huang-scandal-national-security",
     "at": "2026-11-09T20:00:40+08:00"
+  },
+  "evt:syria-saudi-military-training-houthi": {
+    "title": "Syria aids Saudi Arabia with military advice and training amid Houthi attacks, sources say - Reuters",
+    "channel": "军事",
+    "event": "syria-saudi-military-training-houthi",
+    "at": "2026-11-09T20:30:36+08:00"
   }
 }
