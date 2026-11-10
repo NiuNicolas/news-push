@@ -1244,5 +1244,11 @@
     "channel": "AI 信息差",
     "event": "anthropic-ai-scientific-models",
     "at": "2026-11-10T09:00:40+08:00"
+  },
+  "evt:aut-creativity-statistical-fragility": {
+    "title": "替代用途任务（AUT）创造力研究的统计脆弱性：一项系统综述 - 生物通",
+    "channel": "学界前沿",
+    "event": "aut-creativity-statistical-fragility",
+    "at": "2026-11-10T10:00:39+08:00"
   }
 }
