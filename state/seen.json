@@ -1250,5 +1250,11 @@
     "channel": "学界前沿",
     "event": "aut-creativity-statistical-fragility",
     "at": "2026-11-10T10:00:39+08:00"
+  },
+  "evt:usps-zip-code-boundary-polygons": {
+    "title": "USPS now offers official ZIP Code boundary polygons",
+    "channel": "AI 信息差",
+    "event": "usps-zip-code-boundary-polygons",
+    "at": "2026-11-10T10:30:41+08:00"
   }
 }

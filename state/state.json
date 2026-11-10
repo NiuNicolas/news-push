@@ -1,10 +1,10 @@
 {
   "date": "2026-11-10",
   "counts": {
-    "AI 信息差": 3,
+    "AI 信息差": 4,
     "学界前沿": 3
   },
-  "last_channel": "学界前沿",
+  "last_channel": "AI 信息差",
   "items": [
     {
       "channel": "AI 信息差",
@@ -41,10 +41,16 @@
       "title": "替代用途任务（AUT）创造力研究的统计脆弱性：一项系统综述 - 生物通",
       "key": "evt:aut-creativity-statistical-fragility",
       "at": "2026-11-10T10:00:39+08:00"
+    },
+    {
+      "channel": "AI 信息差",
+      "title": "USPS now offers official ZIP Code boundary polygons",
+      "key": "evt:usps-zip-code-boundary-polygons",
+      "at": "2026-11-10T10:30:41+08:00"
     }
   ],
   "alerts": {},
   "heartbeat_date": "2026-11-10",
   "review_date": "",
-  "last_push_at": "2026-11-10T10:00:39+08:00"
+  "last_push_at": "2026-11-10T10:30:41+08:00"
 }
