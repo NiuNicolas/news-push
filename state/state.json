@@ -1,189 +1,19 @@
 {
-  "date": "2026-11-10",
+  "date": "2026-11-11",
   "counts": {
-    "AI 信息差": 4,
-    "学界前沿": 3,
-    "财经新闻": 2,
-    "红头一句话": 4,
-    "编制观察": 3,
-    "吹牛弹药": 5,
-    "军事": 5,
-    "隔岸观火": 1,
-    "微博在吵什么": 1
+    "AI 信息差": 1
   },
-  "last_channel": "微博在吵什么",
+  "last_channel": "AI 信息差",
   "items": [
     {
       "channel": "AI 信息差",
-      "title": "Meta releases Muse Ember, a new lightweight model for agent execution",
-      "key": "evt:meta-muse-ember-agent-model",
-      "at": "2026-11-10T07:00:41+08:00"
-    },
-    {
-      "channel": "学界前沿",
-      "title": "SlopShape: Identifying AI-Generated Commercial Web Content - arXiv",
-      "key": "evt:slopshape-ai-generated-web-content",
-      "at": "2026-11-10T07:30:30+08:00"
-    },
-    {
-      "channel": "AI 信息差",
-      "title": "Meta releases Muse Ember, a new lightweight model for agent execution",
-      "key": "evt:meta-muse-ember-lightweight-agent-model",
-      "at": "2026-11-10T08:00:40+08:00"
-    },
-    {
-      "channel": "学界前沿",
-      "title": "SlopShape: Identifying AI-Generated Commercial Web Content - arXiv",
-      "key": "evt:slopshape-ai-web-content-detection",
-      "at": "2026-11-10T08:30:31+08:00"
-    },
-    {
-      "channel": "AI 信息差",
-      "title": "Teaching AI to build scientific models - Anthropic",
-      "key": "evt:anthropic-ai-scientific-models",
-      "at": "2026-11-10T09:00:40+08:00"
-    },
-    {
-      "channel": "学界前沿",
-      "title": "替代用途任务（AUT）创造力研究的统计脆弱性：一项系统综述 - 生物通",
-      "key": "evt:aut-creativity-statistical-fragility",
-      "at": "2026-11-10T10:00:39+08:00"
-    },
-    {
-      "channel": "AI 信息差",
-      "title": "USPS now offers official ZIP Code boundary polygons",
-      "key": "evt:usps-zip-code-boundary-polygons",
-      "at": "2026-11-10T10:30:41+08:00"
-    },
-    {
-      "channel": "财经新闻",
-      "title": "EXCLUSIVE: Chinese banks boost dollar deposit rates, sources say, as Beijing seeks to smooth yuan rally - Reuters",
-      "key": "evt:china-banks-dollar-deposit-rates-yuan",
-      "at": "2026-11-10T11:00:41+08:00"
-    },
-    {
-      "channel": "红头一句话",
-      "title": "北京市知识产权局关于开展《北京市知识产权金融扶持资金实施办法》知识产权保险产品征集的通知 - 北京市人民政府门户网站",
-      "key": "evt:beijing-ip-finance-insurance-fund",
-      "at": "2026-11-10T12:30:37+08:00"
-    },
-    {
-      "channel": "财经新闻",
-      "title": "Tesla to pull the plug on Cybertruck after years of poor sales - Reuters",
-      "key": "evt:tesla-cybertruck-discontinued",
-      "at": "2026-11-10T13:00:40+08:00"
-    },
-    {
-      "channel": "编制观察",
-      "title": "五部门：这些“央国企招聘”全是骗局 - 人民日报-有品质的新闻",
-      "key": "evt:five-ministries-fake-soe-recruitment-scam",
-      "at": "2026-11-10T14:00:39+08:00"
-    },
-    {
-      "channel": "红头一句话",
-      "title": "【中国新闻网】中国学者发起人工智能赋能政策研究计划入选联合国科学议程 - 中国科学院科技战略咨询研究院",
-      "key": "evt:ai-policy-research-un-science-agenda",
-      "at": "2026-11-10T15:30:30+08:00"
-    },
-    {
-      "channel": "编制观察",
-      "title": "北京市各级机关2027年度考试录用公务员公告 - 北京市人民政府门户网站",
-      "key": "evt:beijing-2027-civil-servant-exam-announcement",
-      "at": "2026-11-10T16:00:41+08:00"
-    },
-    {
-      "channel": "红头一句话",
-      "title": "民法典继承编解释（二）（征求意见稿）向社会征求意见 - 中华人民共和国最高人民法院",
-      "key": "evt:civil-code-inheritance-interpretation-2",
-      "at": "2026-11-10T16:30:34+08:00"
-    },
-    {
-      "channel": "编制观察",
-      "title": "“骐骥秋实”上海国资国企2027届高校毕业生校园招聘正式启动！_国企招聘 - 上海市国有资产监督管理委员会",
-      "key": "evt:shanghai-sasac-2027-campus-recruitment",
-      "at": "2026-11-10T17:00:39+08:00"
-    },
-    {
-      "channel": "红头一句话",
-      "title": "民法典继承编解释（二）（征求意见稿）向社会征求意见 - 中华人民共和国最高人民法院",
-      "key": "evt:civil-code-inheritance-interpretation-2-draft",
-      "at": "2026-11-10T17:30:32+08:00"
-    },
-    {
-      "channel": "吹牛弹药",
-      "title": "Amazon saves millions by replacing Sonnet 4.6 with Strands Decider",
-      "key": "evt:amazon-strands-decider-replaces-sonnet",
-      "at": "2026-11-10T18:00:39+08:00"
-    },
-    {
-      "channel": "军事",
-      "title": "\"军事仿真第一股\"被禁止参加全军采购五年：订单尚稳，盈利难题待解 - 同花顺",
-      "key": "evt:military-simulation-firm-banned-from-pla-procure",
-      "at": "2026-11-10T18:30:31+08:00"
-    },
-    {
-      "channel": "吹牛弹药",
-      "title": "Amazon saves millions by replacing Sonnet 4.6 with Strands Decider",
-      "key": "evt:amazon-strands-decider-replace-sonnet",
-      "at": "2026-11-10T19:00:41+08:00"
-    },
-    {
-      "channel": "军事",
-      "title": "\"军事仿真第一股\"被禁止参加全军采购五年：订单尚稳，盈利难题待解 - 同花顺",
-      "key": "evt:military-simulation-firm-banned-procurement",
-      "at": "2026-11-10T19:30:32+08:00"
-    },
-    {
-      "channel": "吹牛弹药",
-      "title": "Amazon saves millions by replacing Sonnet 4.6 with Strands Decider",
-      "key": "evt:amazon-strands-decider-cost",
-      "at": "2026-11-10T20:00:42+08:00"
-    },
-    {
-      "channel": "军事",
-      "title": "Taiwan says China is conducting 'area denial' drills in Western Pacific - Reuters",
-      "key": "evt:china-area-denial-drills-western-pacific",
-      "at": "2026-11-10T20:30:33+08:00"
-    },
-    {
-      "channel": "吹牛弹药",
-      "title": "Anthropic to raise $64bn in major stock market listing",
-      "key": "evt:anthropic-ipo-listing",
-      "at": "2026-11-10T21:00:48+08:00"
-    },
-    {
-      "channel": "军事",
-      "title": "“无声的军演”：台湾国防部称中国进行“区域拒止”演习 - DW.com",
-      "key": "evt:taiwan-area-denial-drills",
-      "at": "2026-11-10T21:30:32+08:00"
-    },
-    {
-      "channel": "吹牛弹药",
-      "title": "AlphaProof Code",
-      "key": "evt:alphaproof-code",
-      "at": "2026-11-10T22:00:42+08:00"
-    },
-    {
-      "channel": "军事",
-      "title": "\"军事仿真第一股\"被禁止参加全军采购五年：订单尚稳，盈利难题待解 - 同花顺",
-      "key": "evt:military-simulation-firm-procurement-ban",
-      "at": "2026-11-10T22:30:33+08:00"
-    },
-    {
-      "channel": "隔岸观火",
-      "title": "Anthropic heads for lower than expected $1.3 trillion valuation in stock market debut",
-      "key": "evt:anthropic-ipo-valuation",
-      "at": "2026-11-10T23:00:47+08:00"
-    },
-    {
-      "channel": "微博在吵什么",
-      "title": "广州住房公积金优化提取政策实施，热点问题官方全解读 - 南方网",
-      "key": "evt:guangzhou-housing-fund-withdrawal-policy",
-      "at": "2026-11-10T23:30:33+08:00"
+      "title": "Anthropic launches Claude Meetings to turn workplace discussions into plans and tasks",
+      "key": "evt:anthropic-claude-meetings",
+      "at": "2026-11-11T07:00:40+08:00"
     }
   ],
   "alerts": {},
-  "heartbeat_date": "2026-11-10",
+  "heartbeat_date": "2026-11-11",
   "review_date": "",
-  "last_push_at": "2026-11-10T23:30:33+08:00"
+  "last_push_at": "2026-11-11T07:00:40+08:00"
 }

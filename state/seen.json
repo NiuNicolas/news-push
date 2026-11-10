@@ -1382,5 +1382,11 @@
     "channel": "微博在吵什么",
     "event": "guangzhou-housing-fund-withdrawal-policy",
     "at": "2026-11-10T23:30:33+08:00"
+  },
+  "evt:anthropic-claude-meetings": {
+    "title": "Anthropic launches Claude Meetings to turn workplace discussions into plans and tasks",
+    "channel": "AI 信息差",
+    "event": "anthropic-claude-meetings",
+    "at": "2026-11-11T07:00:40+08:00"
   }
 }
