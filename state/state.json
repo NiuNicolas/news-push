@@ -5,9 +5,10 @@
     "学界前沿": 3,
     "财经新闻": 2,
     "红头一句话": 4,
-    "编制观察": 3
+    "编制观察": 3,
+    "吹牛弹药": 1
   },
-  "last_channel": "红头一句话",
+  "last_channel": "吹牛弹药",
   "items": [
     {
       "channel": "AI 信息差",
@@ -104,10 +105,16 @@
       "title": "民法典继承编解释（二）（征求意见稿）向社会征求意见 - 中华人民共和国最高人民法院",
       "key": "evt:civil-code-inheritance-interpretation-2-draft",
       "at": "2026-11-10T17:30:32+08:00"
+    },
+    {
+      "channel": "吹牛弹药",
+      "title": "Amazon saves millions by replacing Sonnet 4.6 with Strands Decider",
+      "key": "evt:amazon-strands-decider-replaces-sonnet",
+      "at": "2026-11-10T18:00:39+08:00"
     }
   ],
   "alerts": {},
   "heartbeat_date": "2026-11-10",
   "review_date": "",
-  "last_push_at": "2026-11-10T17:30:32+08:00"
+  "last_push_at": "2026-11-10T18:00:39+08:00"
 }
