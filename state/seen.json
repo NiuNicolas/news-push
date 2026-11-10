@@ -1268,5 +1268,11 @@
     "channel": "红头一句话",
     "event": "beijing-ip-finance-insurance-fund",
     "at": "2026-11-10T12:30:37+08:00"
+  },
+  "evt:tesla-cybertruck-discontinued": {
+    "title": "Tesla to pull the plug on Cybertruck after years of poor sales - Reuters",
+    "channel": "财经新闻",
+    "event": "tesla-cybertruck-discontinued",
+    "at": "2026-11-10T13:00:40+08:00"
   }
 }
