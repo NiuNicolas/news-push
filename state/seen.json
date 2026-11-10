@@ -1274,5 +1274,11 @@
     "channel": "财经新闻",
     "event": "tesla-cybertruck-discontinued",
     "at": "2026-11-10T13:00:40+08:00"
+  },
+  "evt:five-ministries-fake-soe-recruitment-scam": {
+    "title": "五部门：这些“央国企招聘”全是骗局 - 人民日报-有品质的新闻",
+    "channel": "编制观察",
+    "event": "five-ministries-fake-soe-recruitment-scam",
+    "at": "2026-11-10T14:00:39+08:00"
   }
 }
