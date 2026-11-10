@@ -3,9 +3,10 @@
   "counts": {
     "AI 信息差": 4,
     "学界前沿": 3,
-    "财经新闻": 1
+    "财经新闻": 1,
+    "红头一句话": 1
   },
-  "last_channel": "财经新闻",
+  "last_channel": "红头一句话",
   "items": [
     {
       "channel": "AI 信息差",
@@ -54,10 +55,16 @@
       "title": "EXCLUSIVE: Chinese banks boost dollar deposit rates, sources say, as Beijing seeks to smooth yuan rally - Reuters",
       "key": "evt:china-banks-dollar-deposit-rates-yuan",
       "at": "2026-11-10T11:00:41+08:00"
+    },
+    {
+      "channel": "红头一句话",
+      "title": "北京市知识产权局关于开展《北京市知识产权金融扶持资金实施办法》知识产权保险产品征集的通知 - 北京市人民政府门户网站",
+      "key": "evt:beijing-ip-finance-insurance-fund",
+      "at": "2026-11-10T12:30:37+08:00"
     }
   ],
   "alerts": {},
   "heartbeat_date": "2026-11-10",
   "review_date": "",
-  "last_push_at": "2026-11-10T11:00:41+08:00"
+  "last_push_at": "2026-11-10T12:30:37+08:00"
 }

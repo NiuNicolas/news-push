@@ -1262,5 +1262,11 @@
     "channel": "财经新闻",
     "event": "china-banks-dollar-deposit-rates-yuan",
     "at": "2026-11-10T11:00:41+08:00"
+  },
+  "evt:beijing-ip-finance-insurance-fund": {
+    "title": "北京市知识产权局关于开展《北京市知识产权金融扶持资金实施办法》知识产权保险产品征集的通知 - 北京市人民政府门户网站",
+    "channel": "红头一句话",
+    "event": "beijing-ip-finance-insurance-fund",
+    "at": "2026-11-10T12:30:37+08:00"
   }
 }
