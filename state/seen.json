@@ -1358,5 +1358,11 @@
     "channel": "军事",
     "event": "taiwan-area-denial-drills",
     "at": "2026-11-10T21:30:32+08:00"
+  },
+  "evt:alphaproof-code": {
+    "title": "AlphaProof Code",
+    "channel": "吹牛弹药",
+    "event": "alphaproof-code",
+    "at": "2026-11-10T22:00:42+08:00"
   }
 }
