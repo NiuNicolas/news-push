@@ -1364,5 +1364,11 @@
     "channel": "吹牛弹药",
     "event": "alphaproof-code",
     "at": "2026-11-10T22:00:42+08:00"
+  },
+  "evt:military-simulation-firm-procurement-ban": {
+    "title": "\"军事仿真第一股\"被禁止参加全军采购五年：订单尚稳，盈利难题待解 - 同花顺",
+    "channel": "军事",
+    "event": "military-simulation-firm-procurement-ban",
+    "at": "2026-11-10T22:30:33+08:00"
   }
 }
