@@ -1388,5 +1388,11 @@
     "channel": "AI 信息差",
     "event": "anthropic-claude-meetings",
     "at": "2026-11-11T07:00:40+08:00"
+  },
+  "evt:e-means-clustering-arxiv": {
+    "title": "e-means: outperforming k-means (in one-tenth the epochs) - arXiv",
+    "channel": "学界前沿",
+    "event": "e-means-clustering-arxiv",
+    "at": "2026-11-11T07:30:31+08:00"
   }
 }
