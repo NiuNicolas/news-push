@@ -1346,5 +1346,11 @@
     "channel": "军事",
     "event": "china-area-denial-drills-western-pacific",
     "at": "2026-11-10T20:30:33+08:00"
+  },
+  "evt:anthropic-ipo-listing": {
+    "title": "Anthropic to raise $64bn in major stock market listing",
+    "channel": "吹牛弹药",
+    "event": "anthropic-ipo-listing",
+    "at": "2026-11-10T21:00:48+08:00"
   }
 }
