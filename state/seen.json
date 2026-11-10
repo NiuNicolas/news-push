@@ -1370,5 +1370,11 @@
     "channel": "军事",
     "event": "military-simulation-firm-procurement-ban",
     "at": "2026-11-10T22:30:33+08:00"
+  },
+  "evt:anthropic-ipo-valuation": {
+    "title": "Anthropic heads for lower than expected $1.3 trillion valuation in stock market debut",
+    "channel": "隔岸观火",
+    "event": "anthropic-ipo-valuation",
+    "at": "2026-11-10T23:00:47+08:00"
   }
 }
