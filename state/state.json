@@ -4,10 +4,10 @@
     "AI 信息差": 4,
     "学界前沿": 3,
     "财经新闻": 2,
-    "红头一句话": 2,
+    "红头一句话": 3,
     "编制观察": 2
   },
-  "last_channel": "编制观察",
+  "last_channel": "红头一句话",
   "items": [
     {
       "channel": "AI 信息差",
@@ -86,10 +86,16 @@
       "title": "北京市各级机关2027年度考试录用公务员公告 - 北京市人民政府门户网站",
       "key": "evt:beijing-2027-civil-servant-exam-announcement",
       "at": "2026-11-10T16:00:41+08:00"
+    },
+    {
+      "channel": "红头一句话",
+      "title": "民法典继承编解释（二）（征求意见稿）向社会征求意见 - 中华人民共和国最高人民法院",
+      "key": "evt:civil-code-inheritance-interpretation-2",
+      "at": "2026-11-10T16:30:34+08:00"
     }
   ],
   "alerts": {},
   "heartbeat_date": "2026-11-10",
   "review_date": "",
-  "last_push_at": "2026-11-10T16:00:41+08:00"
+  "last_push_at": "2026-11-10T16:30:34+08:00"
 }
