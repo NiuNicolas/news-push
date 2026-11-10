@@ -1280,5 +1280,11 @@
     "channel": "编制观察",
     "event": "five-ministries-fake-soe-recruitment-scam",
     "at": "2026-11-10T14:00:39+08:00"
+  },
+  "evt:ai-policy-research-un-science-agenda": {
+    "title": "【中国新闻网】中国学者发起人工智能赋能政策研究计划入选联合国科学议程 - 中国科学院科技战略咨询研究院",
+    "channel": "红头一句话",
+    "event": "ai-policy-research-un-science-agenda",
+    "at": "2026-11-10T15:30:30+08:00"
   }
 }

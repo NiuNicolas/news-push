@@ -4,10 +4,10 @@
     "AI 信息差": 4,
     "学界前沿": 3,
     "财经新闻": 2,
-    "红头一句话": 1,
+    "红头一句话": 2,
     "编制观察": 1
   },
-  "last_channel": "编制观察",
+  "last_channel": "红头一句话",
   "items": [
     {
       "channel": "AI 信息差",
@@ -74,10 +74,16 @@
       "title": "五部门：这些“央国企招聘”全是骗局 - 人民日报-有品质的新闻",
       "key": "evt:five-ministries-fake-soe-recruitment-scam",
       "at": "2026-11-10T14:00:39+08:00"
+    },
+    {
+      "channel": "红头一句话",
+      "title": "【中国新闻网】中国学者发起人工智能赋能政策研究计划入选联合国科学议程 - 中国科学院科技战略咨询研究院",
+      "key": "evt:ai-policy-research-un-science-agenda",
+      "at": "2026-11-10T15:30:30+08:00"
     }
   ],
   "alerts": {},
   "heartbeat_date": "2026-11-10",
   "review_date": "",
-  "last_push_at": "2026-11-10T14:00:39+08:00"
+  "last_push_at": "2026-11-10T15:30:30+08:00"
 }
