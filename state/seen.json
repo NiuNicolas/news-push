@@ -1226,5 +1226,11 @@
     "channel": "学界前沿",
     "event": "slopshape-ai-generated-web-content",
     "at": "2026-11-10T07:30:30+08:00"
+  },
+  "evt:meta-muse-ember-lightweight-agent-model": {
+    "title": "Meta releases Muse Ember, a new lightweight model for agent execution",
+    "channel": "AI 信息差",
+    "event": "meta-muse-ember-lightweight-agent-model",
+    "at": "2026-11-10T08:00:40+08:00"
   }
 }
