@@ -1256,5 +1256,11 @@
     "channel": "AI 信息差",
     "event": "usps-zip-code-boundary-polygons",
     "at": "2026-11-10T10:30:41+08:00"
+  },
+  "evt:china-banks-dollar-deposit-rates-yuan": {
+    "title": "EXCLUSIVE: Chinese banks boost dollar deposit rates, sources say, as Beijing seeks to smooth yuan rally - Reuters",
+    "channel": "财经新闻",
+    "event": "china-banks-dollar-deposit-rates-yuan",
+    "at": "2026-11-10T11:00:41+08:00"
   }
 }
