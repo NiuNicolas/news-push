@@ -8,9 +8,10 @@
     "编制观察": 3,
     "吹牛弹药": 5,
     "军事": 5,
-    "隔岸观火": 1
+    "隔岸观火": 1,
+    "微博在吵什么": 1
   },
-  "last_channel": "隔岸观火",
+  "last_channel": "微博在吵什么",
   "items": [
     {
       "channel": "AI 信息差",
@@ -173,10 +174,16 @@
       "title": "Anthropic heads for lower than expected $1.3 trillion valuation in stock market debut",
       "key": "evt:anthropic-ipo-valuation",
       "at": "2026-11-10T23:00:47+08:00"
+    },
+    {
+      "channel": "微博在吵什么",
+      "title": "广州住房公积金优化提取政策实施，热点问题官方全解读 - 南方网",
+      "key": "evt:guangzhou-housing-fund-withdrawal-policy",
+      "at": "2026-11-10T23:30:33+08:00"
     }
   ],
   "alerts": {},
   "heartbeat_date": "2026-11-10",
   "review_date": "",
-  "last_push_at": "2026-11-10T23:00:47+08:00"
+  "last_push_at": "2026-11-10T23:30:33+08:00"
 }
