@@ -1238,5 +1238,11 @@
     "channel": "学界前沿",
     "event": "slopshape-ai-web-content-detection",
     "at": "2026-11-10T08:30:31+08:00"
+  },
+  "evt:anthropic-ai-scientific-models": {
+    "title": "Teaching AI to build scientific models - Anthropic",
+    "channel": "AI 信息差",
+    "event": "anthropic-ai-scientific-models",
+    "at": "2026-11-10T09:00:40+08:00"
   }
 }
