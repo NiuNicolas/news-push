@@ -1472,5 +1472,11 @@
     "channel": "编制观察",
     "event": "soe-new-role-annual-salary-253k",
     "at": "2026-11-11T17:30:32+08:00"
+  },
+  "evt:anthropic-discovered-vulnerabilities": {
+    "title": "Tracking Anthropic-discovered vulnerabilities",
+    "channel": "吹牛弹药",
+    "event": "anthropic-discovered-vulnerabilities",
+    "at": "2026-11-11T18:00:38+08:00"
   }
 }

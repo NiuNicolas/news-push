@@ -5,9 +5,10 @@
     "学界前沿": 2,
     "财经新闻": 2,
     "红头一句话": 5,
-    "编制观察": 4
+    "编制观察": 4,
+    "吹牛弹药": 1
   },
-  "last_channel": "编制观察",
+  "last_channel": "吹牛弹药",
   "items": [
     {
       "channel": "AI 信息差",
@@ -98,10 +99,16 @@
       "title": "平均年薪为25.3万！!某国企招聘新兴岗位人才!! - Sohu",
       "key": "evt:soe-new-role-annual-salary-253k",
       "at": "2026-11-11T17:30:32+08:00"
+    },
+    {
+      "channel": "吹牛弹药",
+      "title": "Tracking Anthropic-discovered vulnerabilities",
+      "key": "evt:anthropic-discovered-vulnerabilities",
+      "at": "2026-11-11T18:00:38+08:00"
     }
   ],
   "alerts": {},
   "heartbeat_date": "2026-11-11",
   "review_date": "",
-  "last_push_at": "2026-11-11T17:30:32+08:00"
+  "last_push_at": "2026-11-11T18:00:38+08:00"
 }
