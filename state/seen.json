@@ -1412,5 +1412,11 @@
     "channel": "财经新闻",
     "event": "us-10y-treasury-coupon-5pct",
     "at": "2026-11-11T11:00:39+08:00"
+  },
+  "evt:foundation-regulation-revision": {
+    "title": "李强签署国务院令 公布修订后的《基金会管理条例》 - 北京市人民政府门户网站",
+    "channel": "红头一句话",
+    "event": "foundation-regulation-revision",
+    "at": "2026-11-11T11:30:31+08:00"
   }
 }
