@@ -1526,5 +1526,11 @@
     "channel": "吹牛弹药",
     "event": "ai-agents-nasa-lidar-maya-pyramid",
     "at": "2026-11-11T22:00:40+08:00"
+  },
+  "evt:nvidia-h200-chinese-university-blacklist": {
+    "title": "EXCLUSIVE: Chinese university bought Nvidia H200 chips despite US blacklist - Reuters",
+    "channel": "军事",
+    "event": "nvidia-h200-chinese-university-blacklist",
+    "at": "2026-11-11T22:30:33+08:00"
   }
 }
