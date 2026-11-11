@@ -1538,5 +1538,11 @@
     "channel": "隔岸观火",
     "event": "france-iran-fridge-hacks",
     "at": "2026-11-11T23:00:43+08:00"
+  },
+  "evt:huawei-kirin-9050-tau-law": {
+    "title": "吵上热搜的华为τ定律落地！麒麟9050真不堆制程也能提性能？ - 电子技术设计",
+    "channel": "微博在吵什么",
+    "event": "huawei-kirin-9050-tau-law",
+    "at": "2026-11-11T23:30:33+08:00"
   }
 }
