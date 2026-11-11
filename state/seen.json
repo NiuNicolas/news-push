@@ -1484,5 +1484,11 @@
     "channel": "军事",
     "event": "us-lawmakers-china-chip-rules-nvidia",
     "at": "2026-11-11T18:30:32+08:00"
+  },
+  "evt:anthropic-ipo-debut": {
+    "title": "Claude chatbot maker set for $1.3tn stock market debut despite 'catastrophic' AI warning",
+    "channel": "吹牛弹药",
+    "event": "anthropic-ipo-debut",
+    "at": "2026-11-11T19:00:42+08:00"
   }
 }
