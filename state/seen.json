@@ -1496,5 +1496,11 @@
     "channel": "军事",
     "event": "iranian-women-combat-training-tehran",
     "at": "2026-11-11T19:30:32+08:00"
+  },
+  "evt:black-ops-2-static-recompile-arm64": {
+    "title": "Show HN: Black Ops II statically recompiled to native ARM64 macOS",
+    "channel": "吹牛弹药",
+    "event": "black-ops-2-static-recompile-arm64",
+    "at": "2026-11-11T20:00:45+08:00"
   }
 }
