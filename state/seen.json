@@ -1448,5 +1448,11 @@
     "channel": "编制观察",
     "event": "soe-emerging-jobs-annual-salary-253k",
     "at": "2026-11-11T15:00:39+08:00"
+  },
+  "evt:beijing-embodied-ai-robot-plan-2026-2028": {
+    "title": "一图读懂《北京市具身智能机器人产业高质量发展行动方案（2026-2028年）》 - 北京市人民政府门户网站",
+    "channel": "红头一句话",
+    "event": "beijing-embodied-ai-robot-plan-2026-2028",
+    "at": "2026-11-11T16:00:39+08:00"
   }
 }
