@@ -1436,5 +1436,11 @@
     "channel": "编制观察",
     "event": "soe-emerging-jobs-salary-253k",
     "at": "2026-11-11T14:00:39+08:00"
+  },
+  "evt:degree-program-application-conditions-revision": {
+    "title": "国务院学位办：拟修订博士硕士学位授予点申请基本条件 - 学术桥",
+    "channel": "红头一句话",
+    "event": "degree-program-application-conditions-revision",
+    "at": "2026-11-11T14:30:30+08:00"
   }
 }
