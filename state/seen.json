@@ -1394,5 +1394,11 @@
     "channel": "学界前沿",
     "event": "e-means-clustering-arxiv",
     "at": "2026-11-11T07:30:31+08:00"
+  },
+  "evt:ai-agent-cost-control-banks": {
+    "title": "Banks seek to rein in soaring AI agent costs, McKinsey says - Reuters",
+    "channel": "AI 信息差",
+    "event": "ai-agent-cost-control-banks",
+    "at": "2026-11-11T08:00:40+08:00"
   }
 }
