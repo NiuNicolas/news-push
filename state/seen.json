@@ -1520,5 +1520,11 @@
     "channel": "军事",
     "event": "iran-women-combat-training-tehran",
     "at": "2026-11-11T21:30:34+08:00"
+  },
+  "evt:ai-agents-nasa-lidar-maya-pyramid": {
+    "title": "Google SWE points 48 AI agents at NASA Lidar, finds unmapped Maya pyramid in 72h",
+    "channel": "吹牛弹药",
+    "event": "ai-agents-nasa-lidar-maya-pyramid",
+    "at": "2026-11-11T22:00:40+08:00"
   }
 }
