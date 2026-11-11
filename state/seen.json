@@ -1532,5 +1532,11 @@
     "channel": "军事",
     "event": "nvidia-h200-chinese-university-blacklist",
     "at": "2026-11-11T22:30:33+08:00"
+  },
+  "evt:france-iran-fridge-hacks": {
+    "title": "French officials blame Iran for refrigerator hacks, vow retaliation - Reuters",
+    "channel": "隔岸观火",
+    "event": "france-iran-fridge-hacks",
+    "at": "2026-11-11T23:00:43+08:00"
   }
 }
