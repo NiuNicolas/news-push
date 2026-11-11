@@ -4,9 +4,10 @@
     "AI 信息差": 2,
     "学界前沿": 2,
     "财经新闻": 2,
-    "红头一句话": 2
+    "红头一句话": 2,
+    "编制观察": 1
   },
-  "last_channel": "红头一句话",
+  "last_channel": "编制观察",
   "items": [
     {
       "channel": "AI 信息差",
@@ -55,10 +56,16 @@
       "title": "国务院学位办：拟修订博士硕士学位授予点申请基本条件 - 学术桥",
       "key": "evt:degree-granting-points-revision",
       "at": "2026-11-11T13:30:34+08:00"
+    },
+    {
+      "channel": "编制观察",
+      "title": "平均年薪为25.3万！!某国企招聘新兴岗位人才!! - Sohu",
+      "key": "evt:soe-emerging-jobs-salary-253k",
+      "at": "2026-11-11T14:00:39+08:00"
     }
   ],
   "alerts": {},
   "heartbeat_date": "2026-11-11",
   "review_date": "",
-  "last_push_at": "2026-11-11T13:30:34+08:00"
+  "last_push_at": "2026-11-11T14:00:39+08:00"
 }
