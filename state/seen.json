@@ -1442,5 +1442,11 @@
     "channel": "红头一句话",
     "event": "degree-program-application-conditions-revision",
     "at": "2026-11-11T14:30:30+08:00"
+  },
+  "evt:soe-emerging-jobs-annual-salary-253k": {
+    "title": "平均年薪为25.3万！!某国企招聘新兴岗位人才!! - Sohu",
+    "channel": "编制观察",
+    "event": "soe-emerging-jobs-annual-salary-253k",
+    "at": "2026-11-11T15:00:39+08:00"
   }
 }
