@@ -1478,5 +1478,11 @@
     "channel": "吹牛弹药",
     "event": "anthropic-discovered-vulnerabilities",
     "at": "2026-11-11T18:00:38+08:00"
+  },
+  "evt:us-lawmakers-china-chip-rules-nvidia": {
+    "title": "US lawmakers push China chip rules after Nvidia CEO allegations - Reuters",
+    "channel": "军事",
+    "event": "us-lawmakers-china-chip-rules-nvidia",
+    "at": "2026-11-11T18:30:32+08:00"
   }
 }
