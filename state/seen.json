@@ -1502,5 +1502,11 @@
     "channel": "吹牛弹药",
     "event": "black-ops-2-static-recompile-arm64",
     "at": "2026-11-11T20:00:45+08:00"
+  },
+  "evt:iran-designates-argentina-navy-air-force-terrori": {
+    "title": "Iran designates Argentina's navy and air force as 'terrorist organizations' - Reuters",
+    "channel": "军事",
+    "event": "iran-designates-argentina-navy-air-force-terrori",
+    "at": "2026-11-11T20:30:33+08:00"
   }
 }
