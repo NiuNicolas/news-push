@@ -1,183 +1,19 @@
 {
-  "date": "2026-11-11",
+  "date": "2026-11-12",
   "counts": {
-    "AI 信息差": 2,
-    "学界前沿": 2,
-    "财经新闻": 2,
-    "红头一句话": 5,
-    "编制观察": 4,
-    "吹牛弹药": 5,
-    "军事": 5,
-    "隔岸观火": 1,
-    "微博在吵什么": 1
+    "AI 信息差": 1
   },
-  "last_channel": "微博在吵什么",
+  "last_channel": "AI 信息差",
   "items": [
     {
       "channel": "AI 信息差",
-      "title": "Anthropic launches Claude Meetings to turn workplace discussions into plans and tasks",
-      "key": "evt:anthropic-claude-meetings",
-      "at": "2026-11-11T07:00:40+08:00"
-    },
-    {
-      "channel": "学界前沿",
-      "title": "e-means: outperforming k-means (in one-tenth the epochs) - arXiv",
-      "key": "evt:e-means-clustering-arxiv",
-      "at": "2026-11-11T07:30:31+08:00"
-    },
-    {
-      "channel": "AI 信息差",
-      "title": "Banks seek to rein in soaring AI agent costs, McKinsey says - Reuters",
-      "key": "evt:ai-agent-cost-control-banks",
-      "at": "2026-11-11T08:00:40+08:00"
-    },
-    {
-      "channel": "学界前沿",
-      "title": "Reconfigurable Action Theories: A Formal Foundation for Dynamically Composable Agent Harnesses - arXiv",
-      "key": "evt:reconfigurable-action-theories-agent-harness",
-      "at": "2026-11-11T10:30:31+08:00"
-    },
-    {
-      "channel": "财经新闻",
-      "title": "美国10年期国债票面利率升至5%，创2006年以来新高，拍卖需求降温 - 华尔街见闻",
-      "key": "evt:us-10y-treasury-coupon-5pct",
-      "at": "2026-11-11T11:00:39+08:00"
-    },
-    {
-      "channel": "红头一句话",
-      "title": "李强签署国务院令 公布修订后的《基金会管理条例》 - 北京市人民政府门户网站",
-      "key": "evt:foundation-regulation-revision",
-      "at": "2026-11-11T11:30:31+08:00"
-    },
-    {
-      "channel": "财经新闻",
-      "title": "美国10年期国债票面利率升至5%，创2006年以来新高，拍卖需求降温 - 华尔街见闻",
-      "key": "evt:us-10y-treasury-yield-5pct-2006-high",
-      "at": "2026-11-11T12:00:37+08:00"
-    },
-    {
-      "channel": "红头一句话",
-      "title": "国务院学位办：拟修订博士硕士学位授予点申请基本条件 - 学术桥",
-      "key": "evt:degree-granting-points-revision",
-      "at": "2026-11-11T13:30:34+08:00"
-    },
-    {
-      "channel": "编制观察",
-      "title": "平均年薪为25.3万！!某国企招聘新兴岗位人才!! - Sohu",
-      "key": "evt:soe-emerging-jobs-salary-253k",
-      "at": "2026-11-11T14:00:39+08:00"
-    },
-    {
-      "channel": "红头一句话",
-      "title": "国务院学位办：拟修订博士硕士学位授予点申请基本条件 - 学术桥",
-      "key": "evt:degree-program-application-conditions-revision",
-      "at": "2026-11-11T14:30:30+08:00"
-    },
-    {
-      "channel": "编制观察",
-      "title": "平均年薪为25.3万！!某国企招聘新兴岗位人才!! - Sohu",
-      "key": "evt:soe-emerging-jobs-annual-salary-253k",
-      "at": "2026-11-11T15:00:39+08:00"
-    },
-    {
-      "channel": "红头一句话",
-      "title": "一图读懂《北京市具身智能机器人产业高质量发展行动方案（2026-2028年）》 - 北京市人民政府门户网站",
-      "key": "evt:beijing-embodied-ai-robot-plan-2026-2028",
-      "at": "2026-11-11T16:00:39+08:00"
-    },
-    {
-      "channel": "编制观察",
-      "title": "平均年薪为25.3万！!某国企招聘新兴岗位人才!! - Sohu",
-      "key": "evt:soe-new-jobs-annual-salary-253k",
-      "at": "2026-11-11T16:30:30+08:00"
-    },
-    {
-      "channel": "红头一句话",
-      "title": "松江海关为你解读对非洲建交国全面实施零关税举措2026-11-11 - 上海市人民政府",
-      "key": "evt:china-africa-zero-tariff-2026",
-      "at": "2026-11-11T17:00:42+08:00"
-    },
-    {
-      "channel": "编制观察",
-      "title": "平均年薪为25.3万！!某国企招聘新兴岗位人才!! - Sohu",
-      "key": "evt:soe-new-role-annual-salary-253k",
-      "at": "2026-11-11T17:30:32+08:00"
-    },
-    {
-      "channel": "吹牛弹药",
-      "title": "Tracking Anthropic-discovered vulnerabilities",
-      "key": "evt:anthropic-discovered-vulnerabilities",
-      "at": "2026-11-11T18:00:38+08:00"
-    },
-    {
-      "channel": "军事",
-      "title": "US lawmakers push China chip rules after Nvidia CEO allegations - Reuters",
-      "key": "evt:us-lawmakers-china-chip-rules-nvidia",
-      "at": "2026-11-11T18:30:32+08:00"
-    },
-    {
-      "channel": "吹牛弹药",
-      "title": "Claude chatbot maker set for $1.3tn stock market debut despite 'catastrophic' AI warning",
-      "key": "evt:anthropic-ipo-debut",
-      "at": "2026-11-11T19:00:42+08:00"
-    },
-    {
-      "channel": "军事",
-      "title": "Sniper rifles and ziplines: Iranian women train for combat in Tehran - Reuters",
-      "key": "evt:iranian-women-combat-training-tehran",
-      "at": "2026-11-11T19:30:32+08:00"
-    },
-    {
-      "channel": "吹牛弹药",
-      "title": "Show HN: Black Ops II statically recompiled to native ARM64 macOS",
-      "key": "evt:black-ops-2-static-recompile-arm64",
-      "at": "2026-11-11T20:00:45+08:00"
-    },
-    {
-      "channel": "军事",
-      "title": "Iran designates Argentina's navy and air force as 'terrorist organizations' - Reuters",
-      "key": "evt:iran-designates-argentina-navy-air-force-terrori",
-      "at": "2026-11-11T20:30:33+08:00"
-    },
-    {
-      "channel": "吹牛弹药",
-      "title": "Robot vessels take on the dangerous work of mine hunting",
-      "key": "evt:usv-mine-hunting-gulf",
-      "at": "2026-11-11T21:00:43+08:00"
-    },
-    {
-      "channel": "军事",
-      "title": "Sniper rifles and ziplines: Iranian women train for combat in Tehran - Reuters",
-      "key": "evt:iran-women-combat-training-tehran",
-      "at": "2026-11-11T21:30:34+08:00"
-    },
-    {
-      "channel": "吹牛弹药",
-      "title": "Google SWE points 48 AI agents at NASA Lidar, finds unmapped Maya pyramid in 72h",
-      "key": "evt:ai-agents-nasa-lidar-maya-pyramid",
-      "at": "2026-11-11T22:00:40+08:00"
-    },
-    {
-      "channel": "军事",
-      "title": "EXCLUSIVE: Chinese university bought Nvidia H200 chips despite US blacklist - Reuters",
-      "key": "evt:nvidia-h200-chinese-university-blacklist",
-      "at": "2026-11-11T22:30:33+08:00"
-    },
-    {
-      "channel": "隔岸观火",
-      "title": "French officials blame Iran for refrigerator hacks, vow retaliation - Reuters",
-      "key": "evt:france-iran-fridge-hacks",
-      "at": "2026-11-11T23:00:43+08:00"
-    },
-    {
-      "channel": "微博在吵什么",
-      "title": "吵上热搜的华为τ定律落地！麒麟9050真不堆制程也能提性能？ - 电子技术设计",
-      "key": "evt:huawei-kirin-9050-tau-law",
-      "at": "2026-11-11T23:30:33+08:00"
+      "title": "United Airlines bans AI agents from booking flights on behalf of travelers",
+      "key": "evt:united-airlines-bans-ai-agents-booking",
+      "at": "2026-11-12T07:00:45+08:00"
     }
   ],
   "alerts": {},
-  "heartbeat_date": "2026-11-11",
+  "heartbeat_date": "2026-11-12",
   "review_date": "",
-  "last_push_at": "2026-11-11T23:30:33+08:00"
+  "last_push_at": "2026-11-12T07:00:45+08:00"
 }

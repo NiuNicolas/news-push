@@ -1544,5 +1544,11 @@
     "channel": "微博在吵什么",
     "event": "huawei-kirin-9050-tau-law",
     "at": "2026-11-11T23:30:33+08:00"
+  },
+  "evt:united-airlines-bans-ai-agents-booking": {
+    "title": "United Airlines bans AI agents from booking flights on behalf of travelers",
+    "channel": "AI 信息差",
+    "event": "united-airlines-bans-ai-agents-booking",
+    "at": "2026-11-12T07:00:45+08:00"
   }
 }
