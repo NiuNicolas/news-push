@@ -1418,5 +1418,11 @@
     "channel": "红头一句话",
     "event": "foundation-regulation-revision",
     "at": "2026-11-11T11:30:31+08:00"
+  },
+  "evt:us-10y-treasury-yield-5pct-2006-high": {
+    "title": "美国10年期国债票面利率升至5%，创2006年以来新高，拍卖需求降温 - 华尔街见闻",
+    "channel": "财经新闻",
+    "event": "us-10y-treasury-yield-5pct-2006-high",
+    "at": "2026-11-11T12:00:37+08:00"
   }
 }
