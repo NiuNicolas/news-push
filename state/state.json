@@ -2,9 +2,10 @@
   "date": "2026-11-11",
   "counts": {
     "AI 信息差": 2,
-    "学界前沿": 2
+    "学界前沿": 2,
+    "财经新闻": 1
   },
-  "last_channel": "学界前沿",
+  "last_channel": "财经新闻",
   "items": [
     {
       "channel": "AI 信息差",
@@ -29,10 +30,16 @@
       "title": "Reconfigurable Action Theories: A Formal Foundation for Dynamically Composable Agent Harnesses - arXiv",
       "key": "evt:reconfigurable-action-theories-agent-harness",
       "at": "2026-11-11T10:30:31+08:00"
+    },
+    {
+      "channel": "财经新闻",
+      "title": "美国10年期国债票面利率升至5%，创2006年以来新高，拍卖需求降温 - 华尔街见闻",
+      "key": "evt:us-10y-treasury-coupon-5pct",
+      "at": "2026-11-11T11:00:39+08:00"
     }
   ],
   "alerts": {},
   "heartbeat_date": "2026-11-11",
   "review_date": "",
-  "last_push_at": "2026-11-11T10:30:31+08:00"
+  "last_push_at": "2026-11-11T11:00:39+08:00"
 }

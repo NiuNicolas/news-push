@@ -1406,5 +1406,11 @@
     "channel": "学界前沿",
     "event": "reconfigurable-action-theories-agent-harness",
     "at": "2026-11-11T10:30:31+08:00"
+  },
+  "evt:us-10y-treasury-coupon-5pct": {
+    "title": "美国10年期国债票面利率升至5%，创2006年以来新高，拍卖需求降温 - 华尔街见闻",
+    "channel": "财经新闻",
+    "event": "us-10y-treasury-coupon-5pct",
+    "at": "2026-11-11T11:00:39+08:00"
   }
 }
