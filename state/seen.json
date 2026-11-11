@@ -1460,5 +1460,11 @@
     "channel": "编制观察",
     "event": "soe-new-jobs-annual-salary-253k",
     "at": "2026-11-11T16:30:30+08:00"
+  },
+  "evt:china-africa-zero-tariff-2026": {
+    "title": "松江海关为你解读对非洲建交国全面实施零关税举措2026-11-11 - 上海市人民政府",
+    "channel": "红头一句话",
+    "event": "china-africa-zero-tariff-2026",
+    "at": "2026-11-11T17:00:42+08:00"
   }
 }
