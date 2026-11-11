@@ -1514,5 +1514,11 @@
     "channel": "吹牛弹药",
     "event": "usv-mine-hunting-gulf",
     "at": "2026-11-11T21:00:43+08:00"
+  },
+  "evt:iran-women-combat-training-tehran": {
+    "title": "Sniper rifles and ziplines: Iranian women train for combat in Tehran - Reuters",
+    "channel": "军事",
+    "event": "iran-women-combat-training-tehran",
+    "at": "2026-11-11T21:30:34+08:00"
   }
 }
