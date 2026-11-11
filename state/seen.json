@@ -1400,5 +1400,11 @@
     "channel": "AI 信息差",
     "event": "ai-agent-cost-control-banks",
     "at": "2026-11-11T08:00:40+08:00"
+  },
+  "evt:reconfigurable-action-theories-agent-harness": {
+    "title": "Reconfigurable Action Theories: A Formal Foundation for Dynamically Composable Agent Harnesses - arXiv",
+    "channel": "学界前沿",
+    "event": "reconfigurable-action-theories-agent-harness",
+    "at": "2026-11-11T10:30:31+08:00"
   }
 }
