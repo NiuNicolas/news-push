@@ -1688,5 +1688,11 @@
     "channel": "军事",
     "event": "chinese-university-nvidia-h200-blacklist",
     "at": "2026-11-12T20:30:30+08:00"
+  },
+  "evt:robot-mine-hunting-vessels": {
+    "title": "Robot vessels take on the dangerous work of mine hunting",
+    "channel": "吹牛弹药",
+    "event": "robot-mine-hunting-vessels",
+    "at": "2026-11-12T21:00:40+08:00"
   }
 }
