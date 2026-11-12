@@ -1604,5 +1604,11 @@
     "channel": "财经新闻",
     "event": "pboc-q3-monetary-policy-report-deposit-structure",
     "at": "2026-11-12T12:00:37+08:00"
+  },
+  "evt:haidian-veteran-startup-rent-subsidy": {
+    "title": "关于对《海淀区自主择业军转干部和逐月领取退役金退役军人创业场地租金补贴方案（征求意见稿）》公开征求意见的公告 - 北京市人民政府门户网站",
+    "channel": "红头一句话",
+    "event": "haidian-veteran-startup-rent-subsidy",
+    "at": "2026-11-12T12:30:38+08:00"
   }
 }
