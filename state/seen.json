@@ -1670,5 +1670,11 @@
     "channel": "吹牛弹药",
     "event": "perl-paint-splatters-sigbovik",
     "at": "2026-11-12T19:00:39+08:00"
+  },
+  "evt:npu-nvidia-h200-blacklist": {
+    "title": "路透社：位列美国黑名单 “国防七子”西工大仍能采购英伟达高端芯片 - 美国之音",
+    "channel": "军事",
+    "event": "npu-nvidia-h200-blacklist",
+    "at": "2026-11-12T19:30:31+08:00"
   }
 }
