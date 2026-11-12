@@ -1724,5 +1724,11 @@
     "channel": "微博在吵什么",
     "event": "baidu-ai-refocus-agent",
     "at": "2026-11-12T23:30:34+08:00"
+  },
+  "evt:gemini-4-hydrogen-orchestrator": {
+    "title": "Gemini 4 Hydrogen and Orchestrator",
+    "channel": "AI 信息差",
+    "event": "gemini-4-hydrogen-orchestrator",
+    "at": "2026-11-13T07:00:39+08:00"
   }
 }
