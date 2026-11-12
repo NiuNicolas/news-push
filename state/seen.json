@@ -1700,5 +1700,11 @@
     "channel": "军事",
     "event": "us-carriers-middle-east-iran",
     "at": "2026-11-12T21:30:33+08:00"
+  },
+  "evt:nvidia-jensen-huang-ouster": {
+    "title": "Nvidia is preparing to oust Jensen Huang",
+    "channel": "吹牛弹药",
+    "event": "nvidia-jensen-huang-ouster",
+    "at": "2026-11-12T22:00:39+08:00"
   }
 }
