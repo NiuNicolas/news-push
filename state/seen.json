@@ -1706,5 +1706,11 @@
     "channel": "吹牛弹药",
     "event": "nvidia-jensen-huang-ouster",
     "at": "2026-11-12T22:00:39+08:00"
+  },
+  "evt:china-spacecraft-onorbit-servicing-breakthrough": {
+    "title": "我国在轨运维与太空装备制造技术领域取得重大突破 - 国际科技创新中心",
+    "channel": "军事",
+    "event": "china-spacecraft-onorbit-servicing-breakthrough",
+    "at": "2026-11-12T22:30:37+08:00"
   }
 }
