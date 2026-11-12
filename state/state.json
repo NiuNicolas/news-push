@@ -5,9 +5,9 @@
     "学界前沿": 3,
     "财经新闻": 3,
     "红头一句话": 4,
-    "编制观察": 1
+    "编制观察": 2
   },
-  "last_channel": "红头一句话",
+  "last_channel": "编制观察",
   "items": [
     {
       "channel": "AI 信息差",
@@ -98,10 +98,16 @@
       "title": "中国航空器材集团有限公司2027届校园招聘公告 - 国有资产监督管理委员会",
       "key": "evt:cas-campus-recruitment-2027",
       "at": "2026-11-12T15:00:37+08:00"
+    },
+    {
+      "channel": "编制观察",
+      "title": "青平：“付费内推”进央国企？别让骗子收割你的求职焦虑 - 新浪财经",
+      "key": "evt:paid-referral-state-owned-enterprise-scam",
+      "at": "2026-11-12T15:30:30+08:00"
     }
   ],
   "alerts": {},
   "heartbeat_date": "2026-11-12",
   "review_date": "",
-  "last_push_at": "2026-11-12T15:00:37+08:00"
+  "last_push_at": "2026-11-12T15:30:30+08:00"
 }

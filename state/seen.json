@@ -1634,5 +1634,11 @@
     "channel": "红头一句话",
     "event": "cas-campus-recruitment-2027",
     "at": "2026-11-12T15:00:37+08:00"
+  },
+  "evt:paid-referral-state-owned-enterprise-scam": {
+    "title": "青平：“付费内推”进央国企？别让骗子收割你的求职焦虑 - 新浪财经",
+    "channel": "编制观察",
+    "event": "paid-referral-state-owned-enterprise-scam",
+    "at": "2026-11-12T15:30:30+08:00"
   }
 }
