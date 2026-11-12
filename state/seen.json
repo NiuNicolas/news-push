@@ -1592,5 +1592,11 @@
     "channel": "财经新闻",
     "event": "pboc-nonbank-swap-facility-no-guarantee",
     "at": "2026-11-12T11:00:39+08:00"
+  },
+  "evt:pboc-capital-market-tools": {
+    "title": "央行报告：将加力实施支持资本市场两项货币政策工具 - 北京市人民政府门户网站",
+    "channel": "红头一句话",
+    "event": "pboc-capital-market-tools",
+    "at": "2026-11-12T11:30:30+08:00"
   }
 }
