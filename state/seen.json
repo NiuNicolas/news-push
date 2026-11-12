@@ -1676,5 +1676,11 @@
     "channel": "军事",
     "event": "npu-nvidia-h200-blacklist",
     "at": "2026-11-12T19:30:31+08:00"
+  },
+  "evt:terry-tao-lean-grimoire": {
+    "title": "Lean Grimoire",
+    "channel": "吹牛弹药",
+    "event": "terry-tao-lean-grimoire",
+    "at": "2026-11-12T20:00:40+08:00"
   }
 }
