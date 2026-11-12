@@ -1610,5 +1610,11 @@
     "channel": "红头一句话",
     "event": "haidian-veteran-startup-rent-subsidy",
     "at": "2026-11-12T12:30:38+08:00"
+  },
+  "evt:pboc-q3-2026-monetary-policy-report-deposit-stru": {
+    "title": "“钱去哪了”？央行最新货政报告揭秘存款结构变化 贷款利率、房贷利率均已降至3%左右 - 央视网",
+    "channel": "财经新闻",
+    "event": "pboc-q3-2026-monetary-policy-report-deposit-stru",
+    "at": "2026-11-12T13:00:36+08:00"
   }
 }
