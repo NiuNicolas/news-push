@@ -1,19 +1,26 @@
 {
   "date": "2026-11-12",
   "counts": {
-    "AI 信息差": 1
+    "AI 信息差": 1,
+    "学界前沿": 1
   },
-  "last_channel": "AI 信息差",
+  "last_channel": "学界前沿",
   "items": [
     {
       "channel": "AI 信息差",
       "title": "United Airlines bans AI agents from booking flights on behalf of travelers",
       "key": "evt:united-airlines-bans-ai-agents-booking",
       "at": "2026-11-12T07:00:45+08:00"
+    },
+    {
+      "channel": "学界前沿",
+      "title": "Causal Concept Explanations for Deep Neural Models - arXiv",
+      "key": "evt:causal-concept-explanations-deep-models",
+      "at": "2026-11-12T08:00:41+08:00"
     }
   ],
   "alerts": {},
   "heartbeat_date": "2026-11-12",
   "review_date": "",
-  "last_push_at": "2026-11-12T07:00:45+08:00"
+  "last_push_at": "2026-11-12T08:00:41+08:00"
 }

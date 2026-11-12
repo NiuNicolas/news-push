@@ -1550,5 +1550,11 @@
     "channel": "AI 信息差",
     "event": "united-airlines-bans-ai-agents-booking",
     "at": "2026-11-12T07:00:45+08:00"
+  },
+  "evt:causal-concept-explanations-deep-models": {
+    "title": "Causal Concept Explanations for Deep Neural Models - arXiv",
+    "channel": "学界前沿",
+    "event": "causal-concept-explanations-deep-models",
+    "at": "2026-11-12T08:00:41+08:00"
   }
 }
