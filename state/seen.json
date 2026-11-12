@@ -1712,5 +1712,11 @@
     "channel": "军事",
     "event": "china-spacecraft-onorbit-servicing-breakthrough",
     "at": "2026-11-12T22:30:37+08:00"
+  },
+  "evt:ukraine-starlink-disrupted-again": {
+    "title": "Ukraine says military Starlink disrupted again as US envoys meet Putin in Moscow",
+    "channel": "隔岸观火",
+    "event": "ukraine-starlink-disrupted-again",
+    "at": "2026-11-12T23:00:42+08:00"
   }
 }
