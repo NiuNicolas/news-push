@@ -1586,5 +1586,11 @@
     "channel": "AI 信息差",
     "event": "banks-ai-agent-costs-mckinsey",
     "at": "2026-11-12T10:30:30+08:00"
+  },
+  "evt:pboc-nonbank-swap-facility-no-guarantee": {
+    "title": "央行详解债市非银互换便利：救市场不救机构，产品不刚兑 - 财新",
+    "channel": "财经新闻",
+    "event": "pboc-nonbank-swap-facility-no-guarantee",
+    "at": "2026-11-12T11:00:39+08:00"
   }
 }
