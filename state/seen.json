@@ -1628,5 +1628,11 @@
     "channel": "编制观察",
     "event": "fake-civil-soe-referral-scam",
     "at": "2026-11-12T14:00:37+08:00"
+  },
+  "evt:cas-campus-recruitment-2027": {
+    "title": "中国航空器材集团有限公司2027届校园招聘公告 - 国有资产监督管理委员会",
+    "channel": "红头一句话",
+    "event": "cas-campus-recruitment-2027",
+    "at": "2026-11-12T15:00:37+08:00"
   }
 }
