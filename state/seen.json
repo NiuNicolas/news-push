@@ -1556,5 +1556,11 @@
     "channel": "学界前沿",
     "event": "causal-concept-explanations-deep-models",
     "at": "2026-11-12T08:00:41+08:00"
+  },
+  "evt:united-airlines-ban-ai-agents-booking": {
+    "title": "United Airlines bans AI agents from booking flights on behalf of travelers",
+    "channel": "AI 信息差",
+    "event": "united-airlines-ban-ai-agents-booking",
+    "at": "2026-11-12T08:30:32+08:00"
   }
 }
