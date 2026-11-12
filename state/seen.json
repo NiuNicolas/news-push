@@ -1718,5 +1718,11 @@
     "channel": "隔岸观火",
     "event": "ukraine-starlink-disrupted-again",
     "at": "2026-11-12T23:00:42+08:00"
+  },
+  "evt:baidu-ai-refocus-agent": {
+    "title": "部门分散训模型、追智能体热点：李彦宏反思过去3年百度踩过的坑，现在要求聚焦提效 - ThePaper.cn",
+    "channel": "微博在吵什么",
+    "event": "baidu-ai-refocus-agent",
+    "at": "2026-11-12T23:30:34+08:00"
   }
 }
