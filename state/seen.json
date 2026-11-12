@@ -1652,5 +1652,11 @@
     "channel": "编制观察",
     "event": "beijing-civil-servant-exam-2027",
     "at": "2026-11-12T16:30:36+08:00"
+  },
+  "evt:paint-splatters-valid-perl": {
+    "title": "93% of paint splatters are valid Perl programs (2019)",
+    "channel": "吹牛弹药",
+    "event": "paint-splatters-valid-perl",
+    "at": "2026-11-12T18:00:39+08:00"
   }
 }

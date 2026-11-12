@@ -5,9 +5,10 @@
     "学界前沿": 3,
     "财经新闻": 3,
     "红头一句话": 5,
-    "编制观察": 3
+    "编制观察": 3,
+    "吹牛弹药": 1
   },
-  "last_channel": "编制观察",
+  "last_channel": "吹牛弹药",
   "items": [
     {
       "channel": "AI 信息差",
@@ -116,10 +117,16 @@
       "title": "北京市各级机关2027年度考试录用公务员公告 - 北京市人民政府门户网站",
       "key": "evt:beijing-civil-servant-exam-2027",
       "at": "2026-11-12T16:30:36+08:00"
+    },
+    {
+      "channel": "吹牛弹药",
+      "title": "93% of paint splatters are valid Perl programs (2019)",
+      "key": "evt:paint-splatters-valid-perl",
+      "at": "2026-11-12T18:00:39+08:00"
     }
   ],
   "alerts": {},
   "heartbeat_date": "2026-11-12",
   "review_date": "",
-  "last_push_at": "2026-11-12T16:30:36+08:00"
+  "last_push_at": "2026-11-12T18:00:39+08:00"
 }
