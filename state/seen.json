@@ -1694,5 +1694,11 @@
     "channel": "吹牛弹药",
     "event": "robot-mine-hunting-vessels",
     "at": "2026-11-12T21:00:40+08:00"
+  },
+  "evt:us-carriers-middle-east-iran": {
+    "title": "美国将在中东集结三艘航母，对伊朗动武军事准备如何？ - ThePaper.cn",
+    "channel": "军事",
+    "event": "us-carriers-middle-east-iran",
+    "at": "2026-11-12T21:30:33+08:00"
   }
 }
