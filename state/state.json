@@ -3,10 +3,10 @@
   "counts": {
     "AI 信息差": 4,
     "学界前沿": 3,
-    "财经新闻": 1,
+    "财经新闻": 2,
     "红头一句话": 1
   },
-  "last_channel": "红头一句话",
+  "last_channel": "财经新闻",
   "items": [
     {
       "channel": "AI 信息差",
@@ -61,10 +61,16 @@
       "title": "央行报告：将加力实施支持资本市场两项货币政策工具 - 北京市人民政府门户网站",
       "key": "evt:pboc-capital-market-tools",
       "at": "2026-11-12T11:30:30+08:00"
+    },
+    {
+      "channel": "财经新闻",
+      "title": "“钱去哪了”？央行最新货政报告揭秘存款结构变化 贷款利率、房贷利率均已降至3%左右 - 财联社",
+      "key": "evt:pboc-q3-monetary-policy-report-deposit-structure",
+      "at": "2026-11-12T12:00:37+08:00"
     }
   ],
   "alerts": {},
   "heartbeat_date": "2026-11-12",
   "review_date": "",
-  "last_push_at": "2026-11-12T11:30:30+08:00"
+  "last_push_at": "2026-11-12T12:00:37+08:00"
 }

@@ -1598,5 +1598,11 @@
     "channel": "红头一句话",
     "event": "pboc-capital-market-tools",
     "at": "2026-11-12T11:30:30+08:00"
+  },
+  "evt:pboc-q3-monetary-policy-report-deposit-structure": {
+    "title": "“钱去哪了”？央行最新货政报告揭秘存款结构变化 贷款利率、房贷利率均已降至3%左右 - 财联社",
+    "channel": "财经新闻",
+    "event": "pboc-q3-monetary-policy-report-deposit-structure",
+    "at": "2026-11-12T12:00:37+08:00"
   }
 }
