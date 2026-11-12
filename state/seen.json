@@ -1622,5 +1622,11 @@
     "channel": "红头一句话",
     "event": "haidian-veteran-entrepreneur-rent-subsidy",
     "at": "2026-11-12T13:30:29+08:00"
+  },
+  "evt:fake-civil-soe-referral-scam": {
+    "title": "青平：“付费内推”进央国企？别让骗子收割你的求职焦虑 - 新浪财经",
+    "channel": "编制观察",
+    "event": "fake-civil-soe-referral-scam",
+    "at": "2026-11-12T14:00:37+08:00"
   }
 }
