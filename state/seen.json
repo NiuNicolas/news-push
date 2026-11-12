@@ -1664,5 +1664,11 @@
     "channel": "军事",
     "event": "xigongda-nvidia-h200-blacklist",
     "at": "2026-11-12T18:30:31+08:00"
+  },
+  "evt:perl-paint-splatters-sigbovik": {
+    "title": "93% of paint splatters are valid Perl programs (2019)",
+    "channel": "吹牛弹药",
+    "event": "perl-paint-splatters-sigbovik",
+    "at": "2026-11-12T19:00:39+08:00"
   }
 }
