@@ -1682,5 +1682,11 @@
     "channel": "吹牛弹药",
     "event": "terry-tao-lean-grimoire",
     "at": "2026-11-12T20:00:40+08:00"
+  },
+  "evt:chinese-university-nvidia-h200-blacklist": {
+    "title": "EXCLUSIVE: Chinese university bought Nvidia H200 chips despite US blacklist - Reuters",
+    "channel": "军事",
+    "event": "chinese-university-nvidia-h200-blacklist",
+    "at": "2026-11-12T20:30:30+08:00"
   }
 }
