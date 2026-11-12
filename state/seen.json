@@ -1646,5 +1646,11 @@
     "channel": "红头一句话",
     "event": "china-aviation-supplies-2027-campus-recruit",
     "at": "2026-11-12T16:00:39+08:00"
+  },
+  "evt:beijing-civil-servant-exam-2027": {
+    "title": "北京市各级机关2027年度考试录用公务员公告 - 北京市人民政府门户网站",
+    "channel": "编制观察",
+    "event": "beijing-civil-servant-exam-2027",
+    "at": "2026-11-12T16:30:36+08:00"
   }
 }
