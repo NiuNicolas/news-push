@@ -1574,5 +1574,11 @@
     "channel": "AI 信息差",
     "event": "united-airlines-bans-ai-agents",
     "at": "2026-11-12T09:30:30+08:00"
+  },
+  "evt:slopshape-ai-generated-web-content-detection": {
+    "title": "SlopShape: Identifying AI-Generated Commercial Web Content - arXiv",
+    "channel": "学界前沿",
+    "event": "slopshape-ai-generated-web-content-detection",
+    "at": "2026-11-12T10:00:38+08:00"
   }
 }
