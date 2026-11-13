@@ -1,19 +1,26 @@
 {
   "date": "2026-11-13",
   "counts": {
-    "AI 信息差": 1
+    "AI 信息差": 1,
+    "学界前沿": 1
   },
-  "last_channel": "AI 信息差",
+  "last_channel": "学界前沿",
   "items": [
     {
       "channel": "AI 信息差",
       "title": "Gemini 4 Hydrogen and Orchestrator",
       "key": "evt:gemini-4-hydrogen-orchestrator",
       "at": "2026-11-13T07:00:39+08:00"
+    },
+    {
+      "channel": "学界前沿",
+      "title": "e-means: outperforming k-means (in one-tenth the epochs) - arXiv",
+      "key": "evt:e-means-kmeans-clustering",
+      "at": "2026-11-13T09:00:35+08:00"
     }
   ],
   "alerts": {},
   "heartbeat_date": "2026-11-13",
   "review_date": "",
-  "last_push_at": "2026-11-13T07:00:39+08:00"
+  "last_push_at": "2026-11-13T09:00:35+08:00"
 }

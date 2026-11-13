@@ -1730,5 +1730,11 @@
     "channel": "AI 信息差",
     "event": "gemini-4-hydrogen-orchestrator",
     "at": "2026-11-13T07:00:39+08:00"
+  },
+  "evt:e-means-kmeans-clustering": {
+    "title": "e-means: outperforming k-means (in one-tenth the epochs) - arXiv",
+    "channel": "学界前沿",
+    "event": "e-means-kmeans-clustering",
+    "at": "2026-11-13T09:00:35+08:00"
   }
 }
