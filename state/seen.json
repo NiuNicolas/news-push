@@ -1802,5 +1802,11 @@
     "channel": "红头一句话",
     "event": "beijing-ai-application-research-projects-2026",
     "at": "2026-11-13T17:00:37+08:00"
+  },
+  "evt:brave-search-api-x402-agentic-payments": {
+    "title": "Brave Search API now accepts agentic payments via the x402 protocol",
+    "channel": "吹牛弹药",
+    "event": "brave-search-api-x402-agentic-payments",
+    "at": "2026-11-13T18:00:38+08:00"
   }
 }
