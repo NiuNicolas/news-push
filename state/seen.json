@@ -1850,5 +1850,11 @@
     "channel": "吹牛弹药",
     "event": "doomsday-friday-13-november-2026",
     "at": "2026-11-13T21:30:40+08:00"
+  },
+  "evt:german-military-drones-cyberattack-quantum-syste": {
+    "title": "Quantum Systems says grounded German military drones flying again after cyberattack - Reuters",
+    "channel": "军事",
+    "event": "german-military-drones-cyberattack-quantum-syste",
+    "at": "2026-11-13T22:00:38+08:00"
   }
 }
