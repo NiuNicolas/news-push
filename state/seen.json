@@ -1838,5 +1838,11 @@
     "channel": "吹牛弹药",
     "event": "microsoft-365-global-outage",
     "at": "2026-11-13T20:30:31+08:00"
+  },
+  "evt:german-military-drone-cyberattack-quantum-system": {
+    "title": "Quantum Systems says grounded German military drones flying again after cyberattack - Reuters",
+    "channel": "军事",
+    "event": "german-military-drone-cyberattack-quantum-system",
+    "at": "2026-11-13T21:00:48+08:00"
   }
 }
