@@ -1832,5 +1832,11 @@
     "channel": "军事",
     "event": "japan-arms-order-cuts-budget",
     "at": "2026-11-13T20:00:40+08:00"
+  },
+  "evt:microsoft-365-global-outage": {
+    "title": "Microsoft Outlook/365 still down after 12 hours",
+    "channel": "吹牛弹药",
+    "event": "microsoft-365-global-outage",
+    "at": "2026-11-13T20:30:31+08:00"
   }
 }
