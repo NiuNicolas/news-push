@@ -1814,5 +1814,11 @@
     "channel": "吹牛弹药",
     "event": "data-intelligence-engineer",
     "at": "2026-11-13T18:30:38+08:00"
+  },
+  "evt:japan-defense-budget-arms-order-cuts": {
+    "title": "EXCLUSIVE: Japan warns arms suppliers of deep cuts to expected orders due to budget squeeze, sources say - Reuters",
+    "channel": "军事",
+    "event": "japan-defense-budget-arms-order-cuts",
+    "at": "2026-11-13T19:00:47+08:00"
   }
 }
