@@ -1,19 +1,26 @@
 {
   "date": "2026-11-14",
   "counts": {
-    "AI 信息差": 1
+    "AI 信息差": 1,
+    "学界前沿": 1
   },
-  "last_channel": "AI 信息差",
+  "last_channel": "学界前沿",
   "items": [
     {
       "channel": "AI 信息差",
       "title": "ChatGPT’s new Wallet lets AI agents shop and check out for you",
       "key": "evt:chatgpt-wallet-agent-checkout",
       "at": "2026-11-14T07:00:40+08:00"
+    },
+    {
+      "channel": "学界前沿",
+      "title": "FADO: Learning Causal Explanations with Prior-Fitted Networks - arXiv",
+      "key": "evt:fado-causal-explanations-prior-fitted-networks",
+      "at": "2026-11-14T07:30:32+08:00"
     }
   ],
   "alerts": {},
   "heartbeat_date": "2026-11-14",
   "review_date": "",
-  "last_push_at": "2026-11-14T07:00:40+08:00"
+  "last_push_at": "2026-11-14T07:30:32+08:00"
 }
