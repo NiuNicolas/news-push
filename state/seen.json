@@ -1820,5 +1820,11 @@
     "channel": "军事",
     "event": "japan-defense-budget-arms-order-cuts",
     "at": "2026-11-13T19:00:47+08:00"
+  },
+  "evt:jensen-huang-congress-testimony": {
+    "title": "Ex-Nvidia CEO Jensen Huang summoned to testify before Congress about affair with alleged Chinese spy",
+    "channel": "吹牛弹药",
+    "event": "jensen-huang-congress-testimony",
+    "at": "2026-11-13T19:30:41+08:00"
   }
 }
