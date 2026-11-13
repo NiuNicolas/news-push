@@ -6,7 +6,7 @@
     "财经新闻": 2,
     "红头一句话": 5,
     "编制观察": 3,
-    "吹牛弹药": 1
+    "吹牛弹药": 2
   },
   "last_channel": "吹牛弹药",
   "items": [
@@ -93,6 +93,12 @@
       "title": "Brave Search API now accepts agentic payments via the x402 protocol",
       "key": "evt:brave-search-api-x402-agentic-payments",
       "at": "2026-11-13T18:00:38+08:00"
+    },
+    {
+      "channel": "吹牛弹药",
+      "title": "The Dawn of the Data Intelligence Engineer",
+      "key": "evt:data-intelligence-engineer",
+      "at": "2026-11-13T18:30:38+08:00"
     }
   ],
   "alerts": {
@@ -100,5 +106,5 @@
   },
   "heartbeat_date": "2026-11-13",
   "review_date": "",
-  "last_push_at": "2026-11-13T18:00:38+08:00"
+  "last_push_at": "2026-11-13T18:30:38+08:00"
 }
