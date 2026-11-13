@@ -1742,5 +1742,11 @@
     "channel": "AI 信息差",
     "event": "chinese-ai-models-gpu-fingerprint-forensics",
     "at": "2026-11-13T09:30:31+08:00"
+  },
+  "evt:pboc-buyback-relending-rate-cut": {
+    "title": "回购增持再贷款利率降至1%：从阶段性安排到长期制度，谁在改变行为 - 同花顺财经",
+    "channel": "财经新闻",
+    "event": "pboc-buyback-relending-rate-cut",
+    "at": "2026-11-13T11:00:40+08:00"
   }
 }
