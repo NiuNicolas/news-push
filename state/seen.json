@@ -1856,5 +1856,11 @@
     "channel": "军事",
     "event": "german-military-drones-cyberattack-quantum-syste",
     "at": "2026-11-13T22:00:38+08:00"
+  },
+  "evt:amazon-product-data-ai-shopping-agents": {
+    "title": "EXCLUSIVE: Amazon’s plan to own the world’s product data and fight AI shopping agents - Reuters",
+    "channel": "隔岸观火",
+    "event": "amazon-product-data-ai-shopping-agents",
+    "at": "2026-11-13T22:30:43+08:00"
   }
 }
