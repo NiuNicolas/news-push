@@ -1736,5 +1736,11 @@
     "channel": "学界前沿",
     "event": "e-means-kmeans-clustering",
     "at": "2026-11-13T09:00:35+08:00"
+  },
+  "evt:chinese-ai-models-gpu-fingerprint-forensics": {
+    "title": "Chinese frontier AI models carry the fingerprint of export-controlled GPUs",
+    "channel": "AI 信息差",
+    "event": "chinese-ai-models-gpu-fingerprint-forensics",
+    "at": "2026-11-13T09:30:31+08:00"
   }
 }
