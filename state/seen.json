@@ -1754,5 +1754,11 @@
     "channel": "红头一句话",
     "event": "csrc-market-stability-2026",
     "at": "2026-11-13T12:00:46+08:00"
+  },
+  "evt:fed-barr-ai-job-disruption": {
+    "title": "Fed's Barr: US should prepare for 'serious' AI job disruption, widening inequality - Reuters",
+    "channel": "财经新闻",
+    "event": "fed-barr-ai-job-disruption",
+    "at": "2026-11-13T12:30:30+08:00"
   }
 }
