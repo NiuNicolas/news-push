@@ -1760,5 +1760,11 @@
     "channel": "财经新闻",
     "event": "fed-barr-ai-job-disruption",
     "at": "2026-11-13T12:30:30+08:00"
+  },
+  "evt:beijing-trade-in-subsidy-2026": {
+    "title": "关于公布2026年消费品以旧换新政策参与企业的通知_通知公告 - 北京市商务局",
+    "channel": "红头一句话",
+    "event": "beijing-trade-in-subsidy-2026",
+    "at": "2026-11-13T13:30:40+08:00"
   }
 }
