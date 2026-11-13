@@ -1790,5 +1790,11 @@
     "channel": "红头一句话",
     "event": "csrc-maintain-market-stability",
     "at": "2026-11-13T16:00:36+08:00"
+  },
+  "evt:paid-referral-central-soe-scam": {
+    "title": "青平：“付费内推”进央国企？别让骗子收割你的求职焦虑 - 新浪财经",
+    "channel": "编制观察",
+    "event": "paid-referral-central-soe-scam",
+    "at": "2026-11-13T16:30:30+08:00"
   }
 }
