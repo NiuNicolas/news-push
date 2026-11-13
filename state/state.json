@@ -4,10 +4,10 @@
     "AI 信息差": 2,
     "学界前沿": 1,
     "财经新闻": 2,
-    "红头一句话": 4,
+    "红头一句话": 5,
     "编制观察": 3
   },
-  "last_channel": "编制观察",
+  "last_channel": "红头一句话",
   "items": [
     {
       "channel": "AI 信息差",
@@ -80,6 +80,12 @@
       "title": "青平：“付费内推”进央国企？别让骗子收割你的求职焦虑 - 新浪财经",
       "key": "evt:paid-referral-central-soe-scam",
       "at": "2026-11-13T16:30:30+08:00"
+    },
+    {
+      "channel": "红头一句话",
+      "title": "关于发布2026年度“新一代信息通信技术创新”专项AI应用方向拟立项课题公示的通知 - 北京市科学技术委员会",
+      "key": "evt:beijing-ai-application-research-projects-2026",
+      "at": "2026-11-13T17:00:37+08:00"
     }
   ],
   "alerts": {
@@ -87,5 +93,5 @@
   },
   "heartbeat_date": "2026-11-13",
   "review_date": "",
-  "last_push_at": "2026-11-13T16:30:30+08:00"
+  "last_push_at": "2026-11-13T17:00:37+08:00"
 }

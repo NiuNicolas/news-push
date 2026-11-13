@@ -1796,5 +1796,11 @@
     "channel": "编制观察",
     "event": "paid-referral-central-soe-scam",
     "at": "2026-11-13T16:30:30+08:00"
+  },
+  "evt:beijing-ai-application-research-projects-2026": {
+    "title": "关于发布2026年度“新一代信息通信技术创新”专项AI应用方向拟立项课题公示的通知 - 北京市科学技术委员会",
+    "channel": "红头一句话",
+    "event": "beijing-ai-application-research-projects-2026",
+    "at": "2026-11-13T17:00:37+08:00"
   }
 }
