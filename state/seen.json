@@ -1868,5 +1868,11 @@
     "channel": "军事",
     "event": "china-unannounced-pacific-area-denial-drills",
     "at": "2026-11-13T23:00:39+08:00"
+  },
+  "evt:north-korea-facestealer-crypto-hack": {
+    "title": "North Korean hackers used fake video calls in $400m crypto hack, says FBI",
+    "channel": "隔岸观火",
+    "event": "north-korea-facestealer-crypto-hack",
+    "at": "2026-11-13T23:30:32+08:00"
   }
 }
