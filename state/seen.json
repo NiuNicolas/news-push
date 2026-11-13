@@ -1778,5 +1778,11 @@
     "channel": "红头一句话",
     "event": "beijing-consumer-trade-in-subsidy-2026",
     "at": "2026-11-13T14:30:30+08:00"
+  },
+  "evt:beijing-2027-civil-servant-exam-notice": {
+    "title": "北京市各级机关2027年度考试录用公务员公告 - 北京市人民政府门户网站",
+    "channel": "编制观察",
+    "event": "beijing-2027-civil-servant-exam-notice",
+    "at": "2026-11-13T15:30:31+08:00"
   }
 }

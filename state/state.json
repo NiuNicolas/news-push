@@ -5,9 +5,9 @@
     "学界前沿": 1,
     "财经新闻": 2,
     "红头一句话": 3,
-    "编制观察": 1
+    "编制观察": 2
   },
-  "last_channel": "红头一句话",
+  "last_channel": "编制观察",
   "items": [
     {
       "channel": "AI 信息差",
@@ -62,6 +62,12 @@
       "title": "关于公布2026年消费品以旧换新政策参与企业的通知_通知公告 - 北京市商务局",
       "key": "evt:beijing-consumer-trade-in-subsidy-2026",
       "at": "2026-11-13T14:30:30+08:00"
+    },
+    {
+      "channel": "编制观察",
+      "title": "北京市各级机关2027年度考试录用公务员公告 - 北京市人民政府门户网站",
+      "key": "evt:beijing-2027-civil-servant-exam-notice",
+      "at": "2026-11-13T15:30:31+08:00"
     }
   ],
   "alerts": {
@@ -69,5 +75,5 @@
   },
   "heartbeat_date": "2026-11-13",
   "review_date": "",
-  "last_push_at": "2026-11-13T14:30:30+08:00"
+  "last_push_at": "2026-11-13T15:30:31+08:00"
 }
