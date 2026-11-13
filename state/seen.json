@@ -1772,5 +1772,11 @@
     "channel": "编制观察",
     "event": "shanghai-soe-campus-recruit-2027",
     "at": "2026-11-13T14:00:45+08:00"
+  },
+  "evt:beijing-consumer-trade-in-subsidy-2026": {
+    "title": "关于公布2026年消费品以旧换新政策参与企业的通知_通知公告 - 北京市商务局",
+    "channel": "红头一句话",
+    "event": "beijing-consumer-trade-in-subsidy-2026",
+    "at": "2026-11-13T14:30:30+08:00"
   }
 }
