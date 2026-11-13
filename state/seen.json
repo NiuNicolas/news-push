@@ -1862,5 +1862,11 @@
     "channel": "隔岸观火",
     "event": "amazon-product-data-ai-shopping-agents",
     "at": "2026-11-13T22:30:43+08:00"
+  },
+  "evt:china-unannounced-pacific-area-denial-drills": {
+    "title": "China stages unannounced Pacific drills in 'silent intimidation' of Taiwan, officials say - Reuters",
+    "channel": "军事",
+    "event": "china-unannounced-pacific-area-denial-drills",
+    "at": "2026-11-13T23:00:39+08:00"
   }
 }
