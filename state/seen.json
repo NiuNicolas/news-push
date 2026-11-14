@@ -1910,5 +1910,11 @@
     "channel": "学界前沿",
     "event": "e-means-fast-kmeans-arxiv",
     "at": "2026-11-14T09:30:31+08:00"
+  },
+  "evt:ukraine-drone-strikes-russia-refineries": {
+    "title": "Ukraine knocks out 36% of Russia's oil refining capacity in under two weeks",
+    "channel": "AI 信息差",
+    "event": "ukraine-drone-strikes-russia-refineries",
+    "at": "2026-11-14T10:00:34+08:00"
   }
 }

@@ -1,10 +1,10 @@
 {
   "date": "2026-11-14",
   "counts": {
-    "AI 信息差": 3,
+    "AI 信息差": 4,
     "学界前沿": 3
   },
-  "last_channel": "学界前沿",
+  "last_channel": "AI 信息差",
   "items": [
     {
       "channel": "AI 信息差",
@@ -41,10 +41,16 @@
       "title": "e-means: outperforming k-means (in one-tenth the epochs) - arXiv",
       "key": "evt:e-means-fast-kmeans-arxiv",
       "at": "2026-11-14T09:30:31+08:00"
+    },
+    {
+      "channel": "AI 信息差",
+      "title": "Ukraine knocks out 36% of Russia's oil refining capacity in under two weeks",
+      "key": "evt:ukraine-drone-strikes-russia-refineries",
+      "at": "2026-11-14T10:00:34+08:00"
     }
   ],
   "alerts": {},
   "heartbeat_date": "2026-11-14",
   "review_date": "",
-  "last_push_at": "2026-11-14T09:30:31+08:00"
+  "last_push_at": "2026-11-14T10:00:34+08:00"
 }
