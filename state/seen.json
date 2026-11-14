@@ -2030,5 +2030,11 @@
     "channel": "军事",
     "event": "japan-defense-export-working-group",
     "at": "2026-11-14T21:30:33+08:00"
+  },
+  "evt:unsloth-qwen3-8-27b-quantization": {
+    "title": "Unsloth Qwen3.8-27B Quantizations – Dynamic v3.1 Update",
+    "channel": "吹牛弹药",
+    "event": "unsloth-qwen3-8-27b-quantization",
+    "at": "2026-11-14T22:00:37+08:00"
   }
 }
