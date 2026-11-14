@@ -5,9 +5,9 @@
     "学界前沿": 3,
     "财经新闻": 3,
     "红头一句话": 4,
-    "编制观察": 1
+    "编制观察": 2
   },
-  "last_channel": "红头一句话",
+  "last_channel": "编制观察",
   "items": [
     {
       "channel": "AI 信息差",
@@ -98,10 +98,16 @@
       "title": "风险共担迈向生态共建 全国首个光电子信息产业共保体落地光谷 - 武汉市人民政府",
       "key": "evt:wuhan-optoelectronics-coinsurance-pool",
       "at": "2026-11-14T14:30:30+08:00"
+    },
+    {
+      "channel": "编制观察",
+      "title": "92人！山西一国企公开招聘 - Sohu",
+      "key": "evt:shanxi-soe-92-hiring",
+      "at": "2026-11-14T15:00:37+08:00"
     }
   ],
   "alerts": {},
   "heartbeat_date": "2026-11-14",
   "review_date": "",
-  "last_push_at": "2026-11-14T14:30:30+08:00"
+  "last_push_at": "2026-11-14T15:00:37+08:00"
 }
