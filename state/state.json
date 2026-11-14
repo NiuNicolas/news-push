@@ -2,9 +2,10 @@
   "date": "2026-11-14",
   "counts": {
     "AI 信息差": 4,
-    "学界前沿": 3
+    "学界前沿": 3,
+    "财经新闻": 1
   },
-  "last_channel": "AI 信息差",
+  "last_channel": "财经新闻",
   "items": [
     {
       "channel": "AI 信息差",
@@ -47,10 +48,16 @@
       "title": "Ukraine knocks out 36% of Russia's oil refining capacity in under two weeks",
       "key": "evt:ukraine-drone-strikes-russia-refineries",
       "at": "2026-11-14T10:00:34+08:00"
+    },
+    {
+      "channel": "财经新闻",
+      "title": "AI rockets to top of worries about financial system in latest Fed survey - Reuters",
+      "key": "evt:fed-ai-financial-stability-survey",
+      "at": "2026-11-14T11:00:39+08:00"
     }
   ],
   "alerts": {},
   "heartbeat_date": "2026-11-14",
   "review_date": "",
-  "last_push_at": "2026-11-14T10:00:34+08:00"
+  "last_push_at": "2026-11-14T11:00:39+08:00"
 }

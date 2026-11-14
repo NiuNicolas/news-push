@@ -1916,5 +1916,11 @@
     "channel": "AI 信息差",
     "event": "ukraine-drone-strikes-russia-refineries",
     "at": "2026-11-14T10:00:34+08:00"
+  },
+  "evt:fed-ai-financial-stability-survey": {
+    "title": "AI rockets to top of worries about financial system in latest Fed survey - Reuters",
+    "channel": "财经新闻",
+    "event": "fed-ai-financial-stability-survey",
+    "at": "2026-11-14T11:00:39+08:00"
   }
 }
