@@ -1886,5 +1886,11 @@
     "channel": "学界前沿",
     "event": "fado-causal-explanations-prior-fitted-networks",
     "at": "2026-11-14T07:30:32+08:00"
+  },
+  "evt:personal-agent-protocol-1-0": {
+    "title": "Releasing Personal Agent Protocol 1.0 - Sierra AI Agents",
+    "channel": "AI 信息差",
+    "event": "personal-agent-protocol-1-0",
+    "at": "2026-11-14T08:00:48+08:00"
   }
 }

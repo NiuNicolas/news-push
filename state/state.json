@@ -1,10 +1,10 @@
 {
   "date": "2026-11-14",
   "counts": {
-    "AI 信息差": 1,
+    "AI 信息差": 2,
     "学界前沿": 1
   },
-  "last_channel": "学界前沿",
+  "last_channel": "AI 信息差",
   "items": [
     {
       "channel": "AI 信息差",
@@ -17,10 +17,16 @@
       "title": "FADO: Learning Causal Explanations with Prior-Fitted Networks - arXiv",
       "key": "evt:fado-causal-explanations-prior-fitted-networks",
       "at": "2026-11-14T07:30:32+08:00"
+    },
+    {
+      "channel": "AI 信息差",
+      "title": "Releasing Personal Agent Protocol 1.0 - Sierra AI Agents",
+      "key": "evt:personal-agent-protocol-1-0",
+      "at": "2026-11-14T08:00:48+08:00"
     }
   ],
   "alerts": {},
   "heartbeat_date": "2026-11-14",
   "review_date": "",
-  "last_push_at": "2026-11-14T07:30:32+08:00"
+  "last_push_at": "2026-11-14T08:00:48+08:00"
 }
