@@ -4,9 +4,9 @@
     "AI 信息差": 4,
     "学界前沿": 3,
     "财经新闻": 2,
-    "红头一句话": 1
+    "红头一句话": 2
   },
-  "last_channel": "财经新闻",
+  "last_channel": "红头一句话",
   "items": [
     {
       "channel": "AI 信息差",
@@ -67,10 +67,16 @@
       "title": "AI rockets to top of worries about financial system in latest Fed survey - Reuters",
       "key": "evt:fed-survey-ai-top-financial-risk",
       "at": "2026-11-14T12:00:34+08:00"
+    },
+    {
+      "channel": "红头一句话",
+      "title": "吴清主席在首届中国资本市场学术年会开幕式上的致辞_中国证券监督管理委员会 - 中国证券监督管理委员会",
+      "key": "evt:csrc-wuqing-capital-market-academic-annual-meeti",
+      "at": "2026-11-14T12:30:28+08:00"
     }
   ],
   "alerts": {},
   "heartbeat_date": "2026-11-14",
   "review_date": "",
-  "last_push_at": "2026-11-14T12:00:34+08:00"
+  "last_push_at": "2026-11-14T12:30:28+08:00"
 }

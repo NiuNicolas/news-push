@@ -1934,5 +1934,11 @@
     "channel": "财经新闻",
     "event": "fed-survey-ai-top-financial-risk",
     "at": "2026-11-14T12:00:34+08:00"
+  },
+  "evt:csrc-wuqing-capital-market-academic-annual-meeti": {
+    "title": "吴清主席在首届中国资本市场学术年会开幕式上的致辞_中国证券监督管理委员会 - 中国证券监督管理委员会",
+    "channel": "红头一句话",
+    "event": "csrc-wuqing-capital-market-academic-annual-meeti",
+    "at": "2026-11-14T12:30:28+08:00"
   }
 }
