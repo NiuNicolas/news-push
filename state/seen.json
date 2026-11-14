@@ -2036,5 +2036,11 @@
     "channel": "吹牛弹药",
     "event": "unsloth-qwen3-8-27b-quantization",
     "at": "2026-11-14T22:00:37+08:00"
+  },
+  "evt:japan-defense-export-budget-cuts": {
+    "title": "EXCLUSIVE: Japan warns arms suppliers of deep cuts to expected orders due to budget squeeze, sources say - Reuters",
+    "channel": "军事",
+    "event": "japan-defense-export-budget-cuts",
+    "at": "2026-11-14T22:30:30+08:00"
   }
 }
