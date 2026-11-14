@@ -2000,5 +2000,11 @@
     "channel": "吹牛弹药",
     "event": "nvidia-engineered-scarcity-funding-startups",
     "at": "2026-11-14T19:00:40+08:00"
+  },
+  "evt:quantum-systems-drone-cyberattack": {
+    "title": "Quantum Systems says grounded German military drones flying again after cyberattack - Reuters",
+    "channel": "军事",
+    "event": "quantum-systems-drone-cyberattack",
+    "at": "2026-11-14T19:30:32+08:00"
   }
 }
