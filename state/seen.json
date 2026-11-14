@@ -2060,5 +2060,11 @@
     "channel": "AI 信息差",
     "event": "fake-job-postings-takedown",
     "at": "2026-11-15T07:00:41+08:00"
+  },
+  "evt:strategic-causal-policy-learning-manipulable-eli": {
+    "title": "Strategic Causal Policy Learning with Manipulable Eligibility - arXiv",
+    "channel": "学界前沿",
+    "event": "strategic-causal-policy-learning-manipulable-eli",
+    "at": "2026-11-15T07:30:40+08:00"
   }
 }
