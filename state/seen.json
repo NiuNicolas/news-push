@@ -1898,5 +1898,11 @@
     "channel": "学界前沿",
     "event": "wang-xueqin-csas-president",
     "at": "2026-11-14T08:30:33+08:00"
+  },
+  "evt:chatgpt-wallet": {
+    "title": "Introducing ChatGPT Wallet - OpenAI",
+    "channel": "AI 信息差",
+    "event": "chatgpt-wallet",
+    "at": "2026-11-14T09:00:45+08:00"
   }
 }
