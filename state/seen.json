@@ -2024,5 +2024,11 @@
     "channel": "吹牛弹药",
     "event": "ggml-v1-release",
     "at": "2026-11-14T21:00:42+08:00"
+  },
+  "evt:japan-defense-export-working-group": {
+    "title": "EXCLUSIVE: Japan warns arms suppliers of deep cuts to expected orders due to budget squeeze, sources say - Reuters",
+    "channel": "军事",
+    "event": "japan-defense-export-working-group",
+    "at": "2026-11-14T21:30:33+08:00"
   }
 }
