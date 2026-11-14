@@ -2042,5 +2042,11 @@
     "channel": "军事",
     "event": "japan-defense-export-budget-cuts",
     "at": "2026-11-14T22:30:30+08:00"
+  },
+  "evt:trump-putin-xi-beijing-summit": {
+    "title": "Trump, Putin and Xi plan historic joint meeting in China next week, White House says",
+    "channel": "隔岸观火",
+    "event": "trump-putin-xi-beijing-summit",
+    "at": "2026-11-14T23:00:44+08:00"
   }
 }
