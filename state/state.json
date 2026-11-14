@@ -8,9 +8,10 @@
     "编制观察": 3,
     "吹牛弹药": 5,
     "军事": 5,
-    "隔岸观火": 1
+    "隔岸观火": 1,
+    "微博在吵什么": 1
   },
-  "last_channel": "隔岸观火",
+  "last_channel": "微博在吵什么",
   "items": [
     {
       "channel": "AI 信息差",
@@ -185,10 +186,16 @@
       "title": "Trump, Putin and Xi plan historic joint meeting in China next week, White House says",
       "key": "evt:trump-putin-xi-beijing-summit",
       "at": "2026-11-14T23:00:44+08:00"
+    },
+    {
+      "channel": "微博在吵什么",
+      "title": "频频反转的热搜，正在消耗我们的共情？ - 新浪财经",
+      "key": "evt:hot-search-reversal-empathy-fatigue",
+      "at": "2026-11-14T23:30:32+08:00"
     }
   ],
   "alerts": {},
   "heartbeat_date": "2026-11-14",
   "review_date": "",
-  "last_push_at": "2026-11-14T23:00:44+08:00"
+  "last_push_at": "2026-11-14T23:30:32+08:00"
 }

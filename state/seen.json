@@ -2048,5 +2048,11 @@
     "channel": "隔岸观火",
     "event": "trump-putin-xi-beijing-summit",
     "at": "2026-11-14T23:00:44+08:00"
+  },
+  "evt:hot-search-reversal-empathy-fatigue": {
+    "title": "频频反转的热搜，正在消耗我们的共情？ - 新浪财经",
+    "channel": "微博在吵什么",
+    "event": "hot-search-reversal-empathy-fatigue",
+    "at": "2026-11-14T23:30:32+08:00"
   }
 }
