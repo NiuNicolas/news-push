@@ -1982,5 +1982,11 @@
     "channel": "编制观察",
     "event": "beijing-2027-civil-service-exam-announcement",
     "at": "2026-11-14T16:00:37+08:00"
+  },
+  "evt:jensen-huang-singapore-chip-scandal": {
+    "title": "How the Jensen Huang scandal created a headache for business-friendly Singapore",
+    "channel": "吹牛弹药",
+    "event": "jensen-huang-singapore-chip-scandal",
+    "at": "2026-11-14T18:00:36+08:00"
   }
 }
