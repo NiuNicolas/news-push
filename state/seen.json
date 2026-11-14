@@ -1976,5 +1976,11 @@
     "channel": "红头一句话",
     "event": "wuhan-optics-electronics-coinsurance-pool",
     "at": "2026-11-14T15:30:30+08:00"
+  },
+  "evt:beijing-2027-civil-service-exam-announcement": {
+    "title": "北京市各级机关2027年度考试录用公务员公告 - 北京市人民政府门户网站",
+    "channel": "编制观察",
+    "event": "beijing-2027-civil-service-exam-announcement",
+    "at": "2026-11-14T16:00:37+08:00"
   }
 }
