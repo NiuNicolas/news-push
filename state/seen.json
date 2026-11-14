@@ -1904,5 +1904,11 @@
     "channel": "AI 信息差",
     "event": "chatgpt-wallet",
     "at": "2026-11-14T09:00:45+08:00"
+  },
+  "evt:e-means-fast-kmeans-arxiv": {
+    "title": "e-means: outperforming k-means (in one-tenth the epochs) - arXiv",
+    "channel": "学界前沿",
+    "event": "e-means-fast-kmeans-arxiv",
+    "at": "2026-11-14T09:30:31+08:00"
   }
 }
