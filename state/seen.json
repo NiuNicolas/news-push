@@ -2054,5 +2054,11 @@
     "channel": "微博在吵什么",
     "event": "hot-search-reversal-empathy-fatigue",
     "at": "2026-11-14T23:30:32+08:00"
+  },
+  "evt:fake-job-postings-takedown": {
+    "title": "LinkedIn, Monster take down over 1000 fake job postings after CBC investigation",
+    "channel": "AI 信息差",
+    "event": "fake-job-postings-takedown",
+    "at": "2026-11-15T07:00:41+08:00"
   }
 }
