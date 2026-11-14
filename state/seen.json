@@ -1928,5 +1928,11 @@
     "channel": "红头一句话",
     "event": "huairou-ai-opc-plan",
     "at": "2026-11-14T11:30:30+08:00"
+  },
+  "evt:fed-survey-ai-top-financial-risk": {
+    "title": "AI rockets to top of worries about financial system in latest Fed survey - Reuters",
+    "channel": "财经新闻",
+    "event": "fed-survey-ai-top-financial-risk",
+    "at": "2026-11-14T12:00:34+08:00"
   }
 }

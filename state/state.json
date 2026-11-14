@@ -3,10 +3,10 @@
   "counts": {
     "AI 信息差": 4,
     "学界前沿": 3,
-    "财经新闻": 1,
+    "财经新闻": 2,
     "红头一句话": 1
   },
-  "last_channel": "红头一句话",
+  "last_channel": "财经新闻",
   "items": [
     {
       "channel": "AI 信息差",
@@ -61,10 +61,16 @@
       "title": "关于对《怀柔区支持人工智能OPC创新发展行动方案（2026-2028年）（征求意见稿）》公开征求意见的反馈 - 北京市人民政府门户网站",
       "key": "evt:huairou-ai-opc-plan",
       "at": "2026-11-14T11:30:30+08:00"
+    },
+    {
+      "channel": "财经新闻",
+      "title": "AI rockets to top of worries about financial system in latest Fed survey - Reuters",
+      "key": "evt:fed-survey-ai-top-financial-risk",
+      "at": "2026-11-14T12:00:34+08:00"
     }
   ],
   "alerts": {},
   "heartbeat_date": "2026-11-14",
   "review_date": "",
-  "last_push_at": "2026-11-14T11:30:30+08:00"
+  "last_push_at": "2026-11-14T12:00:34+08:00"
 }
