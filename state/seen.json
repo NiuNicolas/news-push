@@ -1892,5 +1892,11 @@
     "channel": "AI 信息差",
     "event": "personal-agent-protocol-1-0",
     "at": "2026-11-14T08:00:48+08:00"
+  },
+  "evt:wang-xueqin-csas-president": {
+    "title": "王学钦教授当选中国现场统计研究会第十二届理事长 - 中国科大新闻网",
+    "channel": "学界前沿",
+    "event": "wang-xueqin-csas-president",
+    "at": "2026-11-14T08:30:33+08:00"
   }
 }
