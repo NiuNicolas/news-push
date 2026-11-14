@@ -1994,5 +1994,11 @@
     "channel": "军事",
     "event": "japan-defense-industry-working-group",
     "at": "2026-11-14T18:30:29+08:00"
+  },
+  "evt:nvidia-engineered-scarcity-funding-startups": {
+    "title": "Nvidia allegedly engineered scarcity by funding AI startups to buy its GPUs",
+    "channel": "吹牛弹药",
+    "event": "nvidia-engineered-scarcity-funding-startups",
+    "at": "2026-11-14T19:00:40+08:00"
   }
 }
