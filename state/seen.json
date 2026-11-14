@@ -1946,5 +1946,11 @@
     "channel": "财经新闻",
     "event": "china-oct-credit-total-social-financing",
     "at": "2026-11-14T13:00:38+08:00"
+  },
+  "evt:huairou-ai-opc-plan-2026-2028": {
+    "title": "关于对《怀柔区支持人工智能OPC创新发展行动方案（2026-2028年）（征求意见稿）》公开征求意见的反馈 - 北京市人民政府门户网站",
+    "channel": "红头一句话",
+    "event": "huairou-ai-opc-plan-2026-2028",
+    "at": "2026-11-14T13:30:29+08:00"
   }
 }
