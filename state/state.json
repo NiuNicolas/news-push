@@ -3,10 +3,10 @@
   "counts": {
     "AI 信息差": 4,
     "学界前沿": 3,
-    "财经新闻": 2,
+    "财经新闻": 3,
     "红头一句话": 2
   },
-  "last_channel": "红头一句话",
+  "last_channel": "财经新闻",
   "items": [
     {
       "channel": "AI 信息差",
@@ -73,10 +73,16 @@
       "title": "吴清主席在首届中国资本市场学术年会开幕式上的致辞_中国证券监督管理委员会 - 中国证券监督管理委员会",
       "key": "evt:csrc-wuqing-capital-market-academic-annual-meeti",
       "at": "2026-11-14T12:30:28+08:00"
+    },
+    {
+      "channel": "财经新闻",
+      "title": "央行发布10月金融统计数据 社会融资规模存量同比增长7.2% - 经济频道",
+      "key": "evt:china-oct-credit-total-social-financing",
+      "at": "2026-11-14T13:00:38+08:00"
     }
   ],
   "alerts": {},
   "heartbeat_date": "2026-11-14",
   "review_date": "",
-  "last_push_at": "2026-11-14T12:30:28+08:00"
+  "last_push_at": "2026-11-14T13:00:38+08:00"
 }

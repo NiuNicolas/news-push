@@ -1940,5 +1940,11 @@
     "channel": "红头一句话",
     "event": "csrc-wuqing-capital-market-academic-annual-meeti",
     "at": "2026-11-14T12:30:28+08:00"
+  },
+  "evt:china-oct-credit-total-social-financing": {
+    "title": "央行发布10月金融统计数据 社会融资规模存量同比增长7.2% - 经济频道",
+    "channel": "财经新闻",
+    "event": "china-oct-credit-total-social-financing",
+    "at": "2026-11-14T13:00:38+08:00"
   }
 }
