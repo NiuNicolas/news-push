@@ -2180,5 +2180,11 @@
     "channel": "军事",
     "event": "hormuz-tankers-mines-iran",
     "at": "2026-11-15T19:30:33+08:00"
+  },
+  "evt:alpr-warrant-appeals-court": {
+    "title": "We're Asking an Appeals Court to Require a Warrant for ALPR Searches",
+    "channel": "吹牛弹药",
+    "event": "alpr-warrant-appeals-court",
+    "at": "2026-11-15T20:00:40+08:00"
   }
 }
