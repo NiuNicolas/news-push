@@ -2102,5 +2102,11 @@
     "channel": "财经新闻",
     "event": "pboc-fx-deposit-reserve-ratio-6pct",
     "at": "2026-11-15T11:00:42+08:00"
+  },
+  "evt:nvidia-circular-financing-gpu-prices": {
+    "title": "Nvidia deliberately kept GPU prices high through circular financing deals",
+    "channel": "AI 信息差",
+    "event": "nvidia-circular-financing-gpu-prices",
+    "at": "2026-11-15T11:30:37+08:00"
   }
 }

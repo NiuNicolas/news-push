@@ -1,11 +1,11 @@
 {
   "date": "2026-11-15",
   "counts": {
-    "AI 信息差": 4,
+    "AI 信息差": 5,
     "学界前沿": 3,
     "财经新闻": 1
   },
-  "last_channel": "财经新闻",
+  "last_channel": "AI 信息差",
   "items": [
     {
       "channel": "AI 信息差",
@@ -54,10 +54,16 @@
       "title": "央行：今起，金融机构外汇存款准备金率提高至6% - 上观新闻",
       "key": "evt:pboc-fx-deposit-reserve-ratio-6pct",
       "at": "2026-11-15T11:00:42+08:00"
+    },
+    {
+      "channel": "AI 信息差",
+      "title": "Nvidia deliberately kept GPU prices high through circular financing deals",
+      "key": "evt:nvidia-circular-financing-gpu-prices",
+      "at": "2026-11-15T11:30:37+08:00"
     }
   ],
   "alerts": {},
   "heartbeat_date": "2026-11-15",
   "review_date": "",
-  "last_push_at": "2026-11-15T11:00:42+08:00"
+  "last_push_at": "2026-11-15T11:30:37+08:00"
 }
