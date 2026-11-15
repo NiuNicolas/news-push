@@ -2,9 +2,10 @@
   "date": "2026-11-15",
   "counts": {
     "AI 信息差": 4,
-    "学界前沿": 3
+    "学界前沿": 3,
+    "财经新闻": 1
   },
-  "last_channel": "AI 信息差",
+  "last_channel": "财经新闻",
   "items": [
     {
       "channel": "AI 信息差",
@@ -47,10 +48,16 @@
       "title": "ChatGPT’s new Wallet lets AI agents shop and check out for you",
       "key": "evt:chatgpt-wallet-agent-payments",
       "at": "2026-11-15T10:30:35+08:00"
+    },
+    {
+      "channel": "财经新闻",
+      "title": "央行：今起，金融机构外汇存款准备金率提高至6% - 上观新闻",
+      "key": "evt:pboc-fx-deposit-reserve-ratio-6pct",
+      "at": "2026-11-15T11:00:42+08:00"
     }
   ],
   "alerts": {},
   "heartbeat_date": "2026-11-15",
   "review_date": "",
-  "last_push_at": "2026-11-15T10:30:35+08:00"
+  "last_push_at": "2026-11-15T11:00:42+08:00"
 }

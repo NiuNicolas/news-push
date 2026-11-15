@@ -2096,5 +2096,11 @@
     "channel": "AI 信息差",
     "event": "chatgpt-wallet-agent-payments",
     "at": "2026-11-15T10:30:35+08:00"
+  },
+  "evt:pboc-fx-deposit-reserve-ratio-6pct": {
+    "title": "央行：今起，金融机构外汇存款准备金率提高至6% - 上观新闻",
+    "channel": "财经新闻",
+    "event": "pboc-fx-deposit-reserve-ratio-6pct",
+    "at": "2026-11-15T11:00:42+08:00"
   }
 }
