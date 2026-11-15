@@ -2228,5 +2228,11 @@
     "channel": "微博在吵什么",
     "event": "down-jacket-price-500-hot-search",
     "at": "2026-11-15T23:30:42+08:00"
+  },
+  "evt:agent-picks-hackable-tool": {
+    "title": "Your Agent Will Pick the Hackable One",
+    "channel": "AI 信息差",
+    "event": "agent-picks-hackable-tool",
+    "at": "2026-11-16T07:00:41+08:00"
   }
 }
