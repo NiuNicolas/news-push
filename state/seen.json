@@ -2108,5 +2108,11 @@
     "channel": "AI 信息差",
     "event": "nvidia-circular-financing-gpu-prices",
     "at": "2026-11-15T11:30:37+08:00"
+  },
+  "evt:pboc-outright-reverse-repo-200bn-6m": {
+    "title": "央行将开展2000亿元买断式逆回购操作，期限为6个月 - 国际金融报",
+    "channel": "财经新闻",
+    "event": "pboc-outright-reverse-repo-200bn-6m",
+    "at": "2026-11-15T13:00:37+08:00"
   }
 }

@@ -3,9 +3,9 @@
   "counts": {
     "AI 信息差": 5,
     "学界前沿": 3,
-    "财经新闻": 1
+    "财经新闻": 2
   },
-  "last_channel": "AI 信息差",
+  "last_channel": "财经新闻",
   "items": [
     {
       "channel": "AI 信息差",
@@ -60,10 +60,16 @@
       "title": "Nvidia deliberately kept GPU prices high through circular financing deals",
       "key": "evt:nvidia-circular-financing-gpu-prices",
       "at": "2026-11-15T11:30:37+08:00"
+    },
+    {
+      "channel": "财经新闻",
+      "title": "央行将开展2000亿元买断式逆回购操作，期限为6个月 - 国际金融报",
+      "key": "evt:pboc-outright-reverse-repo-200bn-6m",
+      "at": "2026-11-15T13:00:37+08:00"
     }
   ],
   "alerts": {},
   "heartbeat_date": "2026-11-15",
   "review_date": "",
-  "last_push_at": "2026-11-15T11:30:37+08:00"
+  "last_push_at": "2026-11-15T13:00:37+08:00"
 }
