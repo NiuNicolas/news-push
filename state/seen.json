@@ -2114,5 +2114,11 @@
     "channel": "财经新闻",
     "event": "pboc-outright-reverse-repo-200bn-6m",
     "at": "2026-11-15T13:00:37+08:00"
+  },
+  "evt:beijing-2027-targeted-selection-civil-service": {
+    "title": "北京市2027年度定向选调和“优培计划”招聘应届优秀大学毕业生公告 - 北京市人民政府门户网站",
+    "channel": "编制观察",
+    "event": "beijing-2027-targeted-selection-civil-service",
+    "at": "2026-11-15T14:00:39+08:00"
   }
 }
