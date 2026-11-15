@@ -2210,5 +2210,11 @@
     "channel": "吹牛弹药",
     "event": "south-korea-tax-accountancy-exam-ai-cheating",
     "at": "2026-11-15T22:00:38+08:00"
+  },
+  "evt:hormuz-tanker-mines-iran": {
+    "title": "Iran's navy says three tankers on fire after hitting mines in Hormuz - Reuters",
+    "channel": "军事",
+    "event": "hormuz-tanker-mines-iran",
+    "at": "2026-11-15T22:30:30+08:00"
   }
 }
