@@ -2216,5 +2216,11 @@
     "channel": "军事",
     "event": "hormuz-tanker-mines-iran",
     "at": "2026-11-15T22:30:30+08:00"
+  },
+  "evt:wegovy-pill-real-world-weight-loss": {
+    "title": "Novo's Wegovy pill helps patients lose about 6% of weight in three months, real-world data show - Reuters",
+    "channel": "隔岸观火",
+    "event": "wegovy-pill-real-world-weight-loss",
+    "at": "2026-11-15T23:00:41+08:00"
   }
 }
