@@ -1,10 +1,10 @@
 {
   "date": "2026-11-15",
   "counts": {
-    "AI 信息差": 1,
+    "AI 信息差": 2,
     "学界前沿": 1
   },
-  "last_channel": "学界前沿",
+  "last_channel": "AI 信息差",
   "items": [
     {
       "channel": "AI 信息差",
@@ -17,10 +17,16 @@
       "title": "Strategic Causal Policy Learning with Manipulable Eligibility - arXiv",
       "key": "evt:strategic-causal-policy-learning-manipulable-eli",
       "at": "2026-11-15T07:30:40+08:00"
+    },
+    {
+      "channel": "AI 信息差",
+      "title": "Lovable apps expose passport details and more than 200K private messages",
+      "key": "evt:lovable-apps-data-leak",
+      "at": "2026-11-15T08:00:43+08:00"
     }
   ],
   "alerts": {},
   "heartbeat_date": "2026-11-15",
   "review_date": "",
-  "last_push_at": "2026-11-15T07:30:40+08:00"
+  "last_push_at": "2026-11-15T08:00:43+08:00"
 }
