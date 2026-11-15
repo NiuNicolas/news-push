@@ -2072,5 +2072,11 @@
     "channel": "AI 信息差",
     "event": "lovable-apps-data-leak",
     "at": "2026-11-15T08:00:43+08:00"
+  },
+  "evt:fado-causal-explanation-prior-fitted-networks": {
+    "title": "FADO: Learning Causal Explanations with Prior-Fitted Networks - arXiv",
+    "channel": "学界前沿",
+    "event": "fado-causal-explanation-prior-fitted-networks",
+    "at": "2026-11-15T09:00:39+08:00"
   }
 }

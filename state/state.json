@@ -2,9 +2,9 @@
   "date": "2026-11-15",
   "counts": {
     "AI 信息差": 2,
-    "学界前沿": 1
+    "学界前沿": 2
   },
-  "last_channel": "AI 信息差",
+  "last_channel": "学界前沿",
   "items": [
     {
       "channel": "AI 信息差",
@@ -23,10 +23,16 @@
       "title": "Lovable apps expose passport details and more than 200K private messages",
       "key": "evt:lovable-apps-data-leak",
       "at": "2026-11-15T08:00:43+08:00"
+    },
+    {
+      "channel": "学界前沿",
+      "title": "FADO: Learning Causal Explanations with Prior-Fitted Networks - arXiv",
+      "key": "evt:fado-causal-explanation-prior-fitted-networks",
+      "at": "2026-11-15T09:00:39+08:00"
     }
   ],
   "alerts": {},
   "heartbeat_date": "2026-11-15",
   "review_date": "",
-  "last_push_at": "2026-11-15T08:00:43+08:00"
+  "last_push_at": "2026-11-15T09:00:39+08:00"
 }
