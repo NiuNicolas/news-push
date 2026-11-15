@@ -8,9 +8,10 @@
     "红头一句话": 3,
     "吹牛弹药": 5,
     "军事": 5,
-    "隔岸观火": 1
+    "隔岸观火": 1,
+    "微博在吵什么": 1
   },
-  "last_channel": "隔岸观火",
+  "last_channel": "微博在吵什么",
   "items": [
     {
       "channel": "AI 信息差",
@@ -179,10 +180,16 @@
       "title": "Novo's Wegovy pill helps patients lose about 6% of weight in three months, real-world data show - Reuters",
       "key": "evt:wegovy-pill-real-world-weight-loss",
       "at": "2026-11-15T23:00:41+08:00"
+    },
+    {
+      "channel": "微博在吵什么",
+      "title": "“业内不建议买500元以下羽绒服”上热搜 山姆399元羽绒服却卖断货 - 新蓝网",
+      "key": "evt:down-jacket-price-500-hot-search",
+      "at": "2026-11-15T23:30:42+08:00"
     }
   ],
   "alerts": {},
   "heartbeat_date": "2026-11-15",
   "review_date": "2026-11-15",
-  "last_push_at": "2026-11-15T23:00:41+08:00"
+  "last_push_at": "2026-11-15T23:30:42+08:00"
 }

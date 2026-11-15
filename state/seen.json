@@ -2222,5 +2222,11 @@
     "channel": "隔岸观火",
     "event": "wegovy-pill-real-world-weight-loss",
     "at": "2026-11-15T23:00:41+08:00"
+  },
+  "evt:down-jacket-price-500-hot-search": {
+    "title": "“业内不建议买500元以下羽绒服”上热搜 山姆399元羽绒服却卖断货 - 新蓝网",
+    "channel": "微博在吵什么",
+    "event": "down-jacket-price-500-hot-search",
+    "at": "2026-11-15T23:30:42+08:00"
   }
 }
