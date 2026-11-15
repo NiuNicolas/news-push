@@ -2078,5 +2078,11 @@
     "channel": "学界前沿",
     "event": "fado-causal-explanation-prior-fitted-networks",
     "at": "2026-11-15T09:00:39+08:00"
+  },
+  "evt:spacex-starship-flight-15-catch": {
+    "title": "SpaceX catches the Starship to end Flight 15",
+    "channel": "AI 信息差",
+    "event": "spacex-starship-flight-15-catch",
+    "at": "2026-11-15T09:30:30+08:00"
   }
 }

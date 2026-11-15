@@ -1,10 +1,10 @@
 {
   "date": "2026-11-15",
   "counts": {
-    "AI 信息差": 2,
+    "AI 信息差": 3,
     "学界前沿": 2
   },
-  "last_channel": "学界前沿",
+  "last_channel": "AI 信息差",
   "items": [
     {
       "channel": "AI 信息差",
@@ -29,10 +29,16 @@
       "title": "FADO: Learning Causal Explanations with Prior-Fitted Networks - arXiv",
       "key": "evt:fado-causal-explanation-prior-fitted-networks",
       "at": "2026-11-15T09:00:39+08:00"
+    },
+    {
+      "channel": "AI 信息差",
+      "title": "SpaceX catches the Starship to end Flight 15",
+      "key": "evt:spacex-starship-flight-15-catch",
+      "at": "2026-11-15T09:30:30+08:00"
     }
   ],
   "alerts": {},
   "heartbeat_date": "2026-11-15",
   "review_date": "",
-  "last_push_at": "2026-11-15T09:00:39+08:00"
+  "last_push_at": "2026-11-15T09:30:30+08:00"
 }
