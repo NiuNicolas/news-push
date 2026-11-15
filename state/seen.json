@@ -2174,5 +2174,11 @@
     "channel": "吹牛弹药",
     "event": "apollo-grenade-launcher",
     "at": "2026-11-15T19:00:38+08:00"
+  },
+  "evt:hormuz-tankers-mines-iran": {
+    "title": "Iran's navy says three tankers on fire after hitting mines in Hormuz - Reuters",
+    "channel": "军事",
+    "event": "hormuz-tankers-mines-iran",
+    "at": "2026-11-15T19:30:33+08:00"
   }
 }
