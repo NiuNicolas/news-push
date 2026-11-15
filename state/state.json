@@ -1,10 +1,10 @@
 {
   "date": "2026-11-15",
   "counts": {
-    "AI 信息差": 3,
+    "AI 信息差": 4,
     "学界前沿": 3
   },
-  "last_channel": "学界前沿",
+  "last_channel": "AI 信息差",
   "items": [
     {
       "channel": "AI 信息差",
@@ -41,10 +41,16 @@
       "title": "凯捷研究院:《人工智能经济学研究快照｜投资分析》 - 发现报告",
       "key": "evt:capgemini-ai-economics-investment-snapshot",
       "at": "2026-11-15T10:00:43+08:00"
+    },
+    {
+      "channel": "AI 信息差",
+      "title": "ChatGPT’s new Wallet lets AI agents shop and check out for you",
+      "key": "evt:chatgpt-wallet-agent-payments",
+      "at": "2026-11-15T10:30:35+08:00"
     }
   ],
   "alerts": {},
   "heartbeat_date": "2026-11-15",
   "review_date": "",
-  "last_push_at": "2026-11-15T10:00:43+08:00"
+  "last_push_at": "2026-11-15T10:30:35+08:00"
 }
