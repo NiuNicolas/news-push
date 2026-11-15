@@ -2120,5 +2120,11 @@
     "channel": "编制观察",
     "event": "beijing-2027-targeted-selection-civil-service",
     "at": "2026-11-15T14:00:39+08:00"
+  },
+  "evt:nbs-statistical-inspection-sarft": {
+    "title": "国家统计局2026年常规统计督察第10统计督察组向广电总局反馈统计督察意见 - 国家统计局",
+    "channel": "红头一句话",
+    "event": "nbs-statistical-inspection-sarft",
+    "at": "2026-11-15T14:30:29+08:00"
   }
 }

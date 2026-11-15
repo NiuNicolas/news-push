@@ -4,9 +4,10 @@
     "AI 信息差": 5,
     "学界前沿": 3,
     "财经新闻": 2,
-    "编制观察": 1
+    "编制观察": 1,
+    "红头一句话": 1
   },
-  "last_channel": "编制观察",
+  "last_channel": "红头一句话",
   "items": [
     {
       "channel": "AI 信息差",
@@ -73,10 +74,16 @@
       "title": "北京市2027年度定向选调和“优培计划”招聘应届优秀大学毕业生公告 - 北京市人民政府门户网站",
       "key": "evt:beijing-2027-targeted-selection-civil-service",
       "at": "2026-11-15T14:00:39+08:00"
+    },
+    {
+      "channel": "红头一句话",
+      "title": "国家统计局2026年常规统计督察第10统计督察组向广电总局反馈统计督察意见 - 国家统计局",
+      "key": "evt:nbs-statistical-inspection-sarft",
+      "at": "2026-11-15T14:30:29+08:00"
     }
   ],
   "alerts": {},
   "heartbeat_date": "2026-11-15",
   "review_date": "",
-  "last_push_at": "2026-11-15T14:00:39+08:00"
+  "last_push_at": "2026-11-15T14:30:29+08:00"
 }
