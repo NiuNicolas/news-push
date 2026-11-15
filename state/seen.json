@@ -2192,5 +2192,11 @@
     "channel": "军事",
     "event": "trump-hold-off-iran-strikes",
     "at": "2026-11-15T20:30:32+08:00"
+  },
+  "evt:dram-price-fixing-case": {
+    "title": "Court denies motion to dismiss DRAM price fixing case",
+    "channel": "吹牛弹药",
+    "event": "dram-price-fixing-case",
+    "at": "2026-11-15T21:00:39+08:00"
   }
 }
