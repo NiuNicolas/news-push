@@ -2126,5 +2126,11 @@
     "channel": "红头一句话",
     "event": "nbs-statistical-inspection-sarft",
     "at": "2026-11-15T14:30:29+08:00"
+  },
+  "evt:paid-referral-scam-state-owned-enterprise": {
+    "title": "青平：“付费内推”进央国企？别让骗子收割你的求职焦虑 - 新浪财经",
+    "channel": "编制观察",
+    "event": "paid-referral-scam-state-owned-enterprise",
+    "at": "2026-11-15T15:00:41+08:00"
   }
 }

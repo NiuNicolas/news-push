@@ -4,10 +4,10 @@
     "AI 信息差": 5,
     "学界前沿": 3,
     "财经新闻": 2,
-    "编制观察": 1,
+    "编制观察": 2,
     "红头一句话": 1
   },
-  "last_channel": "红头一句话",
+  "last_channel": "编制观察",
   "items": [
     {
       "channel": "AI 信息差",
@@ -80,10 +80,16 @@
       "title": "国家统计局2026年常规统计督察第10统计督察组向广电总局反馈统计督察意见 - 国家统计局",
       "key": "evt:nbs-statistical-inspection-sarft",
       "at": "2026-11-15T14:30:29+08:00"
+    },
+    {
+      "channel": "编制观察",
+      "title": "青平：“付费内推”进央国企？别让骗子收割你的求职焦虑 - 新浪财经",
+      "key": "evt:paid-referral-scam-state-owned-enterprise",
+      "at": "2026-11-15T15:00:41+08:00"
     }
   ],
   "alerts": {},
   "heartbeat_date": "2026-11-15",
   "review_date": "",
-  "last_push_at": "2026-11-15T14:30:29+08:00"
+  "last_push_at": "2026-11-15T15:00:41+08:00"
 }
