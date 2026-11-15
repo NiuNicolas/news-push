@@ -2198,5 +2198,11 @@
     "channel": "吹牛弹药",
     "event": "dram-price-fixing-case",
     "at": "2026-11-15T21:00:39+08:00"
+  },
+  "evt:hormuz-tanker-mines": {
+    "title": "Iran's navy says three tankers on fire after hitting mines in Hormuz - Reuters",
+    "channel": "军事",
+    "event": "hormuz-tanker-mines",
+    "at": "2026-11-15T21:30:33+08:00"
   }
 }
