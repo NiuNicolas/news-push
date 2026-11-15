@@ -2150,5 +2150,11 @@
     "channel": "红头一句话",
     "event": "ai-plus-transport-scenarios",
     "at": "2026-11-15T17:00:39+08:00"
+  },
+  "evt:beijing-civil-servant-exam-2026": {
+    "title": "北京市各级机关2026年度考试录用公务员公告 - 北京市人民政府门户网站",
+    "channel": "编制观察",
+    "event": "beijing-civil-servant-exam-2026",
+    "at": "2026-11-15T17:30:31+08:00"
   }
 }
