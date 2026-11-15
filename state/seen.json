@@ -2084,5 +2084,11 @@
     "channel": "AI 信息差",
     "event": "spacex-starship-flight-15-catch",
     "at": "2026-11-15T09:30:30+08:00"
+  },
+  "evt:capgemini-ai-economics-investment-snapshot": {
+    "title": "凯捷研究院:《人工智能经济学研究快照｜投资分析》 - 发现报告",
+    "channel": "学界前沿",
+    "event": "capgemini-ai-economics-investment-snapshot",
+    "at": "2026-11-15T10:00:43+08:00"
   }
 }
