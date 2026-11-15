@@ -2186,5 +2186,11 @@
     "channel": "吹牛弹药",
     "event": "alpr-warrant-appeals-court",
     "at": "2026-11-15T20:00:40+08:00"
+  },
+  "evt:trump-hold-off-iran-strikes": {
+    "title": "Trump tells advisers he may hold off on Iran attacks barring new provocations, sources say - Reuters",
+    "channel": "军事",
+    "event": "trump-hold-off-iran-strikes",
+    "at": "2026-11-15T20:30:32+08:00"
   }
 }
