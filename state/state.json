@@ -5,9 +5,9 @@
     "学界前沿": 3,
     "财经新闻": 2,
     "红头一句话": 2,
-    "编制观察": 1
+    "编制观察": 2
   },
-  "last_channel": "红头一句话",
+  "last_channel": "编制观察",
   "items": [
     {
       "channel": "AI 信息差",
@@ -80,10 +80,16 @@
       "title": "爸爸使用手册（宁波海关） - 中华人民共和国海关总署",
       "key": "evt:ningbo-customs-father-handbook",
       "at": "2026-11-16T14:30:32+08:00"
+    },
+    {
+      "channel": "编制观察",
+      "title": "闵行区2026年事业单位公开招聘高层次急需紧缺专业技术人才！ - 上海市人民政府",
+      "key": "evt:minhang-public-institution-talent-recruitment-20",
+      "at": "2026-11-16T15:00:41+08:00"
     }
   ],
   "alerts": {},
   "heartbeat_date": "2026-11-16",
   "review_date": "",
-  "last_push_at": "2026-11-16T14:30:32+08:00"
+  "last_push_at": "2026-11-16T15:00:41+08:00"
 }
