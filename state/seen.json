@@ -2240,5 +2240,11 @@
     "channel": "学界前沿",
     "event": "china-association-field-statistics-congress-xian",
     "at": "2026-11-16T08:00:48+08:00"
+  },
+  "evt:bitly-link-hijack": {
+    "title": "Old Bitly Links Are Being Hijacked",
+    "channel": "AI 信息差",
+    "event": "bitly-link-hijack",
+    "at": "2026-11-16T08:30:41+08:00"
   }
 }
