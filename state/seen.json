@@ -2252,5 +2252,11 @@
     "channel": "学界前沿",
     "event": "china-statistics-society-xi-an-2026",
     "at": "2026-11-16T09:00:41+08:00"
+  },
+  "evt:mcp-server-agent-tool-hijack": {
+    "title": "One compromised MCP server can trick an AI agent into misusing tools you already trust - VentureBeat",
+    "channel": "AI 信息差",
+    "event": "mcp-server-agent-tool-hijack",
+    "at": "2026-11-16T09:30:32+08:00"
   }
 }
