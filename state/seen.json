@@ -2282,5 +2282,11 @@
     "channel": "红头一句话",
     "event": "beijing-econ-dev-zone-open-call-projects",
     "at": "2026-11-16T12:30:32+08:00"
+  },
+  "evt:china-fx-deposit-reserve-ratio-hike-6pct": {
+    "title": "近五年首次上调！外汇存款准备金率由4%提高到6% - 湖南红网",
+    "channel": "财经新闻",
+    "event": "china-fx-deposit-reserve-ratio-hike-6pct",
+    "at": "2026-11-16T13:00:38+08:00"
   }
 }
