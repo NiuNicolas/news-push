@@ -2270,5 +2270,11 @@
     "channel": "AI 信息差",
     "event": "hn-who-is-hiring-12-year-low-ai-half-jobs",
     "at": "2026-11-16T10:30:33+08:00"
+  },
+  "evt:china-fx-deposit-reserve-ratio-hike": {
+    "title": "近五年首次上调！外汇存款准备金率由4%提高到6% - 湖南红网",
+    "channel": "财经新闻",
+    "event": "china-fx-deposit-reserve-ratio-hike",
+    "at": "2026-11-16T11:00:48+08:00"
   }
 }
