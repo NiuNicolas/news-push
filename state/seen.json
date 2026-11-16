@@ -2258,5 +2258,11 @@
     "channel": "AI 信息差",
     "event": "mcp-server-agent-tool-hijack",
     "at": "2026-11-16T09:30:32+08:00"
+  },
+  "evt:e-means-clustering-paper": {
+    "title": "e-means: outperforming k-means (in one-tenth the epochs) - arXiv",
+    "channel": "学界前沿",
+    "event": "e-means-clustering-paper",
+    "at": "2026-11-16T10:00:40+08:00"
   }
 }
