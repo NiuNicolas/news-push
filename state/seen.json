@@ -2294,5 +2294,11 @@
     "channel": "编制观察",
     "event": "sichuan-scenic-area-cleaner-exam",
     "at": "2026-11-16T14:00:48+08:00"
+  },
+  "evt:ningbo-customs-father-handbook": {
+    "title": "爸爸使用手册（宁波海关） - 中华人民共和国海关总署",
+    "channel": "红头一句话",
+    "event": "ningbo-customs-father-handbook",
+    "at": "2026-11-16T14:30:32+08:00"
   }
 }

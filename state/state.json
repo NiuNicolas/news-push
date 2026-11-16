@@ -4,10 +4,10 @@
     "AI 信息差": 4,
     "学界前沿": 3,
     "财经新闻": 2,
-    "红头一句话": 1,
+    "红头一句话": 2,
     "编制观察": 1
   },
-  "last_channel": "编制观察",
+  "last_channel": "红头一句话",
   "items": [
     {
       "channel": "AI 信息差",
@@ -74,10 +74,16 @@
       "title": "四川一景区招保洁需笔试和面试，体检“参照公务员录用特殊标准”，招聘方回应 - Sohu",
       "key": "evt:sichuan-scenic-area-cleaner-exam",
       "at": "2026-11-16T14:00:48+08:00"
+    },
+    {
+      "channel": "红头一句话",
+      "title": "爸爸使用手册（宁波海关） - 中华人民共和国海关总署",
+      "key": "evt:ningbo-customs-father-handbook",
+      "at": "2026-11-16T14:30:32+08:00"
     }
   ],
   "alerts": {},
   "heartbeat_date": "2026-11-16",
   "review_date": "",
-  "last_push_at": "2026-11-16T14:00:48+08:00"
+  "last_push_at": "2026-11-16T14:30:32+08:00"
 }
