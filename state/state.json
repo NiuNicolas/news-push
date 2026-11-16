@@ -4,9 +4,10 @@
     "AI 信息差": 4,
     "学界前沿": 3,
     "财经新闻": 2,
-    "红头一句话": 1
+    "红头一句话": 1,
+    "编制观察": 1
   },
-  "last_channel": "财经新闻",
+  "last_channel": "编制观察",
   "items": [
     {
       "channel": "AI 信息差",
@@ -67,10 +68,16 @@
       "title": "近五年首次上调！外汇存款准备金率由4%提高到6% - 湖南红网",
       "key": "evt:china-fx-deposit-reserve-ratio-hike-6pct",
       "at": "2026-11-16T13:00:38+08:00"
+    },
+    {
+      "channel": "编制观察",
+      "title": "四川一景区招保洁需笔试和面试，体检“参照公务员录用特殊标准”，招聘方回应 - Sohu",
+      "key": "evt:sichuan-scenic-area-cleaner-exam",
+      "at": "2026-11-16T14:00:48+08:00"
     }
   ],
   "alerts": {},
   "heartbeat_date": "2026-11-16",
   "review_date": "",
-  "last_push_at": "2026-11-16T13:00:38+08:00"
+  "last_push_at": "2026-11-16T14:00:48+08:00"
 }

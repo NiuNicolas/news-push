@@ -2288,5 +2288,11 @@
     "channel": "财经新闻",
     "event": "china-fx-deposit-reserve-ratio-hike-6pct",
     "at": "2026-11-16T13:00:38+08:00"
+  },
+  "evt:sichuan-scenic-area-cleaner-exam": {
+    "title": "四川一景区招保洁需笔试和面试，体检“参照公务员录用特殊标准”，招聘方回应 - Sohu",
+    "channel": "编制观察",
+    "event": "sichuan-scenic-area-cleaner-exam",
+    "at": "2026-11-16T14:00:48+08:00"
   }
 }
