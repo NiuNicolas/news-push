@@ -2264,5 +2264,11 @@
     "channel": "学界前沿",
     "event": "e-means-clustering-paper",
     "at": "2026-11-16T10:00:40+08:00"
+  },
+  "evt:hn-who-is-hiring-12-year-low-ai-half-jobs": {
+    "title": "\"Who is Hiring?\" postings stuck near 12-year lows as AI reaches half of all jobs",
+    "channel": "AI 信息差",
+    "event": "hn-who-is-hiring-12-year-low-ai-half-jobs",
+    "at": "2026-11-16T10:30:33+08:00"
   }
 }

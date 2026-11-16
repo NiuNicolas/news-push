@@ -1,10 +1,10 @@
 {
   "date": "2026-11-16",
   "counts": {
-    "AI 信息差": 3,
+    "AI 信息差": 4,
     "学界前沿": 3
   },
-  "last_channel": "学界前沿",
+  "last_channel": "AI 信息差",
   "items": [
     {
       "channel": "AI 信息差",
@@ -41,10 +41,16 @@
       "title": "e-means: outperforming k-means (in one-tenth the epochs) - arXiv",
       "key": "evt:e-means-clustering-paper",
       "at": "2026-11-16T10:00:40+08:00"
+    },
+    {
+      "channel": "AI 信息差",
+      "title": "\"Who is Hiring?\" postings stuck near 12-year lows as AI reaches half of all jobs",
+      "key": "evt:hn-who-is-hiring-12-year-low-ai-half-jobs",
+      "at": "2026-11-16T10:30:33+08:00"
     }
   ],
   "alerts": {},
   "heartbeat_date": "2026-11-16",
   "review_date": "",
-  "last_push_at": "2026-11-16T10:00:40+08:00"
+  "last_push_at": "2026-11-16T10:30:33+08:00"
 }
