@@ -2276,5 +2276,11 @@
     "channel": "财经新闻",
     "event": "china-fx-deposit-reserve-ratio-hike",
     "at": "2026-11-16T11:00:48+08:00"
+  },
+  "evt:beijing-econ-dev-zone-open-call-projects": {
+    "title": "北京经济技术开发区科技和产业促进局关于发布北京经济技术开发区2026年度第三批“揭榜挂帅”项目榜单的通知 - 北京市人民政府门户网站",
+    "channel": "红头一句话",
+    "event": "beijing-econ-dev-zone-open-call-projects",
+    "at": "2026-11-16T12:30:32+08:00"
   }
 }
