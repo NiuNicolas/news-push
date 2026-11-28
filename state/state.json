@@ -1,11 +1,11 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "counts": {},
   "last_channel": "",
   "items": [],
   "alerts": {
-    "llm-fail": "2026-11-28"
+    "llm-fail": "2026-11-29"
   },
-  "heartbeat_date": "2026-11-28",
+  "heartbeat_date": "2026-11-29",
   "review_date": ""
 }
