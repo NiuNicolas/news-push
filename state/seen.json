@@ -2378,5 +2378,11 @@
     "channel": "军事",
     "event": "china-space-weapon-test",
     "at": "2026-12-05T19:30:32+08:00"
+  },
+  "evt:california-ai-human-support-requirement": {
+    "title": "California to require businesses to provide customers with human support",
+    "channel": "吹牛弹药",
+    "event": "california-ai-human-support-requirement",
+    "at": "2026-12-05T20:00:40+08:00"
   }
 }
