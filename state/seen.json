@@ -2402,5 +2402,11 @@
     "channel": "军事",
     "event": "china-airshow-2026-robot-soldiers",
     "at": "2026-12-05T21:30:29+08:00"
+  },
+  "evt:jensen-huang-senate-hearing": {
+    "title": "The biggest revelations of Jensen Huang's week in Washington",
+    "channel": "吹牛弹药",
+    "event": "jensen-huang-senate-hearing",
+    "at": "2026-12-05T22:00:39+08:00"
   }
 }
