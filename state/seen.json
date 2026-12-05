@@ -2366,5 +2366,11 @@
     "channel": "军事",
     "event": "us-dod-china-space-weapon-satellite-test",
     "at": "2026-12-05T18:30:31+08:00"
+  },
+  "evt:anthropic-investor-ai-extinction-warning": {
+    "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+    "channel": "吹牛弹药",
+    "event": "anthropic-investor-ai-extinction-warning",
+    "at": "2026-12-05T19:00:42+08:00"
   }
 }
