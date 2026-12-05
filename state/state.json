@@ -3,9 +3,9 @@
   "counts": {
     "财经新闻": 1,
     "编制观察": 3,
-    "红头一句话": 2
+    "红头一句话": 3
   },
-  "last_channel": "编制观察",
+  "last_channel": "红头一句话",
   "items": [
     {
       "channel": "财经新闻",
@@ -42,6 +42,12 @@
       "title": "报名进行中！教育部直属事业单位公开招聘100人_信息提示_首都之窗 - 北京市人民政府门户网站",
       "key": "evt:moe-ministry-public-institution-recruitment-100",
       "at": "2026-12-05T16:30:32+08:00"
+    },
+    {
+      "channel": "红头一句话",
+      "title": "受权发布丨中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见 - 新华网",
+      "key": "evt:basic-education-high-quality-development-opinion",
+      "at": "2026-12-05T17:00:38+08:00"
     }
   ],
   "alerts": {
@@ -49,5 +55,5 @@
   },
   "heartbeat_date": "2026-12-05",
   "review_date": "",
-  "last_push_at": "2026-12-05T16:30:32+08:00"
+  "last_push_at": "2026-12-05T17:00:38+08:00"
 }

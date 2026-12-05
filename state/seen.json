@@ -2342,5 +2342,11 @@
     "channel": "编制观察",
     "event": "moe-ministry-public-institution-recruitment-100",
     "at": "2026-12-05T16:30:32+08:00"
+  },
+  "evt:basic-education-high-quality-development-opinion": {
+    "title": "受权发布丨中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见 - 新华网",
+    "channel": "红头一句话",
+    "event": "basic-education-high-quality-development-opinion",
+    "at": "2026-12-05T17:00:38+08:00"
   }
 }
