@@ -2390,5 +2390,11 @@
     "channel": "军事",
     "event": "zhuhai-airshow-2026-stealth-jets-robot-soldiers",
     "at": "2026-12-05T20:30:32+08:00"
+  },
+  "evt:second-hand-router-tailscale-backdoor": {
+    "title": "My second-hand 5G router came with a Tailscale backdoor named after me",
+    "channel": "吹牛弹药",
+    "event": "second-hand-router-tailscale-backdoor",
+    "at": "2026-12-05T21:00:40+08:00"
   }
 }
