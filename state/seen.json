@@ -2306,5 +2306,11 @@
     "channel": "编制观察",
     "event": "minhang-public-institution-talent-recruitment-20",
     "at": "2026-11-16T15:00:41+08:00"
+  },
+  "evt:poland-central-bank-gold-reserve-1000t": {
+    "title": "波兰央行再放购金信号！提出2027年底黄金储备达到1000吨 - 财联社",
+    "channel": "财经新闻",
+    "event": "poland-central-bank-gold-reserve-1000t",
+    "at": "2026-12-05T13:30:33+08:00"
   }
 }

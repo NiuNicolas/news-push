@@ -1,11 +1,21 @@
 {
   "date": "2026-12-05",
-  "counts": {},
-  "last_channel": "",
-  "items": [],
+  "counts": {
+    "财经新闻": 1
+  },
+  "last_channel": "财经新闻",
+  "items": [
+    {
+      "channel": "财经新闻",
+      "title": "波兰央行再放购金信号！提出2027年底黄金储备达到1000吨 - 财联社",
+      "key": "evt:poland-central-bank-gold-reserve-1000t",
+      "at": "2026-12-05T13:30:33+08:00"
+    }
+  ],
   "alerts": {
     "llm-fail": "2026-12-05"
   },
   "heartbeat_date": "2026-12-05",
-  "review_date": ""
+  "review_date": "",
+  "last_push_at": "2026-12-05T13:30:33+08:00"
 }
