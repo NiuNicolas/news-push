@@ -2384,5 +2384,11 @@
     "channel": "吹牛弹药",
     "event": "california-ai-human-support-requirement",
     "at": "2026-12-05T20:00:40+08:00"
+  },
+  "evt:zhuhai-airshow-2026-stealth-jets-robot-soldiers": {
+    "title": "China to showcase stealth jets, robot soldiers at its biggest air show - Reuters",
+    "channel": "军事",
+    "event": "zhuhai-airshow-2026-stealth-jets-robot-soldiers",
+    "at": "2026-12-05T20:30:32+08:00"
   }
 }

@@ -5,9 +5,9 @@
     "编制观察": 4,
     "红头一句话": 3,
     "吹牛弹药": 3,
-    "军事": 2
+    "军事": 3
   },
-  "last_channel": "吹牛弹药",
+  "last_channel": "军事",
   "items": [
     {
       "channel": "财经新闻",
@@ -86,6 +86,12 @@
       "title": "California to require businesses to provide customers with human support",
       "key": "evt:california-ai-human-support-requirement",
       "at": "2026-12-05T20:00:40+08:00"
+    },
+    {
+      "channel": "军事",
+      "title": "China to showcase stealth jets, robot soldiers at its biggest air show - Reuters",
+      "key": "evt:zhuhai-airshow-2026-stealth-jets-robot-soldiers",
+      "at": "2026-12-05T20:30:32+08:00"
     }
   ],
   "alerts": {
@@ -93,5 +99,5 @@
   },
   "heartbeat_date": "2026-12-05",
   "review_date": "",
-  "last_push_at": "2026-12-05T20:00:40+08:00"
+  "last_push_at": "2026-12-05T20:30:32+08:00"
 }
