@@ -2354,5 +2354,11 @@
     "channel": "编制观察",
     "event": "ministry-of-education-affiliated-public-institut",
     "at": "2026-12-05T17:30:40+08:00"
+  },
+  "evt:openai-four-dimensional-poincare-conjecture": {
+    "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+    "channel": "吹牛弹药",
+    "event": "openai-four-dimensional-poincare-conjecture",
+    "at": "2026-12-05T18:00:37+08:00"
   }
 }
