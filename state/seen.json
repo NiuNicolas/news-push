@@ -2360,5 +2360,11 @@
     "channel": "吹牛弹药",
     "event": "openai-four-dimensional-poincare-conjecture",
     "at": "2026-12-05T18:00:37+08:00"
+  },
+  "evt:us-dod-china-space-weapon-satellite-test": {
+    "title": "美国国防部称中国测试新型太空武器，可击中卫星 - BBC",
+    "channel": "军事",
+    "event": "us-dod-china-space-weapon-satellite-test",
+    "at": "2026-12-05T18:30:31+08:00"
   }
 }
