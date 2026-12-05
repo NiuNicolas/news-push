@@ -1,19 +1,26 @@
 {
   "date": "2026-12-06",
   "counts": {
-    "AI 信息差": 1
+    "AI 信息差": 1,
+    "学界前沿": 1
   },
-  "last_channel": "AI 信息差",
+  "last_channel": "学界前沿",
   "items": [
     {
       "channel": "AI 信息差",
       "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
       "key": "evt:openai-anthropic-cryptography-vulnerabilities",
       "at": "2026-12-06T07:00:40+08:00"
+    },
+    {
+      "channel": "学界前沿",
+      "title": "Freehand : The Bitter Lesson Comes to Agent Harnesses - arXiv",
+      "key": "evt:freehand-bitter-lesson-agent-harness",
+      "at": "2026-12-06T07:30:34+08:00"
     }
   ],
   "alerts": {},
   "heartbeat_date": "2026-12-06",
   "review_date": "",
-  "last_push_at": "2026-12-06T07:00:40+08:00"
+  "last_push_at": "2026-12-06T07:30:34+08:00"
 }

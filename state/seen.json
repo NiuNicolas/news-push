@@ -2420,5 +2420,11 @@
     "channel": "AI 信息差",
     "event": "openai-anthropic-cryptography-vulnerabilities",
     "at": "2026-12-06T07:00:40+08:00"
+  },
+  "evt:freehand-bitter-lesson-agent-harness": {
+    "title": "Freehand : The Bitter Lesson Comes to Agent Harnesses - arXiv",
+    "channel": "学界前沿",
+    "event": "freehand-bitter-lesson-agent-harness",
+    "at": "2026-12-06T07:30:34+08:00"
   }
 }
