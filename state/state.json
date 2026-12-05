@@ -2,9 +2,10 @@
   "date": "2026-12-05",
   "counts": {
     "财经新闻": 1,
-    "编制观察": 1
+    "编制观察": 1,
+    "红头一句话": 1
   },
-  "last_channel": "编制观察",
+  "last_channel": "红头一句话",
   "items": [
     {
       "channel": "财经新闻",
@@ -17,6 +18,12 @@
       "title": "报名进行中！教育部直属事业单位公开招聘100人_信息提示_首都之窗 - 北京市人民政府门户网站",
       "key": "evt:beijing-education-ministry-institutions-recruit-",
       "at": "2026-12-05T14:30:33+08:00"
+    },
+    {
+      "channel": "红头一句话",
+      "title": "商务部 海关总署公告2026年第63号 公布对部分腿式机器人相关物项实施出口管制的决定 - 中华人民共和国商务部",
+      "key": "evt:china-legged-robot-export-control",
+      "at": "2026-12-05T15:00:47+08:00"
     }
   ],
   "alerts": {
@@ -24,5 +31,5 @@
   },
   "heartbeat_date": "2026-12-05",
   "review_date": "",
-  "last_push_at": "2026-12-05T14:30:33+08:00"
+  "last_push_at": "2026-12-05T15:00:47+08:00"
 }

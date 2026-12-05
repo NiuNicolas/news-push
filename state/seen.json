@@ -2318,5 +2318,11 @@
     "channel": "编制观察",
     "event": "beijing-education-ministry-institutions-recruit-",
     "at": "2026-12-05T14:30:33+08:00"
+  },
+  "evt:china-legged-robot-export-control": {
+    "title": "商务部 海关总署公告2026年第63号 公布对部分腿式机器人相关物项实施出口管制的决定 - 中华人民共和国商务部",
+    "channel": "红头一句话",
+    "event": "china-legged-robot-export-control",
+    "at": "2026-12-05T15:00:47+08:00"
   }
 }
