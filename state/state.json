@@ -4,10 +4,10 @@
     "AI 信息差": 4,
     "学界前沿": 3,
     "财经新闻": 3,
-    "红头一句话": 4,
+    "红头一句话": 5,
     "编制观察": 3
   },
-  "last_channel": "编制观察",
+  "last_channel": "红头一句话",
   "items": [
     {
       "channel": "AI 信息差",
@@ -110,10 +110,16 @@
       "title": "共211名！福建多家国企、事业单位正在招聘 - 福州新闻网",
       "key": "evt:fujian-public-institution-soe-recruitment-211",
       "at": "2026-12-06T16:30:32+08:00"
+    },
+    {
+      "channel": "红头一句话",
+      "title": "国务院国资委召开中央企业专业化整合推进会 - 国务院国有资产监督管理委员会",
+      "key": "evt:sasac-central-soe-specialization-integration",
+      "at": "2026-12-06T17:00:47+08:00"
     }
   ],
   "alerts": {},
   "heartbeat_date": "2026-12-06",
   "review_date": "",
-  "last_push_at": "2026-12-06T16:30:32+08:00"
+  "last_push_at": "2026-12-06T17:00:47+08:00"
 }
