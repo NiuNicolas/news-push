@@ -4,9 +4,10 @@
     "AI 信息差": 4,
     "学界前沿": 3,
     "财经新闻": 3,
-    "红头一句话": 2
+    "红头一句话": 2,
+    "编制观察": 1
   },
-  "last_channel": "财经新闻",
+  "last_channel": "编制观察",
   "items": [
     {
       "channel": "AI 信息差",
@@ -79,10 +80,16 @@
       "title": "潘功胜：人工智能正成为央行关注的重要宏观变量 - 央视网",
       "key": "evt:pboc-ai-macro-variable",
       "at": "2026-12-06T13:00:36+08:00"
+    },
+    {
+      "channel": "编制观察",
+      "title": "报名进行中！教育部直属事业单位公开招聘100人 - 京报网",
+      "key": "evt:moedu-public-institution-hiring-100",
+      "at": "2026-12-06T14:30:31+08:00"
     }
   ],
   "alerts": {},
   "heartbeat_date": "2026-12-06",
   "review_date": "",
-  "last_push_at": "2026-12-06T13:00:36+08:00"
+  "last_push_at": "2026-12-06T14:30:31+08:00"
 }
