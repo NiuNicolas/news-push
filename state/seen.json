@@ -2492,5 +2492,11 @@
     "channel": "编制观察",
     "event": "moedu-public-institution-hiring-100",
     "at": "2026-12-06T14:30:31+08:00"
+  },
+  "evt:china-stock-stabilize-expectation": {
+    "title": "稳股市先稳预期 政策两次部署之间还缺什么 - 同花顺财经",
+    "channel": "红头一句话",
+    "event": "china-stock-stabilize-expectation",
+    "at": "2026-12-06T15:00:44+08:00"
   }
 }

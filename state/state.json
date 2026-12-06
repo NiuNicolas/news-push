@@ -4,10 +4,10 @@
     "AI 信息差": 4,
     "学界前沿": 3,
     "财经新闻": 3,
-    "红头一句话": 2,
+    "红头一句话": 3,
     "编制观察": 1
   },
-  "last_channel": "编制观察",
+  "last_channel": "红头一句话",
   "items": [
     {
       "channel": "AI 信息差",
@@ -86,10 +86,16 @@
       "title": "报名进行中！教育部直属事业单位公开招聘100人 - 京报网",
       "key": "evt:moedu-public-institution-hiring-100",
       "at": "2026-12-06T14:30:31+08:00"
+    },
+    {
+      "channel": "红头一句话",
+      "title": "稳股市先稳预期 政策两次部署之间还缺什么 - 同花顺财经",
+      "key": "evt:china-stock-stabilize-expectation",
+      "at": "2026-12-06T15:00:44+08:00"
     }
   ],
   "alerts": {},
   "heartbeat_date": "2026-12-06",
   "review_date": "",
-  "last_push_at": "2026-12-06T14:30:31+08:00"
+  "last_push_at": "2026-12-06T15:00:44+08:00"
 }
