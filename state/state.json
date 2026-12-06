@@ -5,9 +5,10 @@
     "学界前沿": 3,
     "财经新闻": 3,
     "红头一句话": 5,
-    "编制观察": 3
+    "编制观察": 3,
+    "吹牛弹药": 1
   },
-  "last_channel": "AI 信息差",
+  "last_channel": "吹牛弹药",
   "items": [
     {
       "channel": "AI 信息差",
@@ -122,10 +123,16 @@
       "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
       "key": "evt:mai-transcribe-2-5",
       "at": "2026-12-06T17:30:36+08:00"
+    },
+    {
+      "channel": "吹牛弹药",
+      "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+      "key": "evt:plato-key-llm-representation-rotation",
+      "at": "2026-12-06T18:00:43+08:00"
     }
   ],
   "alerts": {},
   "heartbeat_date": "2026-12-06",
   "review_date": "",
-  "last_push_at": "2026-12-06T17:30:36+08:00"
+  "last_push_at": "2026-12-06T18:00:43+08:00"
 }

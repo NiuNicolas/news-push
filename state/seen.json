@@ -2528,5 +2528,11 @@
     "channel": "AI 信息差",
     "event": "mai-transcribe-2-5",
     "at": "2026-12-06T17:30:36+08:00"
+  },
+  "evt:plato-key-llm-representation-rotation": {
+    "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+    "channel": "吹牛弹药",
+    "event": "plato-key-llm-representation-rotation",
+    "at": "2026-12-06T18:00:43+08:00"
   }
 }
