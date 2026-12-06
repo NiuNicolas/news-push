@@ -2534,5 +2534,11 @@
     "channel": "吹牛弹药",
     "event": "plato-key-llm-representation-rotation",
     "at": "2026-12-06T18:00:43+08:00"
+  },
+  "evt:zhuhai-airshow-sea-equipment-zone": {
+    "title": "珠海航展首设海上装备区 湖北舰踏浪而来 - 湖北省人民政府",
+    "channel": "军事",
+    "event": "zhuhai-airshow-sea-equipment-zone",
+    "at": "2026-12-06T18:30:31+08:00"
   }
 }
