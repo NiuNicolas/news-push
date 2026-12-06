@@ -2,9 +2,9 @@
   "date": "2026-12-06",
   "counts": {
     "AI 信息差": 2,
-    "学界前沿": 1
+    "学界前沿": 2
   },
-  "last_channel": "AI 信息差",
+  "last_channel": "学界前沿",
   "items": [
     {
       "channel": "AI 信息差",
@@ -23,10 +23,16 @@
       "title": "Amazon watched AI agent complete a 94-action intrusion attempt in 12.7 minutes - The Register",
       "key": "evt:ai-agent-intrusion-attempt",
       "at": "2026-12-06T08:00:49+08:00"
+    },
+    {
+      "channel": "学界前沿",
+      "title": "AI Agents Enable Mass Profiling - arXiv",
+      "key": "evt:ai-agents-mass-profiling",
+      "at": "2026-12-06T08:30:30+08:00"
     }
   ],
   "alerts": {},
   "heartbeat_date": "2026-12-06",
   "review_date": "",
-  "last_push_at": "2026-12-06T08:00:49+08:00"
+  "last_push_at": "2026-12-06T08:30:30+08:00"
 }

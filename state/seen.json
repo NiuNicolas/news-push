@@ -2432,5 +2432,11 @@
     "channel": "AI 信息差",
     "event": "ai-agent-intrusion-attempt",
     "at": "2026-12-06T08:00:49+08:00"
+  },
+  "evt:ai-agents-mass-profiling": {
+    "title": "AI Agents Enable Mass Profiling - arXiv",
+    "channel": "学界前沿",
+    "event": "ai-agents-mass-profiling",
+    "at": "2026-12-06T08:30:30+08:00"
   }
 }
