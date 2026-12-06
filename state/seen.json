@@ -2570,5 +2570,11 @@
     "channel": "吹牛弹药",
     "event": "openai-anthropic-crypto-weakness-nsa",
     "at": "2026-12-06T21:00:44+08:00"
+  },
+  "evt:china-space-weapon-test-us-admiral": {
+    "title": "China's 'brazen' weapon test lifts veil on space warfare, US admiral says - Reuters",
+    "channel": "军事",
+    "event": "china-space-weapon-test-us-admiral",
+    "at": "2026-12-06T21:30:38+08:00"
   }
 }
