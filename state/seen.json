@@ -2546,5 +2546,11 @@
     "channel": "吹牛弹药",
     "event": "intel-hyper-threading-flaw",
     "at": "2026-12-06T19:00:39+08:00"
+  },
+  "evt:hegseth-japan-defense-spending": {
+    "title": "赫格塞斯促日本增加国防开支 承担更多区域防务责任 - 联合早报",
+    "channel": "军事",
+    "event": "hegseth-japan-defense-spending",
+    "at": "2026-12-06T19:30:32+08:00"
   }
 }
