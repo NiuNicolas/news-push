@@ -2582,5 +2582,11 @@
     "channel": "吹牛弹药",
     "event": "openai-anthropic-nsa-encryption-warning",
     "at": "2026-12-06T22:00:36+08:00"
+  },
+  "evt:airshow-china-2026-aeroengine": {
+    "title": "中国航发将携跨代装备亮相第十六届中国航展 - 中国民航网",
+    "channel": "军事",
+    "event": "airshow-china-2026-aeroengine",
+    "at": "2026-12-06T22:30:38+08:00"
   }
 }
