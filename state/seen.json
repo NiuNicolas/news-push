@@ -2540,5 +2540,11 @@
     "channel": "军事",
     "event": "zhuhai-airshow-sea-equipment-zone",
     "at": "2026-12-06T18:30:31+08:00"
+  },
+  "evt:intel-hyper-threading-flaw": {
+    "title": "Intel confirms Hyper-Threading flaw in several CPUs",
+    "channel": "吹牛弹药",
+    "event": "intel-hyper-threading-flaw",
+    "at": "2026-12-06T19:00:39+08:00"
   }
 }
