@@ -2438,5 +2438,11 @@
     "channel": "学界前沿",
     "event": "ai-agents-mass-profiling",
     "at": "2026-12-06T08:30:30+08:00"
+  },
+  "evt:silent-instruction-overrides-15-models": {
+    "title": "\"I Know Better Than You\": Evaluating Silent Instruction Overrides – 15 Models",
+    "channel": "AI 信息差",
+    "event": "silent-instruction-overrides-15-models",
+    "at": "2026-12-06T09:00:37+08:00"
   }
 }
