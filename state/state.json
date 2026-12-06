@@ -3,9 +3,10 @@
   "counts": {
     "AI 信息差": 4,
     "学界前沿": 3,
-    "财经新闻": 1
+    "财经新闻": 1,
+    "红头一句话": 1
   },
-  "last_channel": "财经新闻",
+  "last_channel": "红头一句话",
   "items": [
     {
       "channel": "AI 信息差",
@@ -54,10 +55,16 @@
       "title": "多家地方性中小银行宣布下调存款利率 覆盖短、中、长期多个期限，最高下降20个基点 - 财新",
       "key": "evt:small-banks-deposit-rate-cut",
       "at": "2026-12-06T11:00:40+08:00"
+    },
+    {
+      "channel": "红头一句话",
+      "title": "武汉升级算力券政策 年度补贴总额提至1亿元 - 新浪网",
+      "key": "evt:wuhan-computing-voucher-100m",
+      "at": "2026-12-06T11:30:29+08:00"
     }
   ],
   "alerts": {},
   "heartbeat_date": "2026-12-06",
   "review_date": "",
-  "last_push_at": "2026-12-06T11:00:40+08:00"
+  "last_push_at": "2026-12-06T11:30:29+08:00"
 }
