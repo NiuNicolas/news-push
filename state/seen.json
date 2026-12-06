@@ -2444,5 +2444,11 @@
     "channel": "AI 信息差",
     "event": "silent-instruction-overrides-15-models",
     "at": "2026-12-06T09:00:37+08:00"
+  },
+  "evt:freehand-bitter-lesson-agent-harnesses": {
+    "title": "Freehand : The Bitter Lesson Comes to Agent Harnesses - arXiv",
+    "channel": "学界前沿",
+    "event": "freehand-bitter-lesson-agent-harnesses",
+    "at": "2026-12-06T10:00:44+08:00"
   }
 }

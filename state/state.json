@@ -2,9 +2,9 @@
   "date": "2026-12-06",
   "counts": {
     "AI 信息差": 3,
-    "学界前沿": 2
+    "学界前沿": 3
   },
-  "last_channel": "AI 信息差",
+  "last_channel": "学界前沿",
   "items": [
     {
       "channel": "AI 信息差",
@@ -35,10 +35,16 @@
       "title": "\"I Know Better Than You\": Evaluating Silent Instruction Overrides – 15 Models",
       "key": "evt:silent-instruction-overrides-15-models",
       "at": "2026-12-06T09:00:37+08:00"
+    },
+    {
+      "channel": "学界前沿",
+      "title": "Freehand : The Bitter Lesson Comes to Agent Harnesses - arXiv",
+      "key": "evt:freehand-bitter-lesson-agent-harnesses",
+      "at": "2026-12-06T10:00:44+08:00"
     }
   ],
   "alerts": {},
   "heartbeat_date": "2026-12-06",
   "review_date": "",
-  "last_push_at": "2026-12-06T09:00:37+08:00"
+  "last_push_at": "2026-12-06T10:00:44+08:00"
 }
