@@ -2450,5 +2450,11 @@
     "channel": "学界前沿",
     "event": "freehand-bitter-lesson-agent-harnesses",
     "at": "2026-12-06T10:00:44+08:00"
+  },
+  "evt:bitter-lesson-agent-memory": {
+    "title": "The bitter lesson for agent memory",
+    "channel": "AI 信息差",
+    "event": "bitter-lesson-agent-memory",
+    "at": "2026-12-06T10:30:36+08:00"
   }
 }
