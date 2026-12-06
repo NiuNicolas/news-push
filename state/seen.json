@@ -2600,5 +2600,11 @@
     "channel": "微博在吵什么",
     "event": "tesla-fsd-hands-off-viral",
     "at": "2026-12-06T23:30:34+08:00"
+  },
+  "evt:anthropic-honeytokens-ai-agents": {
+    "title": "Containing AI agents with honeytokens - Anthropic",
+    "channel": "AI 信息差",
+    "event": "anthropic-honeytokens-ai-agents",
+    "at": "2026-12-07T07:00:35+08:00"
   }
 }
