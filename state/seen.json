@@ -2588,5 +2588,11 @@
     "channel": "军事",
     "event": "airshow-china-2026-aeroengine",
     "at": "2026-12-06T22:30:38+08:00"
+  },
+  "evt:nsa-big-tech-ai-encryption-threat": {
+    "title": "NSA and Big Tech sound alarm over AI threat to encryption - Reuters",
+    "channel": "隔岸观火",
+    "event": "nsa-big-tech-ai-encryption-threat",
+    "at": "2026-12-06T23:00:38+08:00"
   }
 }
