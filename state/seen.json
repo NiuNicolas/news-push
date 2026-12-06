@@ -2606,5 +2606,11 @@
     "channel": "AI 信息差",
     "event": "anthropic-honeytokens-ai-agents",
     "at": "2026-12-07T07:00:35+08:00"
+  },
+  "evt:freehand-agent-harness-bitter-lesson": {
+    "title": "Freehand : The Bitter Lesson Comes to Agent Harnesses - arXiv",
+    "channel": "学界前沿",
+    "event": "freehand-agent-harness-bitter-lesson",
+    "at": "2026-12-07T07:30:29+08:00"
   }
 }
