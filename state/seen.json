@@ -2474,5 +2474,11 @@
     "channel": "财经新闻",
     "event": "pboc-ai-finance-application",
     "at": "2026-12-06T12:00:37+08:00"
+  },
+  "evt:sme-little-giants-19000": {
+    "title": "我国专精特新“小巨人”企业超1.9万家 科技和创新型中小企业超60万家 - 北京市人民政府门户网站",
+    "channel": "红头一句话",
+    "event": "sme-little-giants-19000",
+    "at": "2026-12-06T12:30:29+08:00"
   }
 }
