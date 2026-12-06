@@ -2522,5 +2522,11 @@
     "channel": "红头一句话",
     "event": "sasac-central-soe-specialization-integration",
     "at": "2026-12-06T17:00:47+08:00"
+  },
+  "evt:mai-transcribe-2-5": {
+    "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+    "channel": "AI 信息差",
+    "event": "mai-transcribe-2-5",
+    "at": "2026-12-06T17:30:36+08:00"
   }
 }
