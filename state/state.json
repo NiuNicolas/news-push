@@ -8,9 +8,10 @@
     "编制观察": 3,
     "吹牛弹药": 5,
     "军事": 5,
-    "隔岸观火": 1
+    "隔岸观火": 1,
+    "微博在吵什么": 1
   },
-  "last_channel": "隔岸观火",
+  "last_channel": "微博在吵什么",
   "items": [
     {
       "channel": "AI 信息差",
@@ -191,10 +192,16 @@
       "title": "NSA and Big Tech sound alarm over AI threat to encryption - Reuters",
       "key": "evt:nsa-big-tech-ai-encryption-threat",
       "at": "2026-12-06T23:00:38+08:00"
+    },
+    {
+      "channel": "微博在吵什么",
+      "title": "特斯拉FSD翻车视频冲上热搜！律师：车主脱手脱眼实测本身就违法 - 驱动之家",
+      "key": "evt:tesla-fsd-hands-off-viral",
+      "at": "2026-12-06T23:30:34+08:00"
     }
   ],
   "alerts": {},
   "heartbeat_date": "2026-12-06",
   "review_date": "2026-12-06",
-  "last_push_at": "2026-12-06T23:00:38+08:00"
+  "last_push_at": "2026-12-06T23:30:34+08:00"
 }
