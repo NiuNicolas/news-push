@@ -2498,5 +2498,11 @@
     "channel": "红头一句话",
     "event": "china-stock-stabilize-expectation",
     "at": "2026-12-06T15:00:44+08:00"
+  },
+  "evt:ministry-of-education-public-institutions-recrui": {
+    "title": "报名进行中！教育部直属事业单位公开招聘100人 - 京报网",
+    "channel": "编制观察",
+    "event": "ministry-of-education-public-institutions-recrui",
+    "at": "2026-12-06T15:30:32+08:00"
   }
 }
