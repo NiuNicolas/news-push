@@ -2480,5 +2480,11 @@
     "channel": "红头一句话",
     "event": "sme-little-giants-19000",
     "at": "2026-12-06T12:30:29+08:00"
+  },
+  "evt:pboc-ai-macro-variable": {
+    "title": "潘功胜：人工智能正成为央行关注的重要宏观变量 - 央视网",
+    "channel": "财经新闻",
+    "event": "pboc-ai-macro-variable",
+    "at": "2026-12-06T13:00:36+08:00"
   }
 }
