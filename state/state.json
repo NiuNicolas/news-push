@@ -4,10 +4,10 @@
     "AI 信息差": 4,
     "学界前沿": 2,
     "财经新闻": 3,
-    "红头一句话": 2,
+    "红头一句话": 3,
     "编制观察": 1
   },
-  "last_channel": "编制观察",
+  "last_channel": "红头一句话",
   "items": [
     {
       "channel": "AI 信息差",
@@ -80,10 +80,16 @@
       "title": "北京市体育局所属事业单位2026年下半年公开招聘工作人员 - 北京市人民政府门户网站",
       "key": "evt:beijing-sports-bureau-public-institution-recruit",
       "at": "2026-12-07T14:00:44+08:00"
+    },
+    {
+      "channel": "红头一句话",
+      "title": "关于《大兴区关于促进机器人产业创新发展的若干措施（征求意见稿）》公开征求意见的公告_区级征集信息_首都之窗 - 北京市人民政府门户网站",
+      "key": "evt:daxing-robot-industry-measures",
+      "at": "2026-12-07T14:30:39+08:00"
     }
   ],
   "alerts": {},
   "heartbeat_date": "2026-12-07",
   "review_date": "",
-  "last_push_at": "2026-12-07T14:00:44+08:00"
+  "last_push_at": "2026-12-07T14:30:39+08:00"
 }
