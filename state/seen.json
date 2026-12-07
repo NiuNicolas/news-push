@@ -2684,5 +2684,11 @@
     "channel": "编制观察",
     "event": "mo-direct-affiliated-institutions-recruitment-10",
     "at": "2026-12-07T15:30:30+08:00"
+  },
+  "evt:arr-stands-for-fraud": {
+    "title": "\"ARR\" Stands for \"Fraud\"",
+    "channel": "AI 信息差",
+    "event": "arr-stands-for-fraud",
+    "at": "2026-12-07T16:00:45+08:00"
   }
 }
