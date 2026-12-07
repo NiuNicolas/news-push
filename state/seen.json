@@ -2618,5 +2618,11 @@
     "channel": "AI 信息差",
     "event": "opus-5-5-enterprise-prompt-instruction-drift",
     "at": "2026-12-07T08:00:41+08:00"
+  },
+  "evt:data-fusion-partial-identification-causal-effect": {
+    "title": "[2505.24296] Data Fusion for Partial Identification of Causal Effects - arXiv",
+    "channel": "学界前沿",
+    "event": "data-fusion-partial-identification-causal-effect",
+    "at": "2026-12-07T08:30:39+08:00"
   }
 }
