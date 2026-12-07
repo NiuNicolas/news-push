@@ -3,10 +3,10 @@
   "counts": {
     "AI 信息差": 4,
     "学界前沿": 2,
-    "财经新闻": 2,
+    "财经新闻": 3,
     "红头一句话": 2
   },
-  "last_channel": "AI 信息差",
+  "last_channel": "财经新闻",
   "items": [
     {
       "channel": "AI 信息差",
@@ -67,10 +67,16 @@
       "title": "Anonymous Lean proof of resolution of singularities",
       "key": "evt:lean-resolution-of-singularities",
       "at": "2026-12-07T13:00:45+08:00"
+    },
+    {
+      "channel": "财经新闻",
+      "title": "央行发布人民币存贷款利率管理规定 2027年3月21日起实施 - 观点网",
+      "key": "evt:pboc-deposit-loan-rate-rules-2027",
+      "at": "2026-12-07T13:30:37+08:00"
     }
   ],
   "alerts": {},
   "heartbeat_date": "2026-12-07",
   "review_date": "",
-  "last_push_at": "2026-12-07T13:00:45+08:00"
+  "last_push_at": "2026-12-07T13:30:37+08:00"
 }

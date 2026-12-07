@@ -2660,5 +2660,11 @@
     "channel": "AI 信息差",
     "event": "lean-resolution-of-singularities",
     "at": "2026-12-07T13:00:45+08:00"
+  },
+  "evt:pboc-deposit-loan-rate-rules-2027": {
+    "title": "央行发布人民币存贷款利率管理规定 2027年3月21日起实施 - 观点网",
+    "channel": "财经新闻",
+    "event": "pboc-deposit-loan-rate-rules-2027",
+    "at": "2026-12-07T13:30:37+08:00"
   }
 }
