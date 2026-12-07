@@ -5,9 +5,9 @@
     "学界前沿": 2,
     "财经新闻": 3,
     "红头一句话": 3,
-    "编制观察": 1
+    "编制观察": 2
   },
-  "last_channel": "红头一句话",
+  "last_channel": "编制观察",
   "items": [
     {
       "channel": "AI 信息差",
@@ -86,10 +86,16 @@
       "title": "关于《大兴区关于促进机器人产业创新发展的若干措施（征求意见稿）》公开征求意见的公告_区级征集信息_首都之窗 - 北京市人民政府门户网站",
       "key": "evt:daxing-robot-industry-measures",
       "at": "2026-12-07T14:30:39+08:00"
+    },
+    {
+      "channel": "编制观察",
+      "title": "报名进行中！教育部直属事业单位公开招聘100人 - 京报网",
+      "key": "evt:mo-direct-affiliated-institutions-recruitment-10",
+      "at": "2026-12-07T15:30:30+08:00"
     }
   ],
   "alerts": {},
   "heartbeat_date": "2026-12-07",
   "review_date": "",
-  "last_push_at": "2026-12-07T14:30:39+08:00"
+  "last_push_at": "2026-12-07T15:30:30+08:00"
 }
