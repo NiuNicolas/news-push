@@ -2642,5 +2642,11 @@
     "channel": "红头一句话",
     "event": "china-reusable-rocket-standard-system",
     "at": "2026-12-07T11:30:29+08:00"
+  },
+  "evt:pboc-deposit-loan-rate-rules": {
+    "title": "央行发布人民币存贷款利率管理规定 2027年3月21日起实施 - 观点网",
+    "channel": "财经新闻",
+    "event": "pboc-deposit-loan-rate-rules",
+    "at": "2026-12-07T12:00:35+08:00"
   }
 }

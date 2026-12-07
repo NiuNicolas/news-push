@@ -3,10 +3,10 @@
   "counts": {
     "AI 信息差": 3,
     "学界前沿": 2,
-    "财经新闻": 1,
+    "财经新闻": 2,
     "红头一句话": 1
   },
-  "last_channel": "红头一句话",
+  "last_channel": "财经新闻",
   "items": [
     {
       "channel": "AI 信息差",
@@ -49,10 +49,16 @@
       "title": "我国为重复使用运载火箭设立标准体系 - 北京市人民政府门户网站",
       "key": "evt:china-reusable-rocket-standard-system",
       "at": "2026-12-07T11:30:29+08:00"
+    },
+    {
+      "channel": "财经新闻",
+      "title": "央行发布人民币存贷款利率管理规定 2027年3月21日起实施 - 观点网",
+      "key": "evt:pboc-deposit-loan-rate-rules",
+      "at": "2026-12-07T12:00:35+08:00"
     }
   ],
   "alerts": {},
   "heartbeat_date": "2026-12-07",
   "review_date": "",
-  "last_push_at": "2026-12-07T11:30:29+08:00"
+  "last_push_at": "2026-12-07T12:00:35+08:00"
 }
