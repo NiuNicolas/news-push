@@ -2708,5 +2708,11 @@
     "channel": "吹牛弹药",
     "event": "jaan-tallinn-ai-extinction-warning",
     "at": "2026-12-07T18:00:45+08:00"
+  },
+  "evt:china-military-firms-revenue-graft-crackdown": {
+    "title": "Revenue at China military firms turns the corner after graft crackdown - Reuters",
+    "channel": "军事",
+    "event": "china-military-firms-revenue-graft-crackdown",
+    "at": "2026-12-07T18:30:38+08:00"
   }
 }
