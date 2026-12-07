@@ -2612,5 +2612,11 @@
     "channel": "学界前沿",
     "event": "freehand-agent-harness-bitter-lesson",
     "at": "2026-12-07T07:30:29+08:00"
+  },
+  "evt:opus-5-5-enterprise-prompt-instruction-drift": {
+    "title": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
+    "channel": "AI 信息差",
+    "event": "opus-5-5-enterprise-prompt-instruction-drift",
+    "at": "2026-12-07T08:00:41+08:00"
   }
 }

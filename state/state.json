@@ -1,10 +1,10 @@
 {
   "date": "2026-12-07",
   "counts": {
-    "AI 信息差": 1,
+    "AI 信息差": 2,
     "学界前沿": 1
   },
-  "last_channel": "学界前沿",
+  "last_channel": "AI 信息差",
   "items": [
     {
       "channel": "AI 信息差",
@@ -17,10 +17,16 @@
       "title": "Freehand : The Bitter Lesson Comes to Agent Harnesses - arXiv",
       "key": "evt:freehand-agent-harness-bitter-lesson",
       "at": "2026-12-07T07:30:29+08:00"
+    },
+    {
+      "channel": "AI 信息差",
+      "title": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
+      "key": "evt:opus-5-5-enterprise-prompt-instruction-drift",
+      "at": "2026-12-07T08:00:41+08:00"
     }
   ],
   "alerts": {},
   "heartbeat_date": "2026-12-07",
   "review_date": "",
-  "last_push_at": "2026-12-07T07:30:29+08:00"
+  "last_push_at": "2026-12-07T08:00:41+08:00"
 }
