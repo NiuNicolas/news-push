@@ -2630,5 +2630,11 @@
     "channel": "AI 信息差",
     "event": "opus-5-5-silent-instruction-override",
     "at": "2026-12-07T09:00:37+08:00"
+  },
+  "evt:china-small-banks-deposit-rate-cut": {
+    "title": "多家中小银行：下调存款利率！ - 红网",
+    "channel": "财经新闻",
+    "event": "china-small-banks-deposit-rate-cut",
+    "at": "2026-12-07T11:00:37+08:00"
   }
 }

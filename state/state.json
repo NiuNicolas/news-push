@@ -2,9 +2,10 @@
   "date": "2026-12-07",
   "counts": {
     "AI 信息差": 3,
-    "学界前沿": 2
+    "学界前沿": 2,
+    "财经新闻": 1
   },
-  "last_channel": "AI 信息差",
+  "last_channel": "财经新闻",
   "items": [
     {
       "channel": "AI 信息差",
@@ -35,10 +36,16 @@
       "title": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
       "key": "evt:opus-5-5-silent-instruction-override",
       "at": "2026-12-07T09:00:37+08:00"
+    },
+    {
+      "channel": "财经新闻",
+      "title": "多家中小银行：下调存款利率！ - 红网",
+      "key": "evt:china-small-banks-deposit-rate-cut",
+      "at": "2026-12-07T11:00:37+08:00"
     }
   ],
   "alerts": {},
   "heartbeat_date": "2026-12-07",
   "review_date": "",
-  "last_push_at": "2026-12-07T09:00:37+08:00"
+  "last_push_at": "2026-12-07T11:00:37+08:00"
 }
