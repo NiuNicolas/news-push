@@ -4,10 +4,10 @@
     "AI 信息差": 5,
     "学界前沿": 2,
     "财经新闻": 3,
-    "红头一句话": 3,
+    "红头一句话": 4,
     "编制观察": 3
   },
-  "last_channel": "编制观察",
+  "last_channel": "红头一句话",
   "items": [
     {
       "channel": "AI 信息差",
@@ -104,10 +104,16 @@
       "title": "报名进行中！教育部直属事业单位公开招聘100人 - 京报网",
       "key": "evt:ministry-of-education-affiliated-institutions-hi",
       "at": "2026-12-07T17:00:46+08:00"
+    },
+    {
+      "channel": "红头一句话",
+      "title": "教育部关于做好2027届全国普通高校毕业生就业工作的通知 - 中华人民共和国教育部政府门户网站",
+      "key": "evt:moe-2027-graduate-employment-notice",
+      "at": "2026-12-07T17:30:41+08:00"
     }
   ],
   "alerts": {},
   "heartbeat_date": "2026-12-07",
   "review_date": "",
-  "last_push_at": "2026-12-07T17:00:46+08:00"
+  "last_push_at": "2026-12-07T17:30:41+08:00"
 }

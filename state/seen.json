@@ -2696,5 +2696,11 @@
     "channel": "编制观察",
     "event": "ministry-of-education-affiliated-institutions-hi",
     "at": "2026-12-07T17:00:46+08:00"
+  },
+  "evt:moe-2027-graduate-employment-notice": {
+    "title": "教育部关于做好2027届全国普通高校毕业生就业工作的通知 - 中华人民共和国教育部政府门户网站",
+    "channel": "红头一句话",
+    "event": "moe-2027-graduate-employment-notice",
+    "at": "2026-12-07T17:30:41+08:00"
   }
 }
