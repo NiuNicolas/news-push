@@ -2720,5 +2720,11 @@
     "channel": "吹牛弹药",
     "event": "anonymous-lean-proof-resolution-singularities",
     "at": "2026-12-07T19:00:43+08:00"
+  },
+  "evt:china-airshow-2026-us-officers": {
+    "title": "China touts new era of military capability at air show as US officers look on - Reuters",
+    "channel": "军事",
+    "event": "china-airshow-2026-us-officers",
+    "at": "2026-12-07T19:30:41+08:00"
   }
 }
