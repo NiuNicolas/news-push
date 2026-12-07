@@ -5,9 +5,9 @@
     "学界前沿": 2,
     "财经新闻": 3,
     "红头一句话": 3,
-    "编制观察": 2
+    "编制观察": 3
   },
-  "last_channel": "AI 信息差",
+  "last_channel": "编制观察",
   "items": [
     {
       "channel": "AI 信息差",
@@ -98,10 +98,16 @@
       "title": "\"ARR\" Stands for \"Fraud\"",
       "key": "evt:arr-stands-for-fraud",
       "at": "2026-12-07T16:00:45+08:00"
+    },
+    {
+      "channel": "编制观察",
+      "title": "报名进行中！教育部直属事业单位公开招聘100人 - 京报网",
+      "key": "evt:ministry-of-education-affiliated-institutions-hi",
+      "at": "2026-12-07T17:00:46+08:00"
     }
   ],
   "alerts": {},
   "heartbeat_date": "2026-12-07",
   "review_date": "",
-  "last_push_at": "2026-12-07T16:00:45+08:00"
+  "last_push_at": "2026-12-07T17:00:46+08:00"
 }

@@ -2690,5 +2690,11 @@
     "channel": "AI 信息差",
     "event": "arr-stands-for-fraud",
     "at": "2026-12-07T16:00:45+08:00"
+  },
+  "evt:ministry-of-education-affiliated-institutions-hi": {
+    "title": "报名进行中！教育部直属事业单位公开招聘100人 - 京报网",
+    "channel": "编制观察",
+    "event": "ministry-of-education-affiliated-institutions-hi",
+    "at": "2026-12-07T17:00:46+08:00"
   }
 }
