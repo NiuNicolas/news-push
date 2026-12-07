@@ -1,12 +1,12 @@
 {
   "date": "2026-12-07",
   "counts": {
-    "AI 信息差": 3,
+    "AI 信息差": 4,
     "学界前沿": 2,
     "财经新闻": 2,
     "红头一句话": 2
   },
-  "last_channel": "红头一句话",
+  "last_channel": "AI 信息差",
   "items": [
     {
       "channel": "AI 信息差",
@@ -61,10 +61,16 @@
       "title": "关于《大兴区关于支持商业航天产业创新发展的若干措施（征求意见稿）》公开征求意见的公告_区级征集信息_首都之窗 - 北京市人民政府门户网站",
       "key": "evt:beijing-daxing-commercial-space-policy",
       "at": "2026-12-07T12:30:29+08:00"
+    },
+    {
+      "channel": "AI 信息差",
+      "title": "Anonymous Lean proof of resolution of singularities",
+      "key": "evt:lean-resolution-of-singularities",
+      "at": "2026-12-07T13:00:45+08:00"
     }
   ],
   "alerts": {},
   "heartbeat_date": "2026-12-07",
   "review_date": "",
-  "last_push_at": "2026-12-07T12:30:29+08:00"
+  "last_push_at": "2026-12-07T13:00:45+08:00"
 }

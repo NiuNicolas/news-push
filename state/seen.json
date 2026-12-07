@@ -2654,5 +2654,11 @@
     "channel": "红头一句话",
     "event": "beijing-daxing-commercial-space-policy",
     "at": "2026-12-07T12:30:29+08:00"
+  },
+  "evt:lean-resolution-of-singularities": {
+    "title": "Anonymous Lean proof of resolution of singularities",
+    "channel": "AI 信息差",
+    "event": "lean-resolution-of-singularities",
+    "at": "2026-12-07T13:00:45+08:00"
   }
 }
