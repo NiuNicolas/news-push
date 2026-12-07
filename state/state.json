@@ -4,9 +4,10 @@
     "AI 信息差": 4,
     "学界前沿": 2,
     "财经新闻": 3,
-    "红头一句话": 2
+    "红头一句话": 2,
+    "编制观察": 1
   },
-  "last_channel": "财经新闻",
+  "last_channel": "编制观察",
   "items": [
     {
       "channel": "AI 信息差",
@@ -73,10 +74,16 @@
       "title": "央行发布人民币存贷款利率管理规定 2027年3月21日起实施 - 观点网",
       "key": "evt:pboc-deposit-loan-rate-rules-2027",
       "at": "2026-12-07T13:30:37+08:00"
+    },
+    {
+      "channel": "编制观察",
+      "title": "北京市体育局所属事业单位2026年下半年公开招聘工作人员 - 北京市人民政府门户网站",
+      "key": "evt:beijing-sports-bureau-public-institution-recruit",
+      "at": "2026-12-07T14:00:44+08:00"
     }
   ],
   "alerts": {},
   "heartbeat_date": "2026-12-07",
   "review_date": "",
-  "last_push_at": "2026-12-07T13:30:37+08:00"
+  "last_push_at": "2026-12-07T14:00:44+08:00"
 }
